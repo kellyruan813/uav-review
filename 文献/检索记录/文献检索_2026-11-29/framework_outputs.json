@@ -1,0 +1,56 @@
+{
+  "S01": {
+    "ask": "用户需求：找 2-3 篇 COMPAG（Computers and Electronics in Agriculture）上关于作业型无人机、农业相关的综述。关键词与范围均由用户首轮给出，本轮未追加追问（追问轮次 0）。",
+    "group": "归堆结果：①领域全景与文献计量（Rejeb 2022）；②作业层变量施药与流量控制（Taseer 2024）；③作物场景全流程应用（Yan 2025）；④旋翼尾流—雾滴—冠层输运机理（Zhu 2026）。四堆由面到点，恰好构成一篇作业型农业无人机综述的骨架。",
+    "cover": "检索渠道：Europe PMC（技能自带 lit_search.py；宽口径 'UAV drone agriculture review' 命中 30 条，窄口径 'JOURNAL:Computers and Electronics in Agriculture AND drone/UAV/unmanned AND review' 命中 33 条），检索时间戳 2026-11-29 13:09。Europe PMC 清单未返回这 3 篇主推文献的 PMID，故改用 Crossref / OpenAlex 按 DOI 逐条核验题名、作者、机构、年份、引用量与开放状态；本批条目的论点依据为摘要级材料，未取得全文正文，按仅摘要使用。追问轮次 0；换词组数 0（仅宽窄两档基础扫描）。",
+    "honest": "诚实边界：Europe PMC 这轮没有直接命中 COMPAG 的作业型无人机综述，3 篇主推文献来自 Crossref / OpenAlex 的 DOI 核验，不能写成 Europe PMC 命中结果。Yan 2025 与 Zhu 2026 为闭源，只拿到摘要与二次摘录，未通读全文，所有论点均标仅摘要。Zhu 2026 的亮点写综合 148 项研究、正文引言写 156 项，引用时以原文数字为准。Rejeb 2022 是 CC BY 4.0 开放获取且 OpenAlex 有全文，但偏重遥感与文献计量，作领域地基而非作业喷洒核心证据。本框架只覆盖本次检索与核验到的条目，不代表该方向的文献全貌。",
+    "transition": "块一到块二：先承认农业无人机研究已由文献计量画出版图，再问版图里真正执行田间动作的是哪一类。块二到块三：把变量施药这一作业能力落到具体作物场景，说明控制策略必须绑定生育期与冠层结构才有意义。块三到块四：从'能做什么'转到'为什么同样参数在不同田块表现不同'，用尾流输运机理解释经验参数的边界。",
+    "endnote": "门禁执行记录：validate_framework.py --outputs framework_outputs.json --results lit_results_gate.json --max-age-days 30；首轮 FAIL=0 WARN=1（G15 缺执行结论），回填后复跑 FAIL=0 WARN=0，退出码 0。",
+    "blocks": [
+      {
+        "title": "一、领域全景与术语边界：农业无人机≠作业型无人机",
+        "body": "先把'监测型'与'作业型'分开：前者以遥感与数据采集为主，后者以喷洒、播撒、授粉等田间动作为主。Rejeb 2022 用文献计量指出遥感、精准农业、深度学习、机器学习与 IoT 是该领域关键主题，共引分析给出六大研究集群；这解释了为什么大量'无人机+农业'综述其实不谈作业载荷。写综述时须显式声明边界，否则会把监测型文献当作作业型证据。",
+        "refs": [
+          {
+            "doi": "10.1016/j.compag.2022.107017",
+            "level": "abs",
+            "label": "仅摘要：Rejeb 等 2022，Drones in agriculture: A review and bibliometric analysis，COMPAG 198:107017；OpenAlex 标记 CC BY 4.0 且有全文入口，但本轮按仅摘要使用"
+          }
+        ]
+      },
+      {
+        "title": "二、作业层核心：变量施药系统（UASS-VRS）",
+        "body": "围绕农药过量施用的生态代价，Taseer 2024 梳理了无人空中喷洒系统变量施药的技术现状，重点讨论多光谱/高光谱传感器如何为处方图与流量控制提供输入，并归纳技术难点、法规约束与 AI 驱动流量优化方向。这一堆是作业型无人机综述最直接的骨架，可写成'感知—决策—执行—法规'四段式。",
+        "refs": [
+          {
+            "doi": "10.1016/j.compag.2024.108841",
+            "level": "abs",
+            "label": "仅摘要：Taseer 与 Han 2024，Advancements in variable rate spraying...A review，COMPAG 219:108841；仅核对摘要，未读全文"
+          }
+        ]
+      },
+      {
+        "title": "三、场景层落地：玉米植保中的监测与喷洒一体化",
+        "body": "Yan 2025 按玉米不同生育阶段梳理保护策略，综述 UAV 在养分评估、健康监测、病害检测、杂草防除与产量估计中的作用，并提出仿生扑翼等新形态在玉米植保中的潜在价值。这堆提供'作物生育期×作业任务'的二维组织方式，可用来避免综述写成无场景的技术罗列。",
+        "refs": [
+          {
+            "doi": "10.1016/j.compag.2025.110679",
+            "level": "abs",
+            "label": "仅摘要：Yan、Song 与 Sun 2025，The application of UAV technology in maize crop protection strategies: A review，COMPAG 237:110679；闭源，仅核对摘要"
+          }
+        ]
+      },
+      {
+        "title": "四、机理层解释：尾流—雾滴—冠层耦合与可迁移设计原则",
+        "body": "Zhu 2026 把无人机喷洒重新定义为气旋—喷雾—冠层耦合的输运过程，指出峰值下洗流速与标称雾滴粒径不足以作为可迁移指标，并提出'源—尾流—冠层兼容性'与证据覆盖框架。这堆是当前最新的机理视角，适合作为综述的'问题与展望'章节，用来解释同类参数在不同机型/冠层下表现不一致的原因。",
+        "refs": [
+          {
+            "doi": "10.1016/j.compag.2026.112513",
+            "level": "abs",
+            "label": "仅摘要：Zhu、Zhang 与 Sun 2026，Wake-mediated spray transport and canopy delivery in agricultural UAV spraying: A mechanistic review，COMPAG 254:112513；闭源，依据英文题名与中文二次摘录，未读全文"
+          }
+        ]
+      }
+    ]
+  }
+}

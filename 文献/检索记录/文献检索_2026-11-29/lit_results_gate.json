@@ -1,0 +1,1123 @@
+{
+  "S01": {
+    "wide": {
+      "query": "UAV drone agriculture review",
+      "items": [
+        {
+          "pmid": "43031969",
+          "pmcid": "PMC13759828",
+          "doi": "10.3389/fpls.2026.1936875",
+          "title": "UAV-based application of fungicides for management of blast disease in rice: comparative evaluation with manual spraying at recommended and reduced doses.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Kiran Babu T",
+            "Varma NRG",
+            "Ramakrishna A",
+            "Shiva Prasad G"
+          ],
+          "abstract": "Rice blast, caused by <i>Magnaporthe oryzae</i>, is a widely distributed and most destructive disease in rice cultivation, threatening global food security. Farmers are increasingly adopting Uncrewed Aerial Vehicles (UAVs) for pesticide application in rice with reduced doses. However, scientific evidence-based fungicide dose reduction under UAV-assisted spraying remains limited in India. A field experiment was conducted over two crop growing seasons (<i>kharif</i>, 2022 and <i>rabi</i>, 2022-23) at one location to evaluate the control efficacy of two combination fungicides <i>i.e.</i>, Azoxystrobin + Tricyclazole, Azoxystrobin + Difenoconazole, and one regularly used fungicide, Tricyclazole 75% WP against blast, applied through UAV's at recommended (100% @ 1X) and reduced dosages (75% @ 0.75X) and compared with their corresponding application using the knapsack power sprayer (100% @ 1X). Disease severity, control efficacy, grain yield, economic returns, and phytotoxicity were assessed under field conditions during both the seasons. The application of conventional fungicides using UAV at the recommended dosage (1X) consistently exhibited better control of leaf and neck blast than the corresponding reduced-dose UAV treatments (0.75X) and conventional knapsack power spraying (1X), with the effect is being more pronounced against neck blast under field conditions. Of the fungicides, Azoxystrobin 16.7% + Tricyclazole 33.3% SC and Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC applied through UAVs at 1X dosage recorded the highest disease control efficacy, grain yield, and economic returns. This study represents one of the first systematic preliminary field evaluation of fungicide dose optimized under UAV-assisted spraying in India using currently registered conventional formulations without adjuvants while maintaining the active ingredient dose (<i>g a.i</i>. ha<sup>-</sup>¹).",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42717204",
+          "pmcid": "PMC13558572",
+          "doi": "10.1038/s41598-026-48280-1",
+          "title": "Effects of transfer learning on seedling detection from drone imagery: a layer freezing study with faster R-CNN.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Jeong H",
+            "You J",
+            "Kim D",
+            "Lee PS"
+          ],
+          "abstract": "Effective decision-making in forest management relies on accurate and timely data, yet conventional manpower-based methods often fail to provide sufficient coverage. This study develops a cost-effective, deep learning-based monitoring technique for assessing replanted areas following timber harvesting, utilizing a small, field-verified dataset. Orthophotos of a two-year-old Larix kaempferi plantation were acquired using drones, and seedling locations were identified through field surveys. The Faster R-CNN model with a ResNet-50 backbone was trained under different layer freezing settings and with or without pretrained weights. To improve experimental accuracy, data augmentation, k-fold cross-validation, and hyperparameter random search were applied. Freezing some of the initial layers while fine-tuning the remaining layers with pretrained weights resulted in the best performance, achieving an F1 score of 0.87-surpassing the 0.84 score obtained without pretrained weights. These findings demonstrate that transfer learning and layer-freezing strategies effectively enhance seedling detection performance, even with limited field validation data. The proposed method offers a cost-effective approach to forest management data analysis by reducing reliance on traditional survey methods while simultaneously improving data collection efficiency and utilization.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42547513",
+          "pmcid": "PMC13434760",
+          "doi": "10.1038/s41598-026-57608-w",
+          "title": "The impact of unmanned aerial vehicle applications on agricultural carbon emission.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Li X",
+            "Lu C"
+          ],
+          "abstract": "Agricultural carbon emissions constitute a major contributor to global warming, yet the specific impact of drone technology on such emissions remains unclear. This study attempts to fill this research gap. Taking agricultural drones as the key carrier, this paper constructs a Spatial Autoregressive Model by means of spatial econometric methods based on the panel data of 31 Chinese provinces spanning from 2014 to 2023. It empirically examines the impact of agricultural drones on agricultural carbon emission intensity and its spatial spillover effects, while also analyzing the synergistic effect between agricultural drones and traditional agricultural mechanization. The results show that the application of agricultural drones significantly reduces the agricultural carbon emission intensity of both local and adjacent areas. However, there exists a \"synergistic paradox\" between agricultural drones and traditional agricultural mechanization-their combined application will instead increase agricultural carbon emission intensity. On this basis, this paper puts forward policy recommendations including advancing the localization of drone technology, implementing \"policy linkage\" to guide the electrification of agricultural machinery, and strengthening the orientation of green R&D. These measures are designed to fully unlock the agricultural emission reduction benefits of drone technology and promote the coordinated development of low-altitude technology and green agriculture.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "43092735",
+          "pmcid": "PMC13807776",
+          "doi": "10.3390/s26227258",
+          "title": "Security and Privacy Analysis Across the Data Lifecycle of Autonomous Vehicles (AVs) and Unmanned Aerial Vehicles (UAVs): A Comprehensive Review.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Khatri N",
+            "Balasubramaniam A",
+            "Prabhu R",
+            "Nam SY"
+          ],
+          "abstract": "Application of artificial intelligence and machine learning (ML) algorithms to autonomous tasks has increased security and privacy attack risks. It is essential to study these attacks and develop novel solutions to guarantee secure driving environments. This study adopts a holistic approach to understand security and privacy issues across the data lifecycle of autonomous vehicles (AVs) and unmanned aerial vehicles (UAVs). The existing solutions to security and privacy issues have been reviewed and compared. Finally, we provide a discussion of open issues, future research directions, and recommendations for ensuring secure and privacy-preserving autonomous vehicle operations.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42733622",
+          "pmcid": "PMC13571303",
+          "doi": "10.1016/j.dib.2026.113208",
+          "title": "IrriDrone: Overhead drone-based video dataset for precision sprinkler irrigation assessment.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Afshar S",
+            "Ramezani M",
+            "Mollazade K",
+            "Moradiani A"
+          ],
+          "abstract": "Efficient water management in agriculture is a growing concern due to increasing water scarcity and over-reliance on groundwater resources. Despite advances in remote sensing and drone-based monitoring, the lack of standardized and publicly available datasets for vision-based sprinkler irrigation analysis has limited progress in the development of data-driven irrigation management systems. In this work, we present IrriDrone, a new dataset comprising aerial videos and corresponding quantitative water-discharge measurements collected from real-world sprinkler irrigation operations in carrot, potato, and alfalfa fields. Three operational pressure conditions were established by simultaneously operating 3, 6, or 9 sprinklers under an unchanged pump setting, representing high, intermediate, and low pressure per sprinkler, respectively; the corresponding discharge rates were determined in liters per second using a repeated volumetric measurement. The dataset captures variations in sprinkler configuration, drone flight altitude (35, 45, and 55 m), and time of day, and includes GPS metadata and paired video versions with and without manually defined circular overlays representing the irrigation spray boundaries. By providing aerial visual data together with corresponding quantitative irrigation measurements, the dataset supports the development and evaluation of machine learning and computer vision methods for irrigation monitoring and precision water management. The dataset includes continuous recordings covering sprinkler rotations, allowing flexible temporal segmentation for diverse downstream research tasks. To the best of our knowledge, IrriDrone is among the first publicly available datasets to combine overhead drone video with corresponding water-discharge measurements under real agricultural conditions.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42515487",
+          "pmcid": "PMC13417175",
+          "doi": "10.3390/s26144604",
+          "title": "Stability Prediction for UGV Based on Drone-Borne LiDAR Terrain Mapping.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Körmöczi D",
+            "Bércesi G",
+            "Pillinger G",
+            "Šarkan B"
+          ],
+          "abstract": "The stability of vehicles is one of the most important factors of safety. When assessing the conditions for the stability of the vehicle, on-road and off-road vehicles differ in many aspects, and because of this, specific methods are needed to describe the stability conditions for terrain vehicles. In this paper, the aspects of off-road vehicle stability are assessed, and terrain vehicle-specific stability modeling methods are shown. After that, LiDAR-based terrain mapping technology and the measurement and remote sensing possibilities for the variables affecting stability, both from the vehicle and terrain, are introduced. Field measurements conducted with a small-scale remote-controlled vehicle are presented, the measured and model-predicted stability values are compared, and it is concluded that the theoretical model does describe the actual values accurately enough that the differences can be mitigated by introducing a safety factor. At the end, some further possibilities are proposed for the improvement of the stability modeling method.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42943940",
+          "pmcid": "PMC13707942",
+          "doi": "10.3390/mi17101184",
+          "title": "Rapid Sampling of Tomato Juice Using a 3D-Printed Microneedle Assisted by an Unmanned Aerial Vehicle.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Liu W",
+            "Wang T",
+            "Zhong J",
+            "He Q"
+          ],
+          "abstract": "Extracting tomato juice for maturity assessment is critical for ensuring a timely harvest. Nevertheless, the limitations of existing sampling tools and heavy reliance on manual operation may result in tomatoes being harvested outside their optimal window, resulting in economic losses. Therefore, there is an urgent need for a better method for tomato juice sampling and maturity monitoring. In this work, an unmanned aerial vehicle (UAV)-mediated directional sampling system (uDSS) was developed for tomato identification in the field and the collection of tomato juice. The system integrates a UAV with a real-time ultra-wideband (UWB) positioning system. The system autonomously performs the flight and juice-sampling sequence; juice recovery and Brix measurement are carried out after the flight. With regard to the sampling procedure, a 3D-printed microneedle (MN) with porous synthetic paper for capillary liquid absorption was employed to penetrate the tomato and extract juice. Lastly, the sugar content of tomatoes was measured in order to verify the feasibility of uDSS. This unmanned system is expected to promote the development of UAV-based solutions in precision agriculture and intelligent food industry.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42655504",
+          "pmcid": "PMC13517535",
+          "doi": "10.3390/s26165196",
+          "title": "A Hierarchical Visual Navigation Algorithm for UAVs Integrating Artificial Potential Field and Deep Reinforcement Learning.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Wang D",
+            "Jin Y",
+            "Luo W",
+            "Yang Y"
+          ],
+          "abstract": "To address the challenge of rapid and precise obstacle avoidance for unmanned aerial vehicles (UAVs) in complex urban environments, rugged canyons, and other unstructured environments, this paper proposes a vision-based navigation algorithm. By combining the strengths of deep reinforcement learning (DRL) and convolutional neural networks (CNNs), this algorithm enables efficient navigation and obstacle avoidance in dynamic environments. First, to improve training efficiency, an autoencoder is used to extract latent spatial vectors from depth images, which are then used as input features for DRL. Second, an artificial potential field (APF) is introduced into the reward function to enhance obstacle avoidance performance in dynamic environments. Third, a CNN-based adaptive mode-switching mechanism is designed to meet navigation requirements under different environmental conditions. This mechanism can automatically identify environmental features based on real-time input data and dynamically adjust the UAV's navigation strategy. To evaluate the proposed method, simulation experiments were conducted in static and dynamic scenarios, together with a preliminary indoor flight test. Under the evaluated conditions, the proposed method achieved favorable navigation success rates and path efficiency compared with the selected visual DRL baselines. The results also indicate cross-scenario transferability to the tested environments without environment-specific retraining.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42331654",
+          "pmcid": "",
+          "doi": "10.1016/j.tplants.2026.05.015",
+          "title": "AI-based UAV pest and disease detection: Time for a reset?",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Eeckhout E",
+            "Spanoghe P",
+            "Maes WH"
+          ],
+          "abstract": "Remote sensing using uncrewed aerial vehicles (UAVs) and AI, particularly machine learning and deep learning, is increasingly applied to crop pest and disease detection. However, the real-world robustness of these models remains uncertain. We conducted a meta-analysis of 121 UAV-based studies published between 2018 and 2024, examining dataset construction and model validation practices. We found that 89% of studies lacked truly independent test datasets, resulting in inflated performance estimates and limited generalisability. Only 11% evaluated models on independent fields, and successful transferability was uncommon. Our analysis identifies key methodological limitations underlying this issue and provides recommendations to improve robustness, reproducibility, and practical relevance. Overall, current validation practices require substantial improvement to ensure reported model performance reflects field-level applicability.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42654604",
+          "pmcid": "PMC13514494",
+          "doi": "10.3390/ma19163451",
+          "title": "A Review and Research Proposal on Pioneering Sustainable Unmanned Aerial Vehicles (UAVs) with Kenaf Fibre Biocomposites for Structural and Electronic Integration.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Balakrishnan TS",
+            "Abdan K",
+            "Nozdrzykowski K",
+            "Grzejda R"
+          ],
+          "abstract": "Unmanned aerial vehicles (UAVs) are experiencing rapid growth across diverse sectors, creating an increasing demand for lightweight, high-performance and environmentally sustainable materials. Conventional drone materials offer excellent mechanical properties but pose environmental concerns due to their high carbon footprint, energy-intensive production and limited biodegradability. Kenaf fibre, a renewable natural fibre, presents a promising alternative owing to its low density, high specific strength, cost-effectiveness and eco-friendly characteristics. This review and research proposal explores the current and potential applications of kenaf-based materials in drone manufacturing, including kenaf fibre-reinforced biocomposites, pressed paper, composite pellets and 3D printing filaments for structural, functional and electrical housing components. Kenaf-based materials have demonstrated mechanical strengths approaching 300 MPa, dielectric constants of approximately 2.5 and electrical breakdown strengths exceeding 150 kV/mm, highlighting their potential for lightweight UAV structures and electronic insulation applications. The proposed research focuses on optimising kenaf fibre treatment, fibre-matrix compatibility, hybrid reinforcement strategies and additive manufacturing parameters to develop lightweight, durable and multifunctional kenaf-based UAV components. The framework aims to establish a systematic pathway for the development and validation of kenaf-based materials for next-generation sustainable UAVs.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42676300",
+          "pmcid": "PMC13537061",
+          "doi": "10.1080/16549716.2026.2719410",
+          "title": "Current and potential uses of drones in healthcare delivery in sub-Saharan Africa: a rapid scoping review.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Adjei-Banuah NY",
+            "Ismaguel AM",
+            "Amarteyfio KNAA",
+            "Bondzie EPK"
+          ],
+          "abstract": "Drones are changing healthcare delivery, particularly in sub-Saharan Africa (SSA), where traditional logistics face geographical, infrastructural, and resource limitations. This review maps where drones have been used in SSA, how they have been used, the outcomes and challenges, and the potential to expand drone systems to address other healthcare problems. A rapid scoping review methodology was employed, sourcing literature from Google Scholar, PubMed, SCOPUS, Web of Science, Cairn.info, and grey literature using targeted keywords such as 'drones,' 'medicine delivery,' and 'sub-Saharan Africa' to build a search query. Twenty-nine papers met the inclusion criteria, covering 12 countries, although the evidence base was heavily concentrated in Ghana and included a mix of peer-reviewed articles, technical reports, and media or organisational sources. Drone delivery systems have improved healthcare logistics across SSA by reducing delivery times, addressing rural access issues, improving maternal, neonatal, infectious disease, and emergency outcomes, and optimising supply chains. However, challenges such as payload limitations, dependency on donor funding, regulatory and policy restrictions, and workforce shortages hinder scalability. Drones have great potential for healthcare delivery in SSA, offering rapid, efficient, and cost-effective solutions that are transferable to non-communicable diseases (NCDs) and to potential and emerging applications such as vector surveillance and public health messaging. While their contributions to improving maternal health and emergency response are notable, addressing systemic issues is crucial. Drones show promise for improving healthcare logistics in underserved settings, but their long-term value depends on resolving regulatory, infrastructural, workforce, and financing constraints, and on generating stronger comparative generalisable evidence.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42884357",
+          "pmcid": "PMC13667554",
+          "doi": "10.3390/s26196157",
+          "title": "Differentiable Resolution Allocation for Tiny Object Detection in UAV Imagery.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Khujamatov EH",
+            "Doston K",
+            "Sodikovich YS",
+            "Mallaev OU"
+          ],
+          "abstract": "Aerial scenes exhibit a mismatch between where computation is spent and where information resides: targets occupy a small, unevenly distributed fraction of the frame, yet detectors process every region at identical resolution. Tiling and clustering pipelines exploit this sparsity, but the rule deciding which regions deserve magnification is hand-designed and never observes the detection loss. AFWD-Net removes that separation. A coarse density estimator, run on a heavily downsampled copy of the frame at negligible cost, produces a spatial prior over likely target locations; Gumbel top-K relaxation and a spatial-transformer sampler convert this prior into a small set of high-resolution crops whose centers and scales are differentiable, so the gradient that measures detection quality also determines where resolution is allocated. Within each crop, a learnable wavelet decomposition separates approximation from directional detail sub-bands and enhances the latter under edge supervision confined to annotated regions, restoring the high-frequency structure that stride downsampling erases, precisely the cue separating a genuine sub-32-pixel target from background clutter. Detection queries are seeded from the same density field rather than a fixed lattice, and crop-level predictions are merged by density-calibrated soft suppression. On VisDrone2019-DET the model attains 49.3% mAP@0.5, 30.4% mAP@[0.5:0.95] and 22.8% APS at 15.7 M parameters; a distilled 7.2 M student remains competitive with all compared methods. Experiments on UAVDT, AI-TOD-v2 and SODA-A assess cross-dataset generalization.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "43095198",
+          "pmcid": "PMC13798352",
+          "doi": "10.3389/fbioe.2026.1907197",
+          "title": "Intelligent drone-based biosensor for the detection of dengue virus antigen towards smart unmanned aerial-vehicle platform-based virus diagnosis.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Hasan MR",
+            "Khan S",
+            "Naithani D",
+            "Sharma P"
+          ],
+          "abstract": "In the current work, we established a smart system for dengue diagnosis that enables on-site detection while removing the need for human intervention and continuous monitoring in difficult-to-reach areas. The system comprises of 4-smart technologies: i) drone, ii) biosensor, iii) Yolov5 AI-module, iv) a QR-code-derived digital website linked patient E-Prescription barcode, where the biosensor acts as a smart detector, and the drone as a vehicle for transporting the biosensor to the testing zone. Deep learning analysis was done by an expert using an artificial intelligence module; additional QR-code-based websites were added to the system, allowing users to scan the code and send detection data to laboratory authorities, and the patient got a medical e-prescription from the doctor. The proposed system has lightweight materials, optimized power sources, and weather-resistant housing to ensure reliable on-site diagnostics. However, practical challenges associated with drone-based diagnostic deployment, including environmental conditions, flight stability, battery capacity, payload constraints, and reliable operation in remote settings, should be considered when evaluating the field applicability and scalability of the proposed system. The suggested detection platform used the instrument-less lateral flow colorimetric approach, enabling naked-eye detection of dengue virus antigen with an LOD of 0.91 µg/mL within 5 s. As a consequence, the Drone-based approach allows clinicians to monitor the dengue virus antigen in remote populations. Accordingly, governments and non-profit organizations can utilize this technology to monitor the red alert zone, receiving precise and reliable data for informed decision-making.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42688725",
+          "pmcid": "PMC13536900",
+          "doi": "10.3389/fpls.2026.1878431",
+          "title": "Heterogeneous agricultural robots: a review of collaborative sensing and control, challenges and opportunities.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Gu R",
+            "Luan S",
+            "Zhao Y",
+            "Zhao S"
+          ],
+          "abstract": "A critical shift towards improved efficiency is currently taking place in modern agriculture, sustainability, and intelligence, driven by population growth, resource constraints, labor shortages, and increasing environmental pressure. Agricultural robots, especially heterogeneous robotic systems, have emerged as key enablers of this transformation by enabling precise, automated, and large-scale operations. This paper presents a comprehensive review of collaborative sensing and control technologies for heterogeneous agricultural robots working in both structured agricultural environments (greenhouses, orchards, and facility cultivation) and representative field farming scenarios. Focusing on recent advances over the past three years, we systematically analyze five representative robotic platforms: sprinkler irrigation robots, unmanned ground vehicles (UGVs), unmanned aerial vehicles (UAVs), agricultural robotic arms, and underground robots, from the perspectives of sensing, control, and cooperative operation. The review highlights key control methodologies, including intelligent path planning, adaptive and learning-based control, visual navigation, multi-sensor fusion, and energy-aware optimization. Furthermore, air-ground-underground integrated systems are discussed as an emerging paradigm for full-space agricultural coverage. Beyond technological progress, this paper identifies critical challenges in heterogeneous agricultural robot systems, including cooperative communication reliability, real-time safe control under dynamic environments, energy and endurance constraints, and system-level security. Finally, future research directions are outlined, emphasizing integrated communication and sensing, dual-arm and multi-arm collaborative manipulation, and heterogeneous multi-robot cooperative control frameworks.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42197752",
+          "pmcid": "PMC13210634",
+          "doi": "10.3390/s26102943",
+          "title": "Recent Developments and Applications of Drone Swarm: Techniques, Strategies, and Challenges.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Raj R",
+            "Kos A"
+          ],
+          "abstract": "The dynamic and complex environment, together with challenging assignments, requires that unmanned aerial vehicle (UAV) systems evolve toward cooperation, autonomy, and cognition. UAV swarms illustrate a revolutionary development in aerial robotics, which utilizes coordinated autonomy to improve operational efficiency. This study offers a detailed examination of UAV swarm systems, the latest developments, and their different applications. The main domains, such as intelligent path planning, work allocation, coordinated control, and safety issues, are analyzed, focusing on the integration of Artificial Intelligence (AI) and Deep Learning (DL) to enhance decision-making and agility. We address the constraints and potential advances in the field of swarm intelligence to facilitate additional research endeavors. The ongoing advancement of drone swarm technologies and its exploration of military uses highlight the increasing importance of anti-drone swarm strategies. Therefore, studying these strategies will have substantial practical importance in preventing and countering drone swarm combat. Thus, this article provides detailed drone swarm applications and the importance of anti-drone swarm techniques in strategic operations. Furthermore, this comprehensive study of the literature aims to offer innovative perspectives on the latest advances in UAV swarm intelligence technology. Future research trends and challenges are discussed to find the research gap.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "41675364",
+          "pmcid": "PMC12887649",
+          "doi": "10.1016/j.dib.2026.112483",
+          "title": "A UAV image dataset for object detection with annotations generated using LabelImg and Roboflow.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Das A",
+            "Subburaj VH",
+            "Yang Y",
+            "Bednarz CW"
+          ],
+          "abstract": "The dataset consists of drone images of cotton fields which were created to aid precision agriculture and machine learning-based weed detection research. The main goal is to enable the creation of object detection models for crop-weed differentiation while providing a standard for model evaluation. The dataset release serves two purposes: it supports the advancement of automated agricultural monitoring and sustainable farming practices, and it adds to the expanding research on AI solutions for agricultural productivity and environmental management.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "41459473",
+          "pmcid": "PMC12741142",
+          "doi": "10.3389/fpls.2025.1721484",
+          "title": "Unmanned aerial vehicle payload technology applications in agriculture and other low-altitude scenarios: a review.",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Yao W",
+            "Liu C",
+            "Liu Y",
+            "Zheng Q"
+          ],
+          "abstract": "Unmanned Aerial Vehicle (UAV), as a new generation of intelligent equipment, has gradually become an essential tool across multiple industries due to its high maneuverability and strong task adaptability. UAV payload technology (UPT) serves as a key support for enhancing mission performance and expanding application scenarios. UPT is being rapidly integrated into agriculture and other key fields, emerging as a driving force for the low-altitude economy and intelligent operations. This study systematically analyzed and discussed the development status of UPT, its typical application scenarios, and the challenges faced. By conducting a comprehensive review of global research on UPT from 2012 to 2025, this review summarized research hotspots and revealed evolutionary trends. The findings demonstrated that UPT had made notable progress in typical application areas, including crop monitoring, precision agricultural operations, agricultural product harvesting and aerial transportation, power line inspection, emergency rescue, and logistics. However, UPT was still constrained by limited autonomous perception and path planning capabilities, insufficient universality of payload platforms, a lack of standardized device interfaces, as well as challenges related to endurance, communication, and operational stability under adverse weather conditions. Future research should focus on lightweight and multifunctional payload design, intelligent operation control, and modular and standardized integration, while building a \"satellite-UAV-ground\" collaborative perception and decision-making system. The outcomes of this study provide both theoretical reference and practical guidance for promoting UAV adoption in agriculture and other low-altitude application scenarios, thereby contributing to the sustainable development of smart agriculture and the low-altitude economy.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42328073",
+          "pmcid": "PMC13279762",
+          "doi": "10.3389/fpls.2026.1851297",
+          "title": "LiteMS-YOLO: a lightweight framework for small target detection in complex wheat field environments.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Ma H",
+            "Song M",
+            "Yang M",
+            "Li T"
+          ],
+          "abstract": "Wheat spike detection is essential for yield estimation in precision agriculture, yet it remains challenging due to the small size of targets, dense distribution, and complex field environments. In this study, we propose LiteMS-YOLO, a lightweight object detection framework based on YOLO26n. The model integrates a Feature Complementary Mapping (FCM) module to enhance spatial-semantic feature interaction and a Multi-Kernel Perception (MKP) unit to improve multi-scale feature representation. In addition, targeted redundancy reduction strategies are introduced to significantly lower model complexity. Experiments are conducted on a combined dataset comprising the public Global Wheat Head Detection (GWHD) dataset and 100 field images collected by the Tangshan Academy of Agricultural Sciences, with a total of 6,378 high-resolution images and over 44,000 annotated wheat spikes. LiteMS-YOLO achieves a mAP50 of 92.28% and a mAP50-95 of 52.56%, while using only 0.627 million parameters. Compared with YOLO26n and YOLOv8n, the proposed method reduces parameters by approximately 75% and 79%, respectively, while maintaining competitive accuracy. These results demonstrate that LiteMS-YOLO strikes an excellent balance between detection accuracy and efficiency, making it well-suited for real-time deployment in resource-constrained agricultural scenarios.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42948002",
+          "pmcid": "PMC13710233",
+          "doi": "10.3389/fpls.2026.1932877",
+          "title": "PPNet: a deep learning framework for rice seedling localization and distribution from UAV orthomosaics.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Shan Y",
+            "Zhang A",
+            "An X",
+            "Nie J"
+          ],
+          "abstract": "Field-scale information on rice seedling distribution is crucial for transplanting quality assessment, site-specific seedling-stage management, and precision agricultural operations. However, seedlings in UAV orthomosaics are small, closely spaced, and easily confused with soil, shallow water, plastic mulch, and shadows, which makes accurate localization challenging. Meanwhile, under high-density planting, existing segmentation-based networks often generate adhesive responses between neighboring seedlings, leading to missed detections and biased counting. To address these issues, this study proposed PPNet, a deep learning framework for rice seedling localization and distribution mapping from UAV orthomosaics. The framework uses root-based point annotation and integrates a rice-point perception module (RPPM), an adjacent decoupling module (ADM), and an aggregated attention module (AAM). These modules enhance seedling-point responses, separate adjacent seedlings, and introduce row-structure information. Experiments were conducted on a UAV orthomosaic dataset containing 3,013 image tiles and 220,553 seedling point annotations from different rice-growing regions. PPNet achieved an F1 score of 0.9029, an AP of 0.8881, a counting MAE of 6.99, and an R2 of 0.9553. The method also generated field-scale seedling point maps and density maps under different planting densities and field backgrounds. The results demonstrate that PPNet can provide reliable seedling localization and counting information for crop establishment assessment and targeted seedling management, supporting intelligent agricultural machinery decision-making in precision farming operations.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42451499",
+          "pmcid": "PMC13363874",
+          "doi": "10.3390/s26134259",
+          "title": "Feasibility and Operational Limits of a Minimum-Cost Indirect UAV Thermal Sensing Workflow Based on Smartphone-Displayed Infrared Video.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Stoyanov Y",
+            "Tashev A",
+            "Salapateva S",
+            "Mitev P"
+          ],
+          "abstract": "Professional UAV thermal imaging systems are widely used for inspection, environmental monitoring, search and rescue, agriculture, and technical diagnostics. However, their cost limits their use in education, preliminary field screening, rapid prototyping, and low-resource applications. This study evaluates a minimum-cost indirect UAV thermal sensing workflow based on a DJI Mini 4K consumer drone, a lightweight Servo King9000 smartphone, and a UTi260M smartphone-connected infrared thermal camera. In the proposed configuration, the smartphone displayed and recorded the thermal stream, while the onboard RGB camera of the UAV recorded the smartphone-displayed infrared video during flight. The aim was not to develop a radiometric UAV thermal imaging platform, but to determine whether such a low-cost configuration can provide qualitative presence/absence indication of clear thermal hotspots and to identify its operational limits. The system was experimentally assessed under no-payload and payload conditions, daylight and nighttime illumination, and several low-altitude operating heights. Additional motor-region thermal observations were performed using a UTi260T handheld thermal camera under loaded and unloaded operating conditions. The complete UAV-payload configuration had a measured mass of approximately 340 g, corresponding to an effective added payload of 91 g and a payload-to-UAV mass ratio of 36.5%. Payload operation reduced near-ground flight endurance from approximately 25 min to 14 min 40 s. The maximum observed motor-region temperature increased from 24.9 °C under unloaded operation to 42.0 °C under loaded operation, while motor thermal asymmetry increased from 4.8 °C to 7.6 °C. Nighttime and low-glare operation improved the readability of the smartphone-displayed thermal stream, with the most practical usability observed at approximately 10-20 m. The results show that the proposed workflow is feasible only for short-range qualitative thermal screening and clear hotspot presence/absence indication. The UAV-recorded video should not be interpreted as direct thermal data, but as an RGB recording of a smartphone display showing thermal information. Therefore, the workflow is not suitable for quantitative temperature measurement, radiometric thermal mapping, or accurate thermal shape delineation. The main operational limits are payload mass, suspended-load oscillation, display readability, reduced endurance, motor-region thermal loading, sensitivity to payload alignment, and the absence of raw radiometric data. Direct UTi260M smartphone-recorded thermal frames were additionally used for pixel-size-assisted qualitative verification of practical reference thermal targets, including a human-sized target and a vehicle-sized target, at selected low-altitude operating heights.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42356881",
+          "pmcid": "PMC13306759",
+          "doi": "10.3390/s26123908",
+          "title": "ADA-YOLO: An Adaptive Dynamic Aggregation Network for Small Object Detection in UAV Imagery.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Chen J",
+            "Jiang S",
+            "Li Y",
+            "Tuersunayi S"
+          ],
+          "abstract": "Unmanned Aerial Vehicle (UAV) image object detection holds significant application value in the low-altitude economy, traffic monitoring, intelligent agriculture, and disaster rescue. However, due to the top-down perspective, UAV images typically suffer from challenges such as small target scales, dense object distribution, severe occlusions, and complex backgrounds. These issues often limit the recall and localization accuracy of general-purpose detectors when they are directly applied to UAV small-object detection scenarios. To address these aforementioned challenges, this paper proposes an Adaptive Dynamic Aggregation YOLO network, termed ADA-YOLO. The novelty of ADA-YOLO lies in its highly efficient combinatorial design specifically tailored for UAV small object detection, while retaining the efficient backbone of YOLOv8, we systematically reconstruct the neck and detection head to improve accuracy. Specifically, a high-resolution P2 detection branch is incorporated to construct a P2-P5 multi-scale prediction structure. Furthermore, the lightweight DySample dynamic upsampling module is adopted to replace traditional upsampling methods, and an Adaptive Spatial Feature Fusion (ASFF) mechanism is introduced to alleviate semantic conflicts and noise interference during multi-scale feature fusion. This synergistic combination explicitly addresses multi-scale representation challenges and enhances small-object detection performance in complex scenes. Comparative experiments with the baseline YOLOv8n on the VisDrone2019 dataset demonstrate that ADA-YOLO achieves an improvement of 11.3% in mAP@0.5 and 8.2% in mAP@0.5:0.95. The improved model achieves these performance gains with a modest parameter increase and acceptable computational complexity. Finally, ablation experiments further validate the effectiveness of each individual module and their synergistic gains.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42120586",
+          "pmcid": "PMC13357559",
+          "doi": "10.1038/s41598-026-50865-9",
+          "title": "A federated learning-benchmarking framework for privacy-preserving UAV intrusion detection using adaptive aggregation algorithms.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Bithi M",
+            "Alsubait T",
+            "Ibraheem A",
+            "Masud ME"
+          ],
+          "abstract": "The recent explosive growth of Unmanned Aerial Vehicles (UAVs) has contributed to their high vulnerability to cyber-attacks including Denial of Service (DoS), identity impersonation and unauthorized access to data. The UAV networks have the inherent risks of centralized Intrusion Detection Systems (IDS) which pose critical privacy risks and points of failure, and therefore the decentralized and privacy-preserving learning paradigms are required. The paper presents federated learning architecture called FedDrone-Shield( Federated Learning Framework for Drone Security and Shield against Intrusions), which is used in the task of detecting UAV intrusions in the scenarios of Independent and Identically Distributed (IID) data and the assessment of several aggregation algorithms: FedAvg, FedProx, FedAdam, FedMedian, and ClusterAvg. A significant amount of experiments that were carried out on a dataset on anomaly detection of UAVs prove that FedAdam and ClusterAvg outperform other aggregation strategies by achieving test accuracies of 99.98, F1-scores of 0.9999, and impressively low loss values of 0.0009-0.0014. FedMedian has also closely competitive performance, whereas FedAvg and FedProx are slightly less accurate and slower converging. Client-level assessments also show a consistent high precision, recall and F1-score across all attack types, with weighted F1-scores between 0.9997 and 0.9999, which again shows that there is reliable detection performance amongst distributed UAV clients. These findings make FedDrone-Shield a strong and feasible bench-marking model of federated intrusion detection in UAV networks proving that adaptive aggregation approaches contribute to a substantial improvement of detection accuracy, training, and data privacy. This means that the proposed structure offers a robust basis of intrusion detection that is safe and ensures privacy in distributed UAVs.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42251105",
+          "pmcid": "PMC13482387",
+          "doi": "10.1038/s41598-026-55677-5",
+          "title": "The effect of rotor airflow from plant protection UAV on pesticide application in rice.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Wang H",
+            "Fu C",
+            "Zhou S",
+            "Lin Z"
+          ],
+          "abstract": "Multi-rotor plant protection drones are extensively utilized in rice field operations. However, the airflow generated by the rotors not only disturbs the rice canopy but also affects the deposition of pesticide droplets. The investigation of the impact of rotor wind fields on the protection of rice crops has the potential to enhance the effectiveness of operations of this nature. The present study firstly acquired aerial imagery of plant protection drone operations via the utilization of aerial photography, and subsequently employed machine vision technology to investigate the disturbance patterns of rotor wind fields on rice canopies. Notably, there is currently no effective experimental method to observe the disturbance of rice canopies caused by the wind field generated by plant protection drone rotors, and machine vision processing is proven to be an effective approach, which is a key innovation of this study. This study innovatively adopts an integrated experimental-numerical approach, a distinct advancement over existing Unmanned Aerial Vehicle (UAV) spraying and airflow research that typically focuses on single experimental or simulation methods. Aerial photography and machine vision were used to explore canopy disturbance patterns, while reverse engineering combined with thrust tests and numerical simulations verified rotor model precision and analyzed droplet deposition. Core findings show that flight speeds of 3-4 m/s enable effective overlap between canopy disturbance and droplet deposition zones, achieving optimal plant protection effects; higher speeds cause droplet drift and zone misalignment, reducing efficacy. In addition, this study explores the spray deposition of plant protection drones based on numerical simulation methods, and assists in judging the effect of plant protection operations through the coincidence of droplet deposition and canopy disturbance zones. This integrated approach and related findings provide a reliable technical basis for optimizing UAV flight parameters, and have certain reference significance for the technical research and development of plant protection drones and the setting of operation parameters.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "43041411",
+          "pmcid": "PMC13770926",
+          "doi": "10.3389/frai.2026.1942761",
+          "title": "Sustainable Federated Continual Learning for environmental monitoring: a systematic review.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Suruthi G",
+            "Singh RK"
+          ],
+          "abstract": "<h4>Introduction</h4>The use of distributed sensing infrastructures is increasingly becoming a key approach to environmental monitoring that is required to be mobile, flexible and adaptable to non-stationary conditions, preserve data privacy and consume as few resources as possible. The decentralized training paradigm provided by Federated Learning together with the ability of adapting sequentially over time without forgetting from Continual Learning has resulted in a concept of Federated Continual Learning (FCL) which offers a promising approach for privacy preserving environmental sensing systems that are capable of learning over time without forgetting. This systematic review provides an in-depth synthesis of the latest research, progress, environmental applications, sustainability, trustworthiness and future directions of Federated Continual Learning (FCL) for environmental monitoring.<h4>Methods</h4>A total of 90 peer-reviewed publications were identified by conducting a systematic literature search using pre-defined inclusion/exclusion criteria, quality assessment, bibliometric analysis and qualitative evidence synthesis with the framework of PRISMA 2020.<h4>Results</h4>The synthesized evidence suggests that Federated Learning has come of age in terms of optimization, communication complexity, robustness, and personalization, but Federated Continual Learning is still in its infancy with few applications in the real world. Typically, sustainability, trustworthiness, privacy, fairness, personalization and explainability are explored separately and not in parallel. Although most applications have been single-shot Federated Learning systems, without genuine continual adaptation, isolated examples include some applications from air quality to water quality, agriculture to disaster monitoring and remote sensing. Seven cross-cutting research gaps are identified: disjointed integration of research directions, few deployments in the real world, absence of standardized evaluation, unsolved multi-objective optimization, poor scaling in the long term, weak sustainability-trustworthiness coupling, and poor cross-domain generalization.<h4>Discussion</h4>It is not just about the evolution of single algorithmic breakthroughs anymore, but actual realization of Federated Continual Learning systems that can effectively assist in continual adaptation while ensuring communication efficiency, sustainability, trustworthiness, scalability and long-term deployment under real environmental conditions.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "41590895",
+          "pmcid": "PMC12843393",
+          "doi": "10.3390/jimaging12010009",
+          "title": "Accurate Segmentation of Vegetation in UAV Desert Imagery Using HSV-GLCM Features and SVM Classification.",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Jintasuttisak T",
+            "Chabplan P",
+            "Issaro S",
+            "Saeung O"
+          ],
+          "abstract": "Segmentation of vegetation from images is an important task in precision agriculture applications, particularly in challenging desert environments where sparse vegetation, varying soil colors, and strong shadows pose significant difficulties. In this paper, we present a machine learning approach to robust green-vegetation segmentation in drone imagery captured over desert farmlands. The proposed method combines HSV color-space representation with Gray-Level Co-occurrence Matrix (GLCM) texture features and employs Support Vector Machine (SVM) as the learning algorithm. To enhance robustness, we incorporate comprehensive preprocessing, including Gaussian filtering, illumination normalization, and bilateral filtering, followed by morphological post-processing to improve segmentation quality. The method is evaluated against both traditional spectral index methods (ExG and CIVE) and a modern deep learning baseline using comprehensive metrics including accuracy, precision, recall, F1-score, and Intersection over Union (IoU). Experimental results on 120 high-resolution drone images from UAE desert farmlands demonstrate that the proposed method achieves superior performance with an accuracy of 0.91, F1-score of 0.88, and IoU of 0.82, showing significant improvement over baseline methods in handling challenging desert conditions, including shadows, varying soil colors, and sparse vegetation patterns. The method provides practical computational performance with a processing time of 25 s per image and a training time of 28 min, making it suitable for agricultural applications where accuracy is prioritized over processing speed.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42523927",
+          "pmcid": "PMC13408213",
+          "doi": "10.3389/fpls.2026.1840669",
+          "title": "UAV remote sensing for yield prediction in staple crops: a review.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Zhao P",
+            "Li W",
+            "Wang C",
+            "Wang B"
+          ],
+          "abstract": "Accurate yield prediction for major grain and oilseed crops, including soybean, corn, wheat, and rice, is essential for food-security assessment and precision field management. This study presents a structured integrative review of UAV-based crop yield prediction and follows PRISMA-guided procedures for literature search, screening, and evidence synthesis. Seventy peer-reviewed studies published between 2018 and 2025 were synthesized within a \"Data-Ground Truth-Model-Decision\" framework. Beyond summarizing UAV platforms, sensor configurations, feature-engineering strategies, and model architectures, the review explicitly distinguishes among microplot, field, and regional prediction scales, and evaluates the characteristics and limitations of yield-label acquisition methods, including manual harvest, plot-combine harvest, and combine yield-monitor data. Existing evidence indicates that the reliability of UAV-based yield prediction depends not only on optimal image acquisition windows, multi-source feature fusion, and model architecture, but also on scale-consistent yield labels, spatially aware validation strategies, and clearly defined model outputs, such as plot-level scalar yield, field-scale yield maps, and regional yield estimates. Major bottlenecks include scale mismatch between UAV imagery and yield labels, error propagation during yield-map generation, limited cross-year and cross-region transferability, weak causal interpretability, and difficulties in deploying models under complex operational field conditions. Future research should emphasize scale-explicit benchmark datasets, quality-controlled ground-truth yield acquisition, UAV-satellite-ground data fusion, spatiotemporal deep learning, and edge-cloud collaborative systems that can translate prediction outputs into agronomic decisions. This review provides a practical pathway for developing robust, interpretable, and deployable UAV-based yield prediction systems for major grain and oilseed crops.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42403409",
+          "pmcid": "PMC13328318",
+          "doi": "10.3389/fpls.2026.1904959",
+          "title": "Editorial: Plant phenotyping for agriculture.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Luna Maldonado AI",
+            "Kumar A",
+            "Nishikawa Y",
+            "Apollon W"
+          ],
+          "abstract": "",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42662386",
+          "pmcid": "PMC13519602",
+          "doi": "10.1016/j.dib.2026.113135",
+          "title": "CamelinaWeed: an expert-agronomist-annotated UAV RGB and multispectral dataset for weed and crop monitoring in &lt;i&gt;Camelina sativa&lt;/i&gt;.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Rallis IN",
+            "Kempapidis K",
+            "Raptis P",
+            "Raptis EK"
+          ],
+          "abstract": "This dataset provides UAV-based RGB and multispectral imagery for crop monitoring, weed mapping, and field-level analysis in <i>Camelina sativa</i> cultivation. Data were collected from three agricultural fields in Thessaloniki and Chalkidiki, Greece, during summer 2025 and winter 2025-2026, capturing variability across locations, seasons, crop growth stages, UAV platforms, flight altitudes, spatial resolutions, illumination conditions, and sensing modalities. The dataset includes 3023 manually annotated RGB UAV images with human expert-generated polygon annotations of weed instances. The annotation scheme includes both coarse weed categories, such as broadleaf, narrowleaf, and generic weed classes, and fine-grained species-level labels, supporting classification, object detection, semantic and instance segmentation, hierarchical learning, and weed distribution analysis. In addition, the dataset provides RGB and multispectral UAV imagery, the raw RGB and multispectral images used for orthomosaic reconstruction, and both RGB and multispectral orthomosaic products in GeoTIFF format. The data were acquired using DJI Phantom 4 Pro and DJI Mavic 3 M UAV platforms at different flight altitudes, resulting in multiple ground sampling distances and image resolutions. This dataset is intended to support the development, benchmarking, and validation of computer vision and precision agriculture methods under realistic field conditions. To the best of our knowledge, it is among the first publicly available UAV datasets specifically focused on weed monitoring and field analysis in <i>Camelina sativa</i> crops.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42222845",
+          "pmcid": "PMC13219357",
+          "doi": "10.3389/frai.2026.1752124",
+          "title": "Systematic review of trends in deep learning for UAV cybersecurity.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Tariq U",
+            "Ahanger TA",
+            "Ahmed I"
+          ],
+          "abstract": "Unmanned Aerial Vehicles (UAVs) operate in navigation, sensing, and communication environments that are frequently degraded or adversarial. Their attack surface spans flight-control and payload software, radio links, and swarm coordination. This PRISMA-aligned systematic review synthesizes peer-reviewed studies published between 2015 and 2025 and organizes the evidence using an OSI-inspired threat taxonomy that maps spoofing, jamming, intrusion, and malware to system touchpoints and observable anomalies. We compare deep learning architectures, training targets, feature representations, evaluation practice, and deployment constraints relevant to single UAVs and swarms. Across the literature, convolutional and recurrent models dominate intrusion and anomaly detection pipelines, while attention-based, graph, and generative models appear in newer work targeting multi-agent settings and limited labels. Evidence most often relies on protocol traffic and onboard telemetry, whereas RF inputs are used less frequently and are typically represented as raw samples or spectrograms when datasets allow. Studies increasingly report efficiency-oriented deployment using pruning, quantization, distillation, or split inference to meet onboard compute and energy limits. Federated and multi-agent approaches are evaluated for scalability and robustness under poisoned updates, and blockchain-integrated designs are discussed under bandwidth and power constraints. Key gaps persist in shared datasets, repeatable adversarial stress testing, uncertainty and explainability reporting, privacy preservation, and certification-ready assurance cases for aviation regulation.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "42277094",
+          "pmcid": "PMC13260888",
+          "doi": "10.1038/s41598-026-47045-0",
+          "title": "Enhancing UAV survivability through real-time stall detection and parachute assisted recovery.",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Siotia V",
+            "Shankar RS",
+            "Nair N",
+            "Nair VG"
+          ],
+          "abstract": "Ensuring the safety and survivability of unmanned aerial vehicles (UAVs) during stall conditions is critical for minimizing operational risks, financial losses, and system failures. This paper presents a novel stall detection and emergency recovery system that integrates an STM32-based flight controller with a multi-parameter, altitude-aware parachute deployment mecha- nism, distinguishing it from conventional approaches that rely solely on single-threshold pitch/roll triggers. Stall events are detected using gyroscope and accelerometer data from an onboard inertial measurement unit (IMU), combined with angular velocity, vertical acceleration, and motor saturation to accurately identify unrecoverable conditions. Emergency responses are triggered within 1.1 s of stall confirmation. System performance was validated through Mission Planner simulations and. Hardware-in-the-Loop (HIL) testing, demonstrating that parachute deployment at 25 m reduced impact velocity from 22.2 m/s to. 3.2 m/s (95% survival rate), while deployments at 10 m proved largely ineffective (survival rate ∼40%), emphasizing the need for low-altitude impact mitigation strategies below 15 m. Additionally, the system transmits GPS coordinates upon landing to facilitate rapid UAV retrieval. The proposed approach offers improved reliability, multi-parameter detection, and hybrid recovery. compared to existing methods, with direct applicability to delivery, surveillance, and industrial inspection drones. The design has been filed under Indian patent number 202,541,051,308.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        }
+      ]
+    },
+    "narrow": {
+      "query": "JOURNAL:\"Computers and electronics in agriculture\" AND (drone OR UAV OR unmanned) AND review",
+      "items": [
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "The application of UAV technology in maize crop protection strategies: A review",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Yan Y",
+            "Song F",
+            "Sun J"
+          ],
+          "abstract": "Unmanned aerial vehicles (UAVs) play an important role in precision agriculture (PA). UAVs can achieve efficient plant protection operations by carrying advanced sensors for real-time monitoring and pesticide spraying of maize crops. This paper aims to summarize recent research progress on UAVs in corn crop protection across various agricultural processes, to identify potential applications of biomimetic technology and to propose ideas for the future application of UAVs in corn crop protection. First, protection strategies for maize crops at different growth stages are explored. Agricultural applications of UAVs in maize crop protection are subsequently investigated, demonstrating their significant advantages. UAVs can facilitate efficient crop monitoring, including nutrient assessment, health assessment, disease detection, weed control, and yield estimation, providing accurate agricultural management information. Moreover, UAVs have performed well in terms of crop spraying, thereby achieving precise pest control, fertilization, and pollination, and increasing operational efficiency and crop yield. However, seeding and pollination should be investigated further. In addition, the application of biomimetic technology in crop protection UAVs is described, including drone designs, applications of biomimetic sensors and artificial intelligence technology, which can increase the monitoring accuracy, operational accuracy, and intelligence level of UAVs. Finally, future development trends in crop protection UAVs are outlined, and associated challenges are analysed.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A comprehensive review of autonomous flower pollination techniques: Progress, challenges, and future directions",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Zhang Q",
+            "Zhang Z",
+            "Manzoor SH",
+            "Li T"
+          ],
+          "abstract": "Pollination plays a crucial role in agricultural production, directly impacting crop yield and quality. With the decline in pollinating insect populations, manual and machine-assisted pollination methods have been adopted to ensure efficient pollination. Lightweight handheld tools, commonly used in orchards and greenhouses, offer an improvement over simple manual pollination due to their ease of use. Despite advancements in pollination technology, these tools still require manual operation. Though both manual and machine-assisted methods enhance pollination efficiency, labor shortages, and escalating labor costs have propelled the advancement of autonomous pollination technologies. Despite considerable research progress in autonomous pollination over the past decades, there is a notable absence of a comprehensive review on this field. Therefore, this review seeks to fill that gap by providing an overview of the current state of autonomous pollination technologies, with an emphasis on the application of robotics. A literature search, using the term “robotic pollination” in the Web of Science database, revealed a relatively small number of publications, indicating that robotic pollination remains in its early stages. The United States and China produced the most research outputs. The research trajectory demonstrates a gradual shift from theoretical exploration to practical applications. Ground robots are being designed with varying heights and pollination methods to cater to different plant species, while drone-based Unmanned aerial vehicle (UAV) pollination techniques are gaining traction. This review discusses critical aspects of robotic pollination, including flower identification and localization, path planning, and pollination mechanisms. Looking ahead, robotic pollination is poised to evolve towards fully autonomous systems, supported by advancements in sensing, automation, and robotics, offering a sustainable solution to the challenges posed by the decline in pollinators and agricultural labor shortages.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "UAV remote sensing-driven precision variable management in cotton: technological framework, applications, and research outlook",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Zhang L",
+            "Wang Y",
+            "Xue X",
+            "Huang W"
+          ],
+          "abstract": "This review focuses on unmanned aerial vehicle (UAV) remote sensing–driven precision variable management in cotton fields. It systematically examines the key processes and engineering constraints from observable indicators to executable prescriptions within the closed loop of sensing, prescription, execution, and quality feedback. First, the review back-derives observable quantities and payload configurations from task requirements. It compares RGB, multispectral, hyperspectral, thermal infrared, and LiDAR sensing modes in terms of coverage, resolution, and temporal window, and highlights the value of multisource information in reducing prescription uncertainty under strict geometric co-registration. Second, it summarizes the scale transformation from ground sample distance (GSD) to control units, proposing that denoising and connectivity purification should be completed within the computational domain before aggregation to achieve an effective prescription resolution. Spatial foresight compensation is further introduced to mitigate end-to-end latency, preventing high-frequency toggling and striping coverage. Furthermore, the review summarizes three prescription modeling paradigms (index, mechanism, and learning) and clarifies their complementarity, strengths, limitations, and suitable use cases. On the execution side, the review analyzes how prescription encoding interacts with onboard decoding constraints. It covers RTK/GNSS positioning, PWM frequency and duty-cycle stability ranges, pressure and flow dynamics, droplet spectrum categories, and operational meteorological windows, and provides practical recommendations on the minimum executable patch size and dual-threshold hysteresis. Overall, UAVs can reliably support monitoring, decision-making, and execution in cotton fields characterized by short operational windows and fine spatial heterogeneity. Establishing prescription-level metadata and standardized quality feedback mechanisms is essential to enable cross-field, cross-season generalization and large-scale implementation.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Application of unmanned aerial vehicle optical remote sensing in crop nitrogen diagnosis: A systematic literature review",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Li D",
+            "Yang S",
+            "Du Z",
+            "Xu X"
+          ],
+          "abstract": "Nitrogen (N) is an essential nutrient that profoundly impacts crop growth, yield, and overall quality. Misapplication of N fertilizers can negatively affect crop productivity and lead to adverse environmental outcomes. Given this challenge, unmanned aerial vehicle (UAV) remote sensing has steadily evolved into a cost-effective substitute for conventional destructive field sampling and laboratory analysis when determining crops’ N status. This paper presents a comprehensive literature review synthesising current and potential physiological and spectral indicators for assessing crop N status and comparing their respective attributes. Moreover, it scrutinizes the advantages and disadvantages of four distinct categories of crop N retrieval methodologies. This study described the processing flow of UAV images and compared the advantages and disadvantages of different UAV platforms and photogrammetry software. Additionally, the study analyzes the applications and developmental prospects of commonly employed UAV optical sensorsand multi-sensor information fusion technologies in monitoring crop N status. Finally, the paper delves into the primary challenges and prospective directions concerning assessing crop N status via UAV optical remote sensing. The purpose of this research review extends beyond offering theoretical and technical backing; it seeks to guide practical implementation strategies to foster the adoption and effective use of UAV optical remote sensing in evaluating crop N status.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A review of unmanned aerial vehicle based remote sensing and machine learning for cotton crop growth monitoring",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Aierken N",
+            "Yang B",
+            "Li Y",
+            "Jiang P"
+          ],
+          "abstract": "Cotton is one of the world's most economically significant crops. Evaluating and monitoring cotton crop growth play vital roles in precision agriculture. Unmanned aerial vehicle (UAV) based remote sensing, when integrated with machine learning technologies, exhibits considerable promise for crop growth management. Despite these technologies' substantial impact on cotton production, there exists a scarcity of consolidated information regarding various methods used. This paper offers a comprehensive review and analysis focused on methods for monitoring and evaluating cotton growth using UAV-based imagery combined with machine learning techniques. We synthesize the existing research from the past decade within this context, particularly discussing data acquisition strategies, preprocessing methods necessary for handling UAV-acquired images effectively, and a range of machine learning models applied. This investigation offers a comprehensive outlook that could guide future research efforts towards more efficient and sustainable agricultural practices in cotton production, leveraging state-of-the-art technology.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Frost management in agriculture with advanced sensing, modeling, and artificial intelligent technologies: A review",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Hua W",
+            "Heinemann P",
+            "He L"
+          ],
+          "abstract": "Frost poses a major threat to agricultural economies through its adverse impact on crop yields. Smart and high-efficiency frost management including pre-frost prediction, in-process monitoring, timely protection, and post-frost evaluation can assist growers in mitigating the impact of frost damage. Due to the unpredictable characteristics of frost, traditional management strategies have limited capacity to timely and autonomously implement frost protection methods. In recent years, the development of machine learning (ML), the Internet of Things (IoT), cyber-physical systems (CPS), mathematical modeling, and cutting-edge robotics i.e., unmanned aerial vehicle (UAV) and unmanned ground vehicle (UGV) allows great improvements of frost protection performance. This review presents a comprehensive survey of these state-of-the-art technologies applied to frost management in plants. Of the 253 papers reviewed, 8.7% were published before 2000, 13.4% and 45.1% were published between 2001 and 2010 and between 2011 and 2020, and 32.8% were published after 2020, suggesting that this research area is rapidly growing in recent decades. In this survey, we found that fruit trees and arable crops were the most studied frost-damaged crop types, accounting for 41.4% and 25.3% of the research papers specifying the studied crops. The machine learning-powered frost forecasting and IoT/CPS-based frost monitoring and protection are discussed. In addition, non-destructive image sensing techniques for post-frost detection and evaluation, and advanced mathematical modeling for the improvement of frost protection performance are analyzed. Finally, the current challenges and the opportunities in future research for integrated, intelligent, and autonomous frost management in large-scale fields are summarized.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Artificial intelligence in sugarcane breeding: A comprehensive review of applications, tools, and future prospects",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Kona P",
+            "Vinayaka",
+            "Ramesh",
+            "Anna Durai A"
+          ],
+          "abstract": "Sugarcane is a high-value industrial crop vital for sugar and biofuel production, yet increasingly constrained by climate variability, biotic and abiotic stresses, soil degradation, and inefficient input use. Traditional breeding and crop management approaches are often slow, labour-intensive, and less precise, emphasizing the need for digital transformation in sugarcane agriculture. AI now offers powerful tools to accelerate genetic improvement, enhance stress resilience, and optimize resource-use efficiency. This review synthesizes recent advances in AI applications across the sugarcane improvement pipeline, including high-throughput phenotyping, genomic prediction, digital crop monitoring, and AI-driven decision-support systems. ML and DL models enable automated, accurate prediction of key traits such as biomass, canopy temperature, nitrogen status, and sugar recovery using UAV, satellite, and proximal sensing data. AI-powered genomic selection approaches leveraging convolutional networks, transformers, and attention mechanisms improve prediction accuracy for yield, ratooning ability, and stress tolerance by integrating SNPs, pedigree, and multi-environment datasets. Emerging innovations such as digital twins, multimodal data fusion, reinforcement learning-based irrigation scheduling, and climate-smart advisory models further strengthen real-time crop intelligence. The integration of blockchain-enabled breeding databases, FAIR data standards, and interoperable analytics pipelines supports scalable and collaborative research. Literature analysis reveals 15-30% gains in selection efficiency, >90% accuracy in disease detection, and phenotyping cost reductions of up to 70%. Key challenges remain, including scarce annotated datasets, genotype × environment complexity, model interpretability, and adoption barriers for smallholders. A future roadmap is proposed featuring multimodal foundation models, edge-AI deployment, and explainable breeder dashboards. AI is redefining sugarcane research from reactive to predictive, enabling climate-resilient, sustainable, and profitable production systems.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A bibliographic study of integrating IoT and geospatial modelling for sustainable smart agriculture in developed countries: Focus on Australia",
+          "journal": "",
+          "pub_year": "2026",
+          "authors": [
+            "Mamun Q",
+            "Zaman A",
+            "Ip RHL",
+            "Haque KMS"
+          ],
+          "abstract": "Integrating the Internet of Things (IoT) and geospatial modelling technologies is pivotal for advancing sustainable smart agriculture, particularly in resource-constrained environments like Australia. This systematic literature review examines the adoption and impact of these technologies in agriculture across Australia and select developed countries. Through an extensive analysis of 172 peer-reviewed articles published between 2013 and 2023, this study identifies key technological advancements such as unmanned aerial vehicles (UAVs), consumer-grade cameras (RGB cameras), and satellite platforms (Sentinel-2, LANDSAT-8) that have significantly influenced agricultural practices. The findings reveal Australia’s progress in adopting these technologies but also highlight gaps compared to countries like Germany and the USA, especially in using UAVs, Synthetic Aperture Radar (SAR) and RGB cameras. The study underscores Australia’s need to enhance its technological capabilities, particularly resource management, to foster more efficient and sustainable agricultural practices. This review provides valuable insights for policymakers, researchers, and technology providers, aiming to drive innovation and improve agricultural outcomes in the face of growing environmental challenges.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Enhancing precision agriculture with advanced variable-rate spraying and autonomous vehicles: A comprehensive review",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Hucheina I",
+            "Han X",
+            "Zhang Z",
+            "Xu M"
+          ],
+          "abstract": "The integration of advanced Variable-Rate Spraying (VRS) technologies with Unmanned Ground Vehicles (UGVs) represents a big step toward Precision Agriculture (PA). This combination improves efficiency and promotes sustainability in modern farming practices. The review examines the latest advancements and applications of VRS in autonomous agricultural systems and offers insights into how these technologies are reshaping the agricultural landscape. PA utilizes tools such as Global Positioning Systems (GPS), Light Detection and Ranging (LiDAR), and machine vision to apply agrochemicals, thereby optimizing pest control, fertilization, and more accurate crop management overall. However, while VRS holds excellent promise, important challenges remain, particularly in the areas of sensor data integration, real-time decision-making, and the coordination of vehicle movement with the spraying operation. This review explores the foundational principles of VRS, the role of Artificial Intelligence (AI) in enhancing these systems, and their transformative impact on modern farming practice. Through detailed case studies, this review shows that significant improvements in resource efficiency and environmental sustainability can be achieved through VRS. It also emphasizes the potential of integrating VRS with autonomous vehicles to revolutionize agriculture by analyzing current implementations and exploring future research directions. The paper presents a comprehensive management approach that can improve economic viability and promote ecological responsibility, paving the way for a more sustainable future in farming.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Drones in agriculture: A review and bibliometric analysis",
+          "journal": "",
+          "pub_year": "2022",
+          "authors": [
+            "Rejeb A",
+            "Abdollahi A",
+            "Rejeb K",
+            "Treiblmaier H"
+          ],
+          "abstract": "Drones, also called Unmanned Aerial Vehicles (UAV), have witnessed a remarkable development in recent decades. In agriculture, they have changed farming practices by offering farmers substantial cost savings, increased operational efficiency, and better profitability. Over the past decades, the topic of agricultural drones has attracted remarkable academic attention. We therefore conduct a comprehensive review based on bibliometrics to summarize and structure existing academic literature and reveal current research trends and hotspots. We apply bibliometric techniques and analyze the literature surrounding agricultural drones to summarize and assess previous research. Our analysis indicates that remote sensing, precision agriculture, deep learning, machine learning, and the Internet of Things are critical topics related to agricultural drones. The co-citation analysis reveals six broad research clusters in the literature. This study is one of the first attempts to summarize drone research in agriculture and suggest future research directions.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A comprehensive review on tree detection methods using point cloud and aerial imagery from unmanned aerial vehicles",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Kuang W",
+            "Ho HW",
+            "Zhou Y",
+            "Suandi SA"
+          ],
+          "abstract": "Unmanned Aerial Vehicles (UAVs) have been widely used in agriculture and forest management with high cost-effectiveness. While numerous reviews have explored UAVs in agroforestry, most focus on platforms, sensors, accuracy assessment, and data collection. This paper shifts attention to tree detection methods applied to data collected by UAVs. Typically, tree detection methods are directly applied to two types of data: point cloud and image. These data are acquired through the Light Detection and Ranging (LiDAR) sensor and camera. Moreover, point cloud data can be collected directly by LiDAR or indirectly transformed from images using Digital Aerial Photogrammetry (DAP) techniques. This paper analyzes and concludes the comparison and combination of LiDAR-based and DAP-based point cloud data applications. For methods utilizing images directly, the paper classifies them based on whether they employ Deep Learning (DL) methods. Consequently, all methods fall into two broad categories: Point cloud-based methods and image-based methods, further subdivided into LiDAR-based, DAP-based, DL-based, and Classic-based methods. Recent studies on tree detection conducted with various methods have been reviewed. According to our statistics, the employment of DL methods in image-based detection has emerged as a predominant trend, comprising 51.7% of the total number of tree detection studies up to 2023. Focusing on detection methods, this review introduces the specifics of mainstream methods, compares different methods, and explores their application fields. Additionally, the paper establishes the typical tree detection workflow based on point cloud and image data. This work aims to assist researchers and farmers in quickly understanding the mechanisms of existing detection methods. It is a reference for choosing a suitable starting point for their work.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Modern computational approaches for rice yield prediction: A systematic review of statistical and machine learning-based methods",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "De Clercq D",
+            "Mahdi A"
+          ],
+          "abstract": "Rice is a critical food source for over half the global population, making yield forecasting important for food security and agricultural planning. Advances in statistical, machine learning, and deep learning approaches, coupled with data sources such as hyperspectral and UAV-derived imagery, have transformed the practice of rice yield forecasting. This review assesses the effectiveness of such data-driven approaches for rice yield prediction, focusing on model accuracy, scalability, and generalizability, while identifying existing gaps and future directions. A systematic review of 156 studies was conducted using PRISMA guidelines, covering machine learning models such as Neural Networks, Random Forest, and Support Vector Machines. The input data comprised satellite-based indices (e.g., NDVI, MODIS), climate variables (precipitation, temperature), and ground observations. Performance metrics, such as R2, MAE, and MAPE, were analyzed to evaluate model performance across various regions and conditions. Neural Networks and Random Forest models were the most commonly used, with satellite and climate variables being integral to predictions. Key challenges identified include limited data availability, overfitting, and difficulty in generalizing models across regions and rice cultivars. Several gaps remain in standardizing evaluation metrics, incorporating ground-truth data, and adapting models for real-world agricultural decision-making. Future research should focus on integrating multiple data sources, enhancing model scalability, and developing frameworks for better uncertainty quantification. Addressing these challenges can enable AI-driven models to better support agricultural management and policy, improving resource allocation and food security in the face of climate variability.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A review of unmanned aerial vehicle-based methods for plant stand count evaluation in row crops",
+          "journal": "",
+          "pub_year": "2022",
+          "authors": [
+            "Pathak H",
+            "Igathinathane C",
+            "Zhang Z",
+            "Archer D"
+          ],
+          "abstract": "Plant stand count helps in estimating the yield and evaluating the planter’s efficiency and seed quality. Traditional methods of counting the plants by manual measurement are time-consuming, laborious, and error-prone. In contrast, the ground-based sensing methods are limited to smaller spaces. High spatial resolution images obtained from unmanned aerial vehicles (UAV) can be used in conjunction with computer vision algorithms to evaluate plant stand count, as it directly influences the yield. In spite of the importance of high-throughput plant stand count in row crop agriculture, no synthesized information in this specific subject matter is available. Therefore, the objective of this paper was to perform a systematic literature review of the current studies that focus on evaluating plant stand count using UAV imagery to provide well-synthesized information, identify research gaps, and provide suitable recommendations. In this study, a comprehensive literature search was performed on three academic databases (Agricola, Web of Science, and Scopus), and a total of 29 articles were found based on search terms and selection criteria for review. From the systematic review, it can be concluded that: an appropriate stage after plant emergence without canopy overlap is necessary for image acquisition; optimal flying height should be selected to balance the field coverage and accuracy; L*a*b* color space can provide better segmentation; hyperspectral camera imagery can provide good discrimination; deep learning with data augmentation and transfer learning models can be used to reduce the computational time and resources; the stand count methodology that is successful with corn and cotton could be extended to other row crops and horticultural crops; and application of direct image processing and use of open-source platforms is required for stakeholder participation. The review will be helpful to the farmers, producers, and researchers in selecting and employing the UAV-based algorithms for evaluating plant stand count.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Detection and monitoring wheat diseases using unmanned aerial vehicles (UAVs)",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Joshi P",
+            "Sandhu KS",
+            "Singh Dhillon G",
+            "Chen J"
+          ],
+          "abstract": "Wheat is a major grain crop cultivated worldwide, and its production is influenced by various diseases and pests, leading to significant production losses. Timely disease detection in wheat is crucial for farmers to apply effective control measures and prevent disease spread and potential reduction of yield and quality. However, conventional disease detection typically demands trained professionals and sophisticated laboratory equipment for accurate identification, making it economically unfeasible for large-scale wheat cultivation. In recent years, various research efforts have focused on finding alternative methods for disease detection in wheat using Unmanned Aerial Vehicles (UAVs) in conjunction with deep learning and image processing techniques. Nevertheless, there is a notable absence of comprehensive studies that review and compare these various approaches. Our article seeks to bridge this gap by providing a comparative analysis of different types of UAVs, sensors, image processing methods, and classification techniques employed in wheat disease detection. Additionally, we delve into the opportunities and challenges associated with the use of UAVs as tools for disease monitoring in wheat cultivation. Our review shows the potential of UAVs for automated disease detection and monitoring in wheat.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "UAS-based remote sensing for agricultural Monitoring: Current status and perspectives",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Wang J",
+            "Zhang S",
+            "Lizaga I",
+            "Zhang Y"
+          ],
+          "abstract": "Timely and accurate acquisition of field crop growth and environmental information is essential for effective and accurate crop management. Low-altitude unmanned aerial system (UAS) remote sensing technology offers unparalleled advantages in obtaining crop images of different scales making it a vital tool for agricultural information monitoring. Additionally, machine learning (ML) and deep learning (DL) have significantly enhanced the efficiency and potential of UAS, especially for agricultural monitoring. This review aims to provide a comprehensive analysis by integrating bibliometric insights and thematic exploration to deepen our understanding of the research landscape and guide future investigations. We check commonly used UAS types and sensors, summarizing the advantages of UAS remote sensing in agricultural monitoring. Furthermore, critical examinations of the shortcomings observed in current research were also discussed. To further advance and optimize technology, analysis and monitoring methods, we identify crucial future research needs and directions: (1) Advancements in equipment and application scenarios, (2) Enhanced exploration of UAS multi-source data fusion, (3) Developments in methodology for agricultural monitoring, and (4) Expanding the scope of remote sensing applications in agricultural monitoring. The first two advancements will provide sufficient discriminative information, while the latter improvements will enhance the efficiency and generalizability of ML and DL methods for processing multi-platform remote sensing data. These developments will broaden the application of low-altitude UAS remote sensing in precision agriculture for improved crop information acquisition and analysis.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Advancements in variable rate spraying for precise spray requirements in precision agriculture using Unmanned aerial spraying Systems: A review",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Taseer A",
+            "Han X"
+          ],
+          "abstract": "Pesticides suppress pest populations and maintain agricultural yield; however, their overuse causes ecological damage. To mitigate the ecological damage caused by the overuse of pesticides, this paper explores the application of a precise and adaptable technique known as unmanned aerial spraying system (UASS)-based variable rate spraying (VRS). Herein, the current state of precision agriculture is examined, and the application of UASS in variable rate spraying is discussed. Then, the role of advanced sensors, including multispectral and hyperspectral technologies, in optimizing UASS-based VRS missions is studied, followed by the challenges in UASS-based spraying, ranging from technical intricacies to regulatory considerations, and related solutions. In addition to delving into pesticides, the paper explores alternative solutions such as herbicides, encompassing an integrated approach that aligns with sustainable farming practices for more effective pest management. VRS has advantages, including increased yields, reduced resource usage, and environmental sustainability. This paper concludes by delineating current challenges and envisioning future innovations, spotlighting ongoing studies on sensor technology and AI-driven flow rate optimization. This review provides insights into UASS-based VRS for precision agriculture.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Review and analysis of state of the art, challenges, and opportunities concerned with development of drawbar dynamometer for tractor platforms",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Shafaei SM",
+            "Mousazadeh H"
+          ],
+          "abstract": "A profound insight into fundamental principle, historical perspective, recent attempts (state of the art) and future research opportunities concerned with development of drawbar dynamometer for tractor platforms (vehicles and robots) are conducted within framework of present review research. The research systematically reviews and analyses 934 official documents published over past one century (1924–2024). Descriptions in accordance with advantages and disadvantages of six conventional types of the dynamometer (portable spring, portable hydraulic, mountable electrical, portable electrical, portable load cell, and portable vehicle dynamometer) with various transducers (spring, pressure gauge, and strain gauge) and fixtures (hydraulic cylinder, drawbar hinge, circular ring, extended octagonal ring, double extended octagonal ring, rectangular frame, shaped frame, and load pin) are expounded from different points of view. Salient results of the research elucidate that development of portable electrical dynamometer was notably higher than other ones. Howbeit, application of portable load cell dynamometer has been generally accepted by research community. Future researches must be oriented toward development of novel type of transducers for smart contact and noncontact measuring (fiber Bragg grating, vibration, self-inductance eddy current, radiated acoustic, microwave interferometric radar, three-dimensional laser scanning, and vision system method) of drawbar pull. The transducers of these measuring methods should be developed based on the ISO 11783 and IEEE 1451 standards. Meanwhile, the transducers and data acquisition unit can be linked by means of fifth or sixth generation of communication technology of Internet of Things. Overall, it can be strongly asserted that the research results are not only applicable for drawbar pull measuring of manned and unmanned tractor platforms, but also profitable for sensor development associated with measuring of axial pulling force.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "42657150",
+          "pmcid": "PMC7619405",
+          "doi": "10.1016/j.compag.2025.110568",
+          "title": "Holstein-Friesian re-identification using multiple cameras and self-supervision on a working farm.",
+          "journal": "",
+          "pub_year": "2025",
+          "authors": [
+            "Yu P",
+            "Burghardt T",
+            "Dowsey AW",
+            "Campbell NW"
+          ],
+          "abstract": "We present MultiCamCows2024, a farm-scale image dataset filmed across multiple cameras for the biometric identification of individual Holstein-Friesian cattle exploiting their unique black and white coat-patterns. Captured by three ceiling-mounted visual sensors covering adjacent barn areas over seven days on a working dairy farm, the dataset comprises 101,329 images of 90 cows, plus underlying original CCTV footage. The dataset is provided with full computer vision recognition baselines, that is both a supervised and self-supervised learning framework for individual cow identification trained on cattle tracklets. We report a performance above <b>96%</b> single image identification accuracy from the dataset and demonstrate that combining data from multiple cameras during learning enhances self-supervised identification. We show that our framework enables automatic cattle identification, barring only the simple human verification of tracklet integrity during data collection. Crucially, our study highlights that multi-camera, supervised and self-supervised components in tandem not only deliver highly accurate individual cow identification, but also achieve this efficiently with no labelling of cattle identities by humans. We argue that this improvement in efficacy has practical implications for livestock management, behaviour analysis, and agricultural monitoring. For reproducibility and practical ease of use, we publish all key software and code including re-identification components and the species detector with this paper, available at https://tinyurl.com/MultiCamCows2024.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Development and trends of chicken farming robots in chicken farming tasks: A review",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Yang D",
+            "Cui D",
+            "Ying Y"
+          ],
+          "abstract": "Chicken farming plays a crucial role in the chicken industry. As the market demand for chicken products continues to grow, chicken farming is expanding on a larger scale to meet production needs. To address the challenges posed by the increased workload and labor shortages in chicken farming, chicken farming is transitioning towards standardization, automation, and intelligence. The rapid development of mobile robot technology offers solutions for the automated and intelligent execution of tasks in various scenarios. The automated and intelligent execution of farming tasks by robots holds significant importance in terms of liberating labor, implementing standardization and stable production, ensuring animal welfare, and enhancing production efficiency. In this review, the current situation in the chicken industry and the challenges encountered in implementing automation and intelligence in chicken farming tasks have been summarized to fully illustrate the important role of robots in the automation and intelligence of chicken farming. Based on the proposed categorization that considers the generality of robot technology, we review the application of general-purpose robotic technologies in chicken farming, such as localization, mapping, path planning, control, and interaction technology. Additionally, we explore the development of task-specific robotic technologies for various chicken farming tasks, including inspection, dead chicken picking, chicken house cleaning, and floor egg picking. Some tables are used to record and summarize certain technologies. We have identified that there are still many challenges to overcome in order to achieve mature and stable operation of robots in chicken farming. These challenges include significant technology homogeneity and a lack of attention to the characteristics of scenes and objects in chicken farming environments. To ultimately achieve the goal of an intelligent unmanned chicken farming system, future research priorities and development trends have been highlighted.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "IoT-based agriculture management techniques for sustainable farming: A comprehensive review",
+          "journal": "",
+          "pub_year": "2024",
+          "authors": [
+            "Shahab H",
+            "Iqbal M",
+            "Sohaib A",
+            "Ullah Khan F"
+          ],
+          "abstract": "The sustainable development goals (SDGs) of the United Nations seek to promote an agriculture sector that can lead change on both a local and global scale. By helping farmers to produce more food sustainably, Internet of Things (IoT)-based agriculture management solutions are significantly contributing to the achievement of these SDGs. By 2050, the world's population is expected to reach 9.7 billion, necessitating a 60% increase in food production efficiency and security in order to meet the growing population's demands. Smart farming powered by the IoT and utilizing artificial intelligence (AI) and machine learning (ML) algorithms is becoming a viable and sustainable method for increasing agricultural productivity and reducing environmental impact. The newest research and development initiatives in IoT-based smart farming are summarized in this comprehensive review article, along with how they might change the agricultural sector. The study gives a general overview of the machine abilities that smart farming is supported by, including perception, reasoning and learning, communication, task planning and execution, and systems integration. The use of robots and unmanned aerial vehicles (UAVs) in diverse agricultural contexts is also demonstrated in the paper, indicating the potential for improved productivity and diminished environmental effect. The report concludes by highlighting the significance of utilizing wireless communication LoraWan technology in the creation of smart systems that can further enable sustainable agriculture management.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A review on plant high-throughput phenotyping traits using UAV-based sensors",
+          "journal": "",
+          "pub_year": "2020",
+          "authors": [
+            "Xie C",
+            "Yang C"
+          ],
+          "abstract": "The current methods of phenotyping for breeding lines require a lot of time, labor and cost. In recent years, unmanned aerial system (UAS) has paved the way for the development of field high-throughput phenotyping for crops rapidly. Different sensors such as regular RGB camera (Red, Green and Blue), multispectral imaging camera (several wavebands), hyperspectral imaging camera (hundreds and even thousands of wavebands), thermal imaging sensor and light detection and ranging (LiDAR) sensor can be placed on unmanned aerial vehicle (UAV) to collect remote sensing data in field-scale trials. Based on this technique, the plant traits (e.g., yield, biomass, height, and leaf area index) can be estimated non-destructively, which is critical for high-throughput phenotyping in agriculture. Compared with ground vehicle-based sensors, UAS can increase throughput and frequency for phenotyping. It is low-cost and could provide high-resolution images compared with satellite-based technique. Based upon the phenotypic traits, those crops with high yield and strong stress resistance (e.g., disease resistance and salt resistance) can be selected, which could finally improve the production. This paper talked about the plant high-throughput phenotyping traits based on the sensors on the UAV. Also, the challenges and obstacles of UAV (e.g., flight safety, flight altitude, flight time, and sensor accuracy) were analyzed. In order to provide the updated information of the relationships between remote sensing information taken from UAV and plant phenotyping traits, we summarized the sensors, plants and traits reported in previous research articles. As a result, the review can be very useful for researchers to use appropriate UAV-based sensors to carry out plant phenotyping experiments, and for farmers to use this advanced technology in managing agricultural production.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Proposal for a framework to manage the barriers that hinder the development of agriculture 4.0 in the agricultural production chain",
+          "journal": "",
+          "pub_year": "2023",
+          "authors": [
+            "da Silveira F",
+            "Barbedo JGA",
+            "da Silva SLC",
+            "Amaral FG"
+          ],
+          "abstract": "Agriculture 4.0 technologies like the internet of things, machine learning, unmanned aerial vehicles, big data analytics, robotics, and artificial intelligence can benefit all stages and processes of the agricultural production chain. However, there are no suitable frameworks aimed at creating strategies to overcome the barriers that hinder agriculture 4.0. In developing countries, discussions about this scenario are less comprehensive and require more attention. This is the case of Brazil, one of the major players in agribusiness in the world, which has great potential to expand the reach of agriculture 4.0. The objective of this research is to propose a framework to manage the barriers to the introduction of agriculture 4.0 to the agricultural production chain in the southern region of Brazil. Twenty-five barriers were selected through a Systematic Literature Review (SLR). The barriers were validated through the perception of farmers, and a confirmatory factor analysis was adopted in the validation process. Next, specialists in the field developed contextual relationships between the barriers. The Interpretive Structural Modeling (ISM) method was applied, as well as the Matrix Impact of Cross Multiplication Applied to Classification (MICMAC) analysis, which allowed identifying the barriers of agriculture 4.0 that have a high driving power and those that are dependent. The proposed framework shows the hierarchy between the barriers of agriculture 4.0, highlighting their different relationships and thus highlighting which ones should be prioritized for a more successful implementation. This study provides a better understanding of the existing literature on the barriers of agriculture 4.0 and identifies the practical implications that affect its implementation. It is hoped that this study will serve as a guide to the implementation of agriculture 4.0 by helping to direct the efforts towards the removal of the most important barriers.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Application of intelligent and unmanned equipment in aquaculture: A review",
+          "journal": "",
+          "pub_year": "2022",
+          "authors": [
+            "Wu Y",
+            "Duan Y",
+            "Wei Y",
+            "An D"
+          ],
+          "abstract": "The rapid development of intelligent and unmanned technology has been applied in various fields including aquaculture. Intelligent and unmanned technologies create new opportunities and challenges for the production of intelligent fisheries. This paper focuses on the four major aspects of deep-sea aquaculture including intelligent feeding, water quality detection, biomass estimation, and underwater inspection, reviews their development process from the traditional manual way to mechanization, then to automation, and finally to unmanned, intelligent equipment. The convenience, efficiency, and precision of each intelligent device in practical application are also discussed. In addition, the main factors limiting the large-scale application of intelligent and unmanned equipment in the aquaculture industry, as well as the future development trend of aquaculture robots are highlighted.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Unmanned airboat technology and applications in environment and agriculture",
+          "journal": "",
+          "pub_year": "2022",
+          "authors": [
+            "Liu Y",
+            "Wang J",
+            "Shi Y",
+            "He Z"
+          ],
+          "abstract": "The rapid development of new technologies such as automatic control technology, sensor technology, and artificial intelligence(AI) has contributed to the development of unmanned airboats(UA) and their applications in recent years. UA has the characteristics of lightness, flexibility, and little environmental interference. It has been significant for accomplishing automatic environmental monitoring and agricultural production tasks, especially when the water environment is complex and challenging for traditional unmanned surface vehicles(USVs). This review focuses on the challenges faced in the development of UA and proposes specific targeted countermeasures and suggestions. The structure of the UA was first presented systematically, then its applications in environmental monitoring and agricultural production were introduced and summarized comprehensively. Finally, the challenges and prospects of UA were examined in detail. This review can provide theoretical and technical support to promote the applications of UA for automated operation.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Information perception in modern poultry farming: A review",
+          "journal": "",
+          "pub_year": "2022",
+          "authors": [
+            "Wu D",
+            "Cui D",
+            "Zhou M",
+            "Ying Y"
+          ],
+          "abstract": "Poultry farming is an essential industry of animal husbandry, which is developing in the direction of scale, intelligence and unmanned. Intelligent information perception ideas for different application scenarios are stimulated with the rapid development of sensors, information communication and robotics technologies and artificial intelligence-based information processing technologies worldwide. Intelligent perception of information in the poultry farming process is important for the liberation of labor, safeguarding animal welfare, and improving the automation and efficiency of poultry farming. In this review, the information perception framework in modern poultry farming has been analyzed to fully illustrate the important role of information perception in modern poultry farming. In addition, we have reviewed the research of information perception technology in poultry farming in 26 countries around the world. According to the different research goals, it is mainly divided into five aspects: individual poultry target perception, behavior recognition, health and environmental monitoring, and breeding-related robots. Some tables are provided to summarize and review research information on different topics. We found that for the information perception in poultry breeding, many challenges still need to be solved, such as the accurate perception of poultry individual information in complex environment, multi-scale monitoring of poultry house environment, intelligent disease diagnosis and exception handling, robot function expansion and multi-robot coordination. To achieve the goal of accurate, efficient, and intelligent perception of information in the unmanned poultry farming system, we have also pointed out the future research focus and development trends respectively by combining the characteristics of different problems.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "34381288",
+          "pmcid": "PMC8329933",
+          "doi": "10.1016/j.compag.2021.106262",
+          "title": "A multifunctional matching algorithm for sample design in agricultural plots.",
+          "journal": "",
+          "pub_year": "2021",
+          "authors": [
+            "Ohana-Levi N",
+            "Derumigny A",
+            "Peeters A",
+            "Ben-Gal A"
+          ],
+          "abstract": "Collection of accurate and representative data from agricultural fields is required for efficient crop management. Since growers have limited available resources, there is a need for advanced methods to select representative points within a field in order to best satisfy sampling or sensing objectives. The main purpose of this work was to develop a data-driven method for selecting locations across an agricultural field given observations of some covariates at every point in the field. These chosen locations should be representative of the distribution of the covariates in the entire population and represent the spatial variability in the field. They can then be used to sample an unknown target feature whose sampling is expensive and cannot be realistically done at the population scale. An algorithm for determining these optimal sampling locations, namely the multifunctional matching (MFM) criterion, was based on matching of moments (functionals) between sample and population. The selected functionals in this study were standard deviation, mean, and Kendall's tau. An additional algorithm defined the minimal number of observations that could represent the population according to a desired level of accuracy. The MFM was applied to datasets from two agricultural plots: a vineyard and a peach orchard. The data from the plots included measured values of slope, topographic wetness index, normalized difference vegetation index, and apparent soil electrical conductivity. The MFM algorithm selected the number of sampling points according to a representation accuracy of 90% and determined the optimal location of these points. The algorithm was validated against values of vine or tree water status measured as crop water stress index (CWSI). Algorithm performance was then compared to two other sampling methods: the conditioned Latin hypercube sampling (cLHS) model and a uniform random sample with spatial constraints. Comparison among sampling methods was based on measures of similarity between the target variable population distribution and the distribution of the selected sample. MFM represented CWSI distribution better than the cLHS and the uniform random sampling, and the selected locations showed smaller deviations from the mean and standard deviation of the entire population. The MFM functioned better in the vineyard, where spatial variability was larger than in the orchard. In both plots, the spatial pattern of the selected samples captured the spatial variability of CWSI. MFM can be adjusted and applied using other moments/functionals and may be adopted by other disciplines, particularly in cases where small sample sizes are desired.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "A comprehensive review on recent applications of unmanned aerial vehicle remote sensing with various sensors for high-throughput plant phenotyping",
+          "journal": "",
+          "pub_year": "2021",
+          "authors": [
+            "Fenglei",
+            "Chen S",
+            "Zhang C",
+            "Zhang Y"
+          ],
+          "abstract": "High-throughput phenotyping has been widely studied in plant science to monitor plant growth and analyze the influence of genotypes and environment on plant growth. To meet the demand of large-scale high-throughput phenotyping, unmanned aerial vehicles (UAVs) have been developed for near-ground remote sensing. UAVs based remote sensing has been used for high-throughput phenotyping of various traits of plants. This review focused on the applications of UAVs based remote sensing of different traits with different phenotyping sensors. In this review, the UAVs platforms and the phenotyping sensors were briefly introduced. The applications of UAVs to obtain and analyze plant phenotype traits were introduced and summarized by the traits in a more comprehensive way. A comparison of different phenotyping sensors was conducted. Furthermore, the challenges and future prospects of phenotype information acquisition and data analysis using UAVs as remote sensing platforms were also discussed. Since the current studies from various countries and researchers were fragmented to just explore the feasibility of UAVs based high-throughput phenotyping, this review aimed to provide the researchers and readers the current applications of UAVs for high-throughput phenotyping and how the studies were conducted, provide guidelines for future studies.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Towards automated greenhouse: A state of the art review on greenhouse monitoring methods and technologies based on internet of things",
+          "journal": "",
+          "pub_year": "2021",
+          "authors": [
+            "Li H",
+            "Guo Y",
+            "Zhao H",
+            "Wang Y"
+          ],
+          "abstract": "As a controllable environment, greenhouse has less resource consumption and emission than field crop production and reduced greenhouse gas emissions from agricultural production. Besides, the greenhouse with an intelligent monitoring system has better energy-saving and emission reduction effects. Simultaneously, the intelligent monitoring system can predict the extreme greenhouse environment in advance, reduce diseases and insect pests, reduce the use of pesticides and fertilizers, and provide high-quality food. Researchers are becoming more and more interested in greenhouse monitoring systems, and how to put them into production correctly and effectively is a major challenge. This paper aims to review the intelligent greenhouse monitoring system systematically, serve the data transmission and server processing subsystems by identifying, listing and further explaining the greenhouse environmental parameters and studying the overall design of the greenhouse monitoring system. According to the characteristics of each component of the system, the paper makes a comparative study and obtains its development trend, summarizes the current popular technology and the future development trend of the intelligent monitoring system, and provides support for the research of greenhouse monitoring system. It was found that multi-parameter monitoring is beneficial to achieve effective greenhouse control, and wireless technology has gradually replaced wired mode for data transmission in the environment both inside and outside the greenhouse. Notably, deep learning, big data, and other advanced technologies used in greenhouse monitoring are considered valuable developments, further refine unmanned greenhouse management, and further improve greenhouse construction's energy utilization.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "Assessment for crop water stress with infrared thermal imagery in precision agriculture: A review and future prospects for deep learning applications",
+          "journal": "",
+          "pub_year": "2021",
+          "authors": [
+            "Zhou Z",
+            "Majeed Y",
+            "Diverres Naranjo G",
+            "Gambacorta EMT"
+          ],
+          "abstract": "With the increasing global water scarcity, efficient assessment methods for crop water stress have become a prerequisite to perform precision irrigation scheduling. The 1accessibility of infrared thermal sensor provides a powerful tool to detect and quantify crop water stress. This paper reviews the current practices of infrared thermal imagery utilized to assess crop water stress. Overall, three technological aspects of infrared thermal sensing applications for crop water stress assessment are reviewed along with the challenges and recommendations: (i) introduction of uncooled thermal camera and platforms, including ground-based platform and unmanned aerial vehicles (UAVs) platforms, for thermal imaging acquisition, (ii) strategies of canopy segmentation in thermal imaging used to obtain average canopy temperature for CWSI calculation, (iii) correlation between three forms of crop water stress index (CWSI) i.e. theoretical CWSI (CWSIt), empirical CWSI (CWSIe), and statistic CWSI (CWSIs) and physiological indicators. The emphasis is on imaging process techniques for canopy segmentation in thermal imaging. As a future perspective, the potential use of deep learning approaches to assess crop water stress has been elaborated highlighting the future trends.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "10.1016/j.compag.2019.105119",
+          "title": "Intelligent monitoring and control technologies of open sea cage culture: A review",
+          "journal": "",
+          "pub_year": "2020",
+          "authors": [
+            "Wei Y",
+            "Wei Q",
+            "An D"
+          ],
+          "abstract": "Since open sea cage culture sites are far from shore, the sea situation is complex and changeable, and the monitoring of cage culture water quality, fish behaviour, cage operation and other states is the basis of intelligent control of cage casting, feeding, capture, and cage washing to achieve high yield, high efficiency, and safety of cage farming. First, a cage farming model is introduced for analysis of the needs of intelligent monitoring and control technology. The applications of underwater robots, unmanned aerial vehicles, online monitoring networks and other technologies involved in aquaculture water environment information monitoring are summarized. Secondly, the intelligent management of cages is summarized. This paper demonstrates that cage farming is the trend of aquaculture. In the future, applications will combine information monitoring technology, intelligent control technology, and intelligent equipment technology to realize intelligent, digital, automatic and unmanned operation of cage aquaculture.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "",
+          "title": "High-resolution satellite imagery applications in crop phenotyping: An overview",
+          "journal": "",
+          "pub_year": "2020",
+          "authors": [
+            "Zhang C",
+            "Marzougui A",
+            "Sankaran S"
+          ],
+          "abstract": "Over the past ten years, plant phenotyping technologies that utilize sensing and data mining approaches to estimate crop traits in a high-throughput and objective manner, have been evaluated and applied in different crop improvement and breeding programs. Multiple platforms, from proximal to unmanned aerial systems based remote sensing, have been developed and applied to increase the throughput, efficiency, and objectivity during field phenotyping. In recent years, the development and availability of high-resolution satellite imagery from low-orbit satellites have offered yet another opportunity for phenotyping applications. This review demonstrates the applications of satellite imagery in agricultural production and crop phenotyping and suggests plant traits that can be evaluated using high-resolution satellite imagery. The review summarizes the merits (e.g. rapid/automated data capture from larger and multiple field sites) and challenges (e.g. cloud occlusion) of satellite-based phenotyping in crop breeding programs, and discusses future perspectives/opportunities of high-resolution satellite imagery as a phenotyping tool. High-resolution satellite imagery can serve as a phenotyping tool for the assessment of crop varieties, thus assisting plants breeders in the process of selecting high-yielding, stress (abiotic and biotic) tolerant variety that can contribute to addressing world food demand amidst climate change.",
+          "is_oa": false,
+          "has_full": false,
+          "level": "abs"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "10.1016/j.compag.2019.04.035",
+          "title": "Detection of nutrition deficiencies in plants using proximal images and machine learning: A review",
+          "journal": "",
+          "pub_year": "2019",
+          "authors": [
+            "Barbedo JGA"
+          ],
+          "abstract": "During the last decade, the combination of digital images and machine learning techniques for tackling agricultural problems has been one of the most explored elements of digital farming. In the specific case of proximal images, most efforts have been directed to the detection and classification of plant diseases and crop-damaging pests. Important progress has also been made on the use of close-range images to determine vegetal nutrient status, but because such studies are fewer and more scattered, it is difficult to draw a complete picture on the state of art of this type of research. In this context, a thorough literature search was carried out in order to identify as many relevant investigations on the subject as possible. Every kind of imaging sensor was considered (visible range, multispectral, hyperspectral, chlorophyll fluorescence, etc.), provided that images were captured at close range, thus excluding research using Unmanned Aerial Vehicles (UAVs), airplanes and satellites. A careful analysis of the techniques for detection and classification was carried out and used as basis for an in-depth discussion on the main challenges yet to be overcome. Some directions for future research are also suggested, having as target to increase the practical adoption of this kind of technology.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "10.1016/j.compag.2017.05.001",
+          "title": "An overview of current and potential applications of thermal remote sensing in precision agriculture",
+          "journal": "",
+          "pub_year": "2017",
+          "authors": [
+            "Khanal S",
+            "Fulton J",
+            "Shearer S"
+          ],
+          "abstract": "Precision agriculture (PA) utilizes tools and technologies to identify in-field soil and crop variability for improving farming practices and optimizing agronomic inputs. Traditionally, optical remote sensing (RS) that utilizes visible light and infrared regions of the electromagnetic spectrum has been used as an integral part of PA for crop and soil monitoring. Optical RS, however, is slow in differentiating stress levels in crops until visual symptoms become noticeable. Surface temperature is considered to be a rapid response variable that can indicate crop stresses prior to their visual symptoms. By measuring estimates of surface temperature, thermal RS has been found to be a promising tool for PA. Compared to optical RS, applications of thermal RS for PA have been limited. Until recently (i.e., before the advancement of low cost RS platforms such as unmanned aerial systems (UAVs)), the availability of high resolution thermal images was limited due to high acquisition costs. Given recent developments in UAVs, thermal images with high spatial and temporal resolutions have become available at a low cost, which has increased opportunities to understand in-field variability of crop and soil conditions useful for various agronomic decision-making. Before thermal RS is adopted as a routine tool for crop and environmental monitoring, there is a need to understand its current and potential applications as well as issues and concerns. This review focuses on current and potential applications of thermal RS in PA as well as some concerns relating to its application. The application areas of thermal RS in agriculture discussed here include irrigation scheduling, drought monitoring, crop disease detection, and mapping of soil properties, residues and tillage, field tiles, and crop maturity and yield. Some of the issues related to its application include spatial and temporal resolution, atmospheric conditions, and crop growth stages.",
+          "is_oa": false,
+          "has_full": true,
+          "level": "full"
+        }
+      ]
+    }
+  }
+}
