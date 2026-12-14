@@ -1,0 +1,25 @@
+# 白名单模式：只跟踪 文献/图表/论文 三部分
+/*
+!/.gitignore
+!/README.md
+!/文献/
+!/图表/
+!/论文/
+# 论文/ 只收录正文稿件，其余（文献 PDF、CAJ 学位论文、其他资料）不入库
+/论文/*
+!/论文/正文/
+
+# 参考文献 PDF 原文与压缩包（体积过大，不入库）
+*.pdf
+*.caj
+*.zip
+*.pptx
+*.bak.docx
+*.bak2.docx
+*.bak3.docx
+~$*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
