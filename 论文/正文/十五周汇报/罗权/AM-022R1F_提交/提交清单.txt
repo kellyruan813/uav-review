@@ -1,0 +1,17 @@
+AM-022R1F 第四章冻结提交包（2026-12-11）
+
+主稿：
+- Chapter4_EN_Review.docx / .pdf
+- Chapter4_ZH_Review.docx / .pdf
+
+图件：
+- figures/Figure4-1_Final.pptx / .png
+- figures/Figure4-2_Final.pptx / .png
+
+审阅与追溯：
+- Teacher_Comments_Response.md
+- Chapter4_References_and_Claims.md
+- Cross_Chapter_Pending_Issues.md
+- Chapter5_Control_Research_Gaps.md
+
+说明：组内交付冻结版；非投稿版；未声称老师最终批准。
