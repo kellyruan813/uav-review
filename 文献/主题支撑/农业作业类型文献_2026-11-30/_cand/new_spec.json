@@ -1,0 +1,124 @@
+[
+ {
+  "type": "02_播种与种植",
+  "code": "02-01",
+  "file": "02-01_Unknown2026_Agriculture_UAVDirectSeedingDeviceRiceEDEM.pdf",
+  "doi": "10.3390/agriculture16050584",
+  "urls": [
+   "https://www.mdpi.com/2077-0472/16/5/584/pdf"
+  ]
+ },
+ {
+  "type": "03_施肥",
+  "code": "03-01",
+  "file": "03-01_Unknown2022_Agriculture_SingleNeuronPIDUAVFertilizer.pdf",
+  "doi": "10.3390/agriculture12071019",
+  "urls": [
+   "https://www.mdpi.com/2077-0472/12/7/1019/pdf"
+  ]
+ },
+ {
+  "type": "04_授粉",
+  "code": "04-07",
+  "file": "04-07_Unknown2022_Machines_FlowerPollinationDroneVisualNavigation.pdf",
+  "doi": "10.3390/machines10050364",
+  "urls": [
+   "https://www.mdpi.com/2075-1702/10/5/364/pdf"
+  ]
+ },
+ {
+  "type": "04_授粉",
+  "code": "04-08",
+  "file": "04-08_Unknown2023_Agronomy_ArtificialPollinationTechnologiesReview.pdf",
+  "doi": "10.3390/agronomy13051351",
+  "urls": [
+   "https://www.mdpi.com/2073-4395/13/5/1351/pdf"
+  ]
+ },
+ {
+  "type": "05_生长调控",
+  "code": "05-04",
+  "file": "05-04_Unknown2017_RoboticsBiomimetics_AerialPruningMechanism.pdf",
+  "doi": "10.1186/s40638-017-0073-3",
+  "urls": [
+   "https://jrobio.springeropen.com/track/pdf/10.1186/s40638-017-0073-3"
+  ]
+ },
+ {
+  "type": "06_采收",
+  "code": "06-06",
+  "file": "06-06_Unknown2019_Sensors_AerialGraspingLightweightManipulator.pdf",
+  "doi": "10.3390/s19194253",
+  "urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6806222/pdf/"
+  ]
+ },
+ {
+  "type": "02_播种与种植",
+  "code": "02-02",
+  "file": "02-02_Unknown2020_ApplSci_AerialSeedingSystemRapeseed.pdf",
+  "doi": "10.3390/app10248854",
+  "urls": [
+   "https://www.mdpi.com/2076-3417/10/24/8854/pdf"
+  ]
+ },
+ {
+  "type": "02_播种与种植",
+  "code": "02-03",
+  "file": "02-03_Unknown2022_Drones_OilseedRapeAerialSeedingParameterOptimization.pdf",
+  "doi": "10.3390/drones6100303",
+  "urls": [
+   "https://www.mdpi.com/2504-446X/6/10/303/pdf"
+  ]
+ },
+ {
+  "type": "06_采收",
+  "code": "06-06",
+  "file": "06-06_Unknown2019_Sensors_AerialGraspingLightweightManipulator.pdf",
+  "doi": "10.3390/s19194253",
+  "urls": [
+   "https://mdpi-res.com/d_attachment/sensors/sensors-19-04253/article_deploy/sensors-19-04253.pdf"
+  ]
+ },
+ {
+  "type": "01_植物保护",
+  "code": "01-09",
+  "file": "01-09_Unknown2022_Drones_UAVIndependentControlSprayer.pdf",
+  "doi": "10.3390/drones6120383",
+  "urls": []
+ },
+ {
+  "type": "01_植物保护",
+  "code": "01-10",
+  "file": "01-10_Unknown2024_PrecisionAgric_UASSsprayingPerformance.pdf",
+  "doi": "10.1007/s11119-024-10155-8",
+  "urls": []
+ },
+ {
+  "type": "03_施肥",
+  "code": "03-02",
+  "file": "03-02_Unknown2023_Agronomy_AirflowRectificationSpreadingUniformity.pdf",
+  "doi": "10.3390/agronomy13102661",
+  "urls": [
+   "https://www.mdpi.com/2073-4395/13/10/2661/pdf"
+  ]
+ },
+ {
+  "type": "03_施肥",
+  "code": "03-03",
+  "file": "03-03_Unknown2024_Drones_GranularFertilizerSpreadingDepositionModel.pdf",
+  "doi": "10.3390/drones9010016",
+  "urls": [
+   "https://www.mdpi.com/2504-446X/9/1/16/pdf"
+  ]
+ },
+ {
+  "type": "03_施肥",
+  "code": "03-04",
+  "file": "03-04_Unknown2026_Agronomy_MultiRotorUAVGranularSpreadingOptimization.pdf",
+  "doi": "10.3390/agronomy16060662",
+  "urls": [
+   "https://www.mdpi.com/2073-4395/16/6/662/pdf"
+  ]
+ }
+]

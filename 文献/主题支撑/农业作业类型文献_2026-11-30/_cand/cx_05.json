@@ -1,0 +1,903 @@
+[
+ {
+  "doi": "10.3390/rs10060854",
+  "title": "Using Multi-Spectral UAV Imagery to Extract Tree Crop Structural Properties and Assess Pruning Effects",
+  "year": 2018,
+  "venue": "Remote Sensing",
+  "cites": 66,
+  "abstract": " Unmanned aerial vehicles (UAV) provide an unprecedented capacity to monitor the development and dynamics of tree growth and structure through time. It is generally thought that the pruning of tree crops encourages new growth, has a positive effect on fruiting, makes fruit-picking easier, and may increase yield, as it increases light interception and tree crown surface area. To establish the response of pruning in an orchard of lychee trees, an assessment of changes in tree structure, i.e., tree crown perimeter, width, height, area and Plant Projective Cover (PPC), was undertaken using multi-spectral UAV imagery collected before and after a pruning event. While tree crown perimeter, width and area could be derived directly from the delineated tree crowns, height was estimated from a produced canopy height model and PPC was most accurately predicted based on the NIR band. Pre- and post-pruning results showed significant differences in all measured tree structural parameters, including an average decrease in tree crown perimeter of 1.94 m, tree crown width of 0.57 m, tree crown height of 0.62 m, tree crown area of 3.5 m2, and PPC of 14.8%. In order to provide guidance on data collection protocols for orchard management, the impact of flying height variations was also examined, offering some insight into the influence of scale and the scalability of this UAV-based approach for larger orchards. The different flying heights (i.e., 30, 50 and 70 m) produced similar measurements of ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/10/6/854/pdf?version=1527816250",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/10/6/854/pdf?version=1527816250",
+   "https://www.preprints.org/manuscript/201804.0198/v1/download"
+  ]
+ },
+ {
+  "doi": "10.3390/f9030102",
+  "title": "Tree-Stump Detection, Segmentation, Classification, and Measurement Using Unmanned Aerial Vehicle (UAV) Imagery",
+  "year": 2018,
+  "venue": "Forests",
+  "cites": 57,
+  "abstract": " Unmanned aerial vehicles (UAVs) are increasingly used as tools to perform a detailed assessment of post-harvest sites. One of the potential use of UAV photogrammetric data is to obtain tree-stump information that can then be used to support more precise decisions. This study developed and tested a methodology to automatically detect, segment, classify, and measure tree-stumps. Among the potential applications for single stump data, this study assessed the possibility (1) to detect and map root- and butt-rot on the stumps using a machine learning approach, and (2) directly measure or model tree stump diameter from the UAV data. The results revealed that the tree-stumps were detected with an overall accuracy of 68–80%, and once the stump was detected, the presence of root- and butt-rot was detected with an accuracy of 82.1%. Furthermore, the root mean square error of the UAV-derived measurements or model predictions for the stump diameter was 7.5 cm and 6.4 cm, respectively, and with the former systematically under predicting the diameter by 3.3 cm. The results of this study are promising and can lead to the development of more cost-effective and comprehensive UAV post-harvest surveys. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1999-4907/9/3/102/pdf?version=1519750045",
+  "pdfs": [
+   "https://www.mdpi.com/1999-4907/9/3/102/pdf?version=1519750045"
+  ]
+ },
+ {
+  "doi": "10.35251/gjaas.2020.004",
+  "title": "Robotic Manipulation for Specialty Crop Harvesting: A Review of Manipulator and End-Effector Technologies",
+  "year": 2020,
+  "venue": "Global Journal of Agricultural and Allied Sciences",
+  "cites": 57,
+  "abstract": " This paper reviews recent developments in manipulator and end-effector technologies for the robotic harvesting of specialty crops that include fruits, vegetables, nursery crops, and nuts among others. Quantitative performance measures and general review criteria, including methods of crop detachment and end-effector sensing, are used to evaluate technologies and determine state-of-the-art in the field. Challenges affecting commercial implementation, limitations of current mechanical designs, and best practices are then presented. Results of the review show that, in general, robotic manipulation during harvesting has been limited by lack of system optimization and insufficient robustness to position error accumulated during visual localization. Inconsistent reporting practices have also hampered research and development across the field. At the conclusion of the review, some avenues of future research that could potentially lead to improvements in system performance are proposed. Some of the proposed recommendations include specific horticultural practices, the development of modular, multi-functional designs, and the incorporation of robust grasping techniques used in many of today’s robotic hands. ",
+  "oa": true,
+  "oa_url": "https://www.gjaas.org/index.php/GJAAS/article/download/17/11",
+  "pdfs": [
+   "https://www.gjaas.org/index.php/GJAAS/article/download/17/11"
+  ]
+ },
+ {
+  "doi": "10.3390/f10121052",
+  "title": "Forests Growth Monitoring Based on Tree Canopy 3D Reconstruction Using UAV Aerial Photogrammetry",
+  "year": 2019,
+  "venue": "Forests",
+  "cites": 44,
+  "abstract": " Land cover monitoring is a major task for remote sensing. Compared to traditional methods of forests monitoring which mostly use orthophotography from satellites or aircraft, there is very little research on the use of 3D canopy structure to monitor forest growth. Unmanned aerial vehicle (UAV) aerial could be a novel and feasible platform to generate more timely and high resolution forest 3D canopy images. In spring, the forest is supposed to experience rapid growth. In this research, we used a small UAV to monitor campus forest growth in spring at 2-day intervals. Each time, 140 images were acquired and the ground surface dense point cloud was reconstructed at high precision. Excess Green indexes (ExG) was used to extract the green canopy points. The segmented point cloud was triangulated using the greedy projection triangulation method into a mesh and its area was calculated. Forest canopy growth was analyzed at three levels: forest level, selected group level and individual tree level. A logistic curve was used to fit the time series canopy growth. Strong correlation was found R2 = 0.8517 at forest level, R2 = 0.9652 at selected group level and R2 = 0.9606 at individual tree level. Moreover, high correlation was found between canopies. By observing these results, we can conclude that the ground 3D model can act as a useful data type to monitor forest growth. Moreover UAV aerial remote sensing has advantages when monitoring forests in periods when the ground vegetation is ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1999-4907/10/12/1052/pdf?version=1575512470",
+  "pdfs": [
+   "https://www.mdpi.com/1999-4907/10/12/1052/pdf?version=1575512470"
+  ]
+ },
+ {
+  "doi": "10.1109/access.2020.3048374",
+  "title": "End-to-End Automatic Berry Counting for Table Grape Thinning",
+  "year": 2021,
+  "venue": "IEEE Access",
+  "cites": 43,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09311500.pdf",
+  "pdfs": [
+   "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09311500.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/drones7100616",
+  "title": "Efficient YOLOv7-Drone: An Enhanced Object Detection Approach for Drone Aerial Imagery",
+  "year": 2023,
+  "venue": "Drones",
+  "cites": 42,
+  "abstract": " In recent years, the rise of low-cost mini rotary-wing drone technology across diverse sectors has emphasized the crucial role of object detection within drone aerial imagery. Low-cost mini rotary-wing drones come with intrinsic limitations, especially in computational power. Drones come with intrinsic limitations, especially in resource availability. This context underscores an urgent need for solutions that synergize low latency, high precision, and computational efficiency. Previous methodologies have primarily depended on high-resolution images, leading to considerable computational burdens. To enhance the efficiency and accuracy of object detection in drone aerial images, and building on the YOLOv7, we propose the Efficient YOLOv7-Drone. Recognizing the common presence of small objects in aerial imagery, we eliminated the less efficient P5 detection head and incorporated the P2 detection head for increased precision in small object detection. To ensure efficient feature relay from the Backbone to the Neck, channels within the CBS module were optimized. To focus the model more on the foreground and reduce redundant computations, the TGM-CESC module was introduced, achieving the generation of pixel-level constrained sparse convolution masks. Furthermore, to mitigate potential data losses from sparse convolution, we embedded the head context-enhanced method (HCEM). Comprehensive evaluation using the VisDrone and UAVDT datasets demonstrated our model’s efficacy and practica",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/7/10/616/pdf?version=1696236817",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/7/10/616/pdf?version=1696236817"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2024-0005",
+  "title": "Multi-sensor data fusion for autonomous flight of unmanned aerial vehicles in complex flight environments",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 36,
+  "abstract": " The flight environment of unmanned aerial vehicles faces various challenges. To effectively navigate and perform tasks, they need to effectively integrate multiple sensors. This study applies the adaptive weighted average method, combined with data from global positioning system, inertial measurement unit, three-dimensional optical detection and ranging, and uses linear Kalman filtering to smooth the merged velocity data. High-order B-spline curves for route planning and applying flight constraint formulas to better adapt are used to the dynamics of unmanned aerial vehicles. The research results indicated that the improved adaptive weighting algorithm had high comprehensive performance for multi-sensor data fusion, with the highest accuracy, robustness, real-time performance, and consistency of 94.2%, 93.7%, 100%, and 95.6%, respectively. The flight path lengths planned by the A* algorithm and higher-order B-spline curve were 15.7 and 16.3 m, respectively, and the flight time was 8.2 and 7.1 s, respectively. The flight path planned by higher-order B-spline curve was further away from obstacles. The use of adaptive weighted fusion and linear Kalman filtering facilitates the fusion of multi-sensor data, and autonomous flight routes planned using high-order B-spline curves can also meet the needs of unmanned aerial vehicle flight in complex flight environments. ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0005",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0005"
+  ]
+ },
+ {
+  "doi": "10.1109/lra.2022.3176457",
+  "title": "Indirect Force Control of a Cable-Suspended Aerial Multi-Robot Manipulator",
+  "year": 2022,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 29,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://research.utwente.nl/en/publications/599cf32d-a92b-49d6-9ad2-17666f81b2b5",
+  "pdfs": [
+   "https://hal.laas.fr/hal-03664826",
+   "https://iris.uniroma1.it/bitstream/11573/1688353/3/Sanalitro_Preprint_Indirect_2022.pdf"
+  ]
+ },
+ {
+  "doi": "10.1111/2041-210x.14058",
+  "title": "Druid Drone—A portable unmanned aerial vehicle with a multifunctional manipulator for forest canopy and mistletoe research and management",
+  "year": 2023,
+  "venue": "Methods in Ecology and Evolution",
+  "cites": 19,
+  "abstract": " Abstract \n                   \n                     \n                       \n                         The forest canopy, as a biodiversity hotspot with many wildlife habitats, remains a difficult site to access for researchers and forest managers. \n                       \n                       \n                         \n                          Here, we present a novel, small, unmanned aerial vehicle, called the Druid Drone (DD), equipped with a multifunctional manipulator designed for tree crown management and biodiversity research. Its use is demonstrated by studies and the control of the widespread, obligatory hemiparasitic European mistletoe (\n                           Viscum album \n                          L.). The DD provides integrated pest management by canopy surveying, spraying and sampling of leaves/branches for further studies.\n                         \n                       \n                       \n                         \n                          The pilot and operator, using first person view goggles, handle the lightweight backpack‐sized drone (DJI Mavic 2 Pro, Air 2, Phantom 3 or custom Rotorama quadcopter) equipped with a manipulator and five replaceable 3D‐printed functional modules. These include the peripheral high‐resolution\n                           Observer \n                          camera for close, non‐invasive inspection of tree crowns, the entomological\n                           Collector \n                          unit for arthropod trap",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14058",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14058"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture12040552",
+  "title": "Design and Performance Test of a Jujube Pruning Manipulator",
+  "year": 2022,
+  "venue": "Agriculture",
+  "cites": 19,
+  "abstract": " To solve the problems of poor working conditions and high labor intensity for artificially pruning jujube trees, a pruning scheme using a manipulator is put forward in the present paper. A pruning manipulator with five degrees of freedom for jujube trees is designed. The key components of the manipulator are designed and the dimension parameters of each joint component are determined. The homogeneous transformation of the DH parameter method is used to solve the kinematic equation of the jujube pruning manipulator, and the kinematic theoretical model of the manipulator is established. Finally, the relative position and attitude relationship among the coordinate systems is obtained. A three-dimensional mathematical simulation model of the jujube pruning manipulator is established, based on MATLAB Robotics Toolbox. The Monte Carlo method is used to carry out the manipulator workspace simulation, and the results of the simulation analysis show that the working space of the manipulator is −600~800 mm, −800~800 mm, and −200~1800 mm in the X, Y, and Z direction, respectively. It can be concluded that the geometric size of the jujube pruning manipulator meets the needs of jujube pruning in a dwarf and densely planted jujube garden. Then, based on the high-speed camera technology, the performance test of the manipulator is carried out. The results show that the positioning error of the manipulator at different pruning points of jujube trees is less than 10 mm, and the pruning succes",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/12/4/552/pdf?version=1649833760",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/12/4/552/pdf?version=1649833760"
+  ]
+ },
+ {
+  "doi": "10.1186/s40638-017-0073-3",
+  "title": "Aerial pruning mechanism, initial real environment test",
+  "year": 2017,
+  "venue": "Robotics and Biomimetics",
+  "cites": 15,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://jrobio.springeropen.com/track/pdf/10.1186/s40638-017-0073-3",
+  "pdfs": [
+   "https://jrobio.springeropen.com/track/pdf/10.1186/s40638-017-0073-3"
+  ]
+ },
+ {
+  "doi": "10.3390/agriengineering4030040",
+  "title": "Kinematic-Based Multi-Objective Design Optimization of a Grapevine Pruning Robotic Manipulator",
+  "year": 2022,
+  "venue": "AgriEngineering",
+  "cites": 15,
+  "abstract": " Annual cane pruning of grape vineyards is a time-consuming and labor-intensive job, but no mechanized or automatic way has been developed to do it yet. Robotic pruning can be a perfect alternative to human labor. This article proposes a systematic seven-stage procedure to design a kinematically optimized manipulator, named ‘Prubot’, to manage vineyards’ cane pruning. The manipulator structure was chosen, resulting in a 7R (Revolute) manipulator with a spherical shoulder and wrist. To obtain the design constraints, the manipulator task space was modeled. The robot’s second and third link lengths were determined by optimizing the global translational version of the measure of manipulability and the measure of isotropy of the manipulator arm section. Finally, simulations confirmed the appropriateness of the manipulator workspace. Furthermore, sampling-based path planning simulations were carried out to evaluate the manipulator’s kinematic performance. Results illustrated the impressive kinematic performance of the robot in terms of path planning success rate (≅100%). The simulations also suggest that among the eight single-query sampling-based path planning algorithms used in the simulations, Lazy RRT and KPIECE are the best (≤5 s &amp; ~100%) and worst ≥5 s &amp;≤25% path planning algorithms for such a robot in terms of computation time and success rate, respectively. The procedure proposed in this paper offers a foundation for the kinematic and task-based design of a cane pru",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2624-7402/4/3/40/pdf?version=1657175254",
+  "pdfs": [
+   "https://www.mdpi.com/2624-7402/4/3/40/pdf?version=1657175254",
+   "https://scholarworks.montana.edu/bitstreams/1ed1f8d7-1e62-4ef0-a6db-d2871a2b1035/download"
+  ]
+ },
+ {
+  "doi": "10.3389/frobt.2022.980800",
+  "title": "Integrated design of an aerial soft-continuum manipulator for predictive maintenance",
+  "year": 2022,
+  "venue": "Frontiers in Robotics and AI",
+  "cites": 14,
+  "abstract": " \n                    This article presents an integrated concept of an aerial robot used for predictive maintenance in the construction sector. The latter can be remotely controlled, allowing the localization of cracks on wall surfaces and the adaptive deposit of the material for\n                     in situ \n                    repairs. The use of an aerial robot is motivated by fast intervention, allowing time and cost minimizing of overhead repairs without the need for scaffolding. It is composed of a flying mobile platform positioned in stationary mode to guide a soft continuum arm that allows to reach the area of cracks with different access points. Indeed, some constructions have complex geometries that present problems for access using rigid mechanical arms. The aerial robot uses visual sensors to automatically identify and localize cracks in walls, based on deep learning convolutional neural networks. A centerline representing the structural feature of the crack is computed. The soft continuum manipulator is used to guide the continuous deposit of the putty material to fill the microscopic crack. For this purpose, an inverse kinematic model-based control of the soft arm is developed, allowing to estimate the length of the bending tubes. The latter are then used as inputs for a neural network to predict the desired input pressure to bend the actuated soft tubes. A set of experiments was carried out on cracks located on flat and oblique surfaces, to evaluate the actual",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3389/frobt.2022.980800",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9531872/pdf/"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture13081495",
+  "title": "Navigation of Apple Tree Pruning Robot Based on Improved RRT-Connect Algorithm",
+  "year": 2023,
+  "venue": "Agriculture",
+  "cites": 13,
+  "abstract": " Pruning branches of apple trees is a labor-intensive task. Pruning robots can save manpower and reduce costs. A full map of the apple orchard with collision-free paths, which is navigation planning, is essential. To improve the navigation efficiency of the apple tree pruning robot, an improved RRT-Connect algorithm was proposed. Firstly, to address the disadvantage of randomness in the expansion of the RRT-Connect algorithm, a goal-biased strategy was introduced. Secondly, to shorten the path length, the mechanism of the nearest node selection was optimized. Finally, the path was optimized where path redundancy nodes were removed, and Bezier curves were used to deal with path sharp nodes to further reduce the path length and improve the path smoothness. The experimental results of apple orchard navigation show that the improved algorithm proposed in this paper can cover the whole apple orchard, and the path length is 32% shorter than that of the RRT-Connect algorithm. The overall navigation time is 35% shorter than that of the RRT-Connect algorithm. This shows that the improved algorithm has better adaptability and planning efficiency in the apple orchard environment. This will contribute to the automation of orchard operations and provide valuable references for future research on orchard path planning. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/13/8/1495/pdf?version=1690446191",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/13/8/1495/pdf?version=1690446191"
+  ]
+ },
+ {
+  "doi": "10.3390/plants13101350",
+  "title": "Application of Unmanned Aerial Vehicle (UAV) Sensing for Water Status Estimation in Vineyards under Different Pruning Strategies",
+  "year": 2024,
+  "venue": "Plants",
+  "cites": 12,
+  "abstract": " Pruning determines the plant water status due to its effects on the leaf area and thus the irrigation management. The primary aim of this study was to assess the use of high-resolution multispectral imagery to estimate the plant water status through different bands and vegetation indexes (VIs) and to evaluate which is most suitable under different pruning management strategies. This work was carried out in 2021 and 2022 in a commercial Merlot vineyard in an arid area of central Spain. Two different pruning strategies were carried out: mechanical pruning and no pruning. The stem water potential was measured with a pressure chamber (Ψstem) at two different solar times (9 h and 12 h). Multispectral information from unmanned aerial vehicles (UAVs) was obtained at the same time as the field Ψstem measurements and different vegetation indexes (VIs) were calculated. Pruning management significantly determined the Ψstem, bunch and berry weight, number of bunches, and plant yield. Linear regression between the Ψstem and NDVI presented the tightest correlation at 12 h solar time (R2 = 0.58). The red and red-edge bands were included in a generalised multivariable linear regression and achieved higher accuracy (R2 = 0.74) in predicting the Ψstem. Using high-resolution multispectral imagery has proven useful in predicting the vine water status independently of the pruning management strategy. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2223-7747/13/10/1350/pdf?version=1715611261",
+  "pdfs": [
+   "https://www.mdpi.com/2223-7747/13/10/1350/pdf?version=1715611261",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11125103/pdf/plants-13-01350.pdf",
+   "https://oa.upm.es/89855/1/10302936.pdf"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2024-0007",
+  "title": "U-SMART: unified swarm management and resource tracking framework for unoccupied aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 12,
+  "abstract": "  Unoccupied aerial vehicle (UAV) swarms have the ability to exhibit improved capabilities and performance when compared to individual UAVs. However, their target operation environment is fraught with disruptions, including communication limitations, sensor failures, and dynamic environmental conditions, which can significantly impact swarm performance and robustness. To address these challenges, the proposed unified swarm management and resource tracking (U-SMART) framework focuses on enabling resiliency within UAV swarms. Resiliency refers to the swarm's ability to adapt, recover, and maintain functionality in the face of disruptions. The framework integrates features such as agent well-being tracking, collision and obstacle avoidance, energy management, and task control to enhance the swarm's ability to withstand disruptions and continue operating effectively to provide a comprehensive solution for unified swarm management. The modular design allows flexible configuration, upgrades, and the addition of new components. This facilitates easy adaptation to specific swarm requirements and evolving operational needs. Using frameworks like U-SMART, swarm operators can efficiently manage and control UAV swarms, mitigate disruptions, and maintain high situational awareness in challenging environments. Performance is validated for the integrated modules to test feasibility for different experiment scenarios. For each module and feasibility test, thresholds were set to indicate acce",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0007",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0007"
+  ]
+ },
+ {
+  "doi": "10.1007/s10846-019-01060-8",
+  "title": "Guidance for Autonomous Aerial Manipulator Using Stereo Vision",
+  "year": 2019,
+  "venue": "Journal of Intelligent &amp; Robotic Systems",
+  "cites": 11,
+  "abstract": " Abstract  Combining the agility of Micro Aerial Vehicles (MAV) with the dexterity of robotic arms leads to a new era of Aerial Robotic Workers (ARW) targeting infrastructure inspection and maintenance tasks. Towards this vision, this work focuses on the autonomous guidance of the aerial end-effector to either reach or keep desired distance from areas/objects of interest. The proposed system: 1) is structured around a real-time object tracker, 2) employs stereo depth perception to extract the target location within the surrounding scene, and finally 3) generates feasible poses for both the arm and the MAV relative to the target. The performance of the proposed scheme is experimentally demonstrated in multiple scenarios of increasing complexity. ",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s10846-019-01060-8.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s10846-019-01060-8.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/app11199157",
+  "title": "A Versatile Aerial Manipulator Design and Realization of UAV Take-Off from a Rocking Unstable Surface",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "cites": 9,
+  "abstract": " UAVs are one of the fastest types of robots that can be deployed in a remote environment. Unfortunately, they have a limited flight time and therefore may need to stop occasionally in an unknown, uncontrolled area. However, conventional UAVs require flat and stationary surfaces for a safe landing and take-off. Some studies on adaptive landing approach for UAVs can be found in the past, but adaptive take-off from non-flat surfaces has not been discussed for the most part, yet. In this work, we discuss the problems associated with a conventional UAV take-off from non-flat surfaces and provide a novel approach for UAV take-off from a sloped or rocking surface. We also discuss the design of a novel multitasking three-arm aerial manipulator system with parallel link mechanism and achieve the above-mentioned task. With experiments, we show that the system can provide stability for a UAV landing on a rocking surface that allows for a safe take-off. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/11/19/9157/pdf?version=1633754663",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/11/19/9157/pdf?version=1633754663"
+  ]
+ },
+ {
+  "doi": "10.1109/mra.2023.3262445",
+  "title": "An Aerial Manipulator for Robot-to-Robot Torch-Relay Task: System Design and Control Scheme",
+  "year": 2024,
+  "venue": "IEEE Robotics &amp; Automation Magazine",
+  "cites": 8,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2401.03903",
+  "pdfs": [
+   "https://arxiv.org/pdf/2401.03903"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2021-0014",
+  "title": "Adaptive augmented torque control of a quadcopter with an aerial manipulator",
+  "year": 2022,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  A quadcopter manipulator system is an aerial robot consisting of a quadcopter with a robotic arm attached to it. The system has coupled nonlinear dynamics with uncertain time-varying parameters. The work in this paper focuses on designing an adaptive nonlinear controller to facilitate the uncertain system’s trajectory tracking and stability. The novelty of the proposed work is the design and implementation of an adaptive feedback linearization controller, called adaptive augmented torque (AAT) control, for the aerial robot. The control law is based on a feedback linearization controller with model reference adaptive controller and a tracking error-based augmented term. Using the input-to-state stability concept, a bound on the parameter estimation error is also developed. In the presented methodology, the controller uses estimated values of system parameters obtained from the adaptive mechanism and the tracking error to compute the control input using the AAT control law. An adaptive law for estimating unknown parameters is obtained using the strictly positive real-Lyapunov method. The asymptotic stability of the closed-loop system is analyzed via the Lyapunov theory. Simulations implemented in MATLAB and ROS/Gazebo and preliminary hardware experiments are presented to validate the theoretical results and to corroborate the performance of the AAT control law.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/juvs-2021-0014",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/juvs-2021-0014"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0026",
+  "title": "Direct drive or slider-crank? Comparing motor-actuated flapping-wing micro aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  For flapping-wing micro aerial vehicles, the common approach to converting the rotational motion of a DC motor to the reciprocal flapping motion is using a slider-crank mechanism. However, frictional losses in sliders and rotational joints can hinder the performance of such a system. An alternative is a direct drive system where the wings are directly connected to a DC motor that has been driven by an AC signal. These two approaches are compared in this paper, to evaluate their performances and assess which one provides a better solution for flapping-wing micro drones. The electromechanical model of the two systems is used in this paper to compare their performances. System parameters for both types of drones were derived through a multi-variable optimisation process using the same DC motor. The comparisons are made in terms of input power requirement, aerodynamic power, system efficiency, and lift. The direct drive model can generate about 16% higher average lift at 5 V with 50% lower input electrical power. It has 29% larger aerodynamic power and the system efficiency is 16.0% higher than that of the slider-crank model.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0026",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0026",
+   "https://discovery.ucl.ac.uk/id/eprint/10188354/1/2024-direct-drive-or-slider-crank-comparing-motor-actuated-flapping-wing-micro-aerial-vehicles.pdf"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2022-0046",
+  "title": "Preliminary assessment of thermal imaging equipped aerial drones for secretive marsh bird detection",
+  "year": 2023,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  Rails are a highly secretive group of marshland obligate species that are difficult to consistently survey and detect. Current survey efforts utilize either call–playback or autonomous recording devices, but the low detection probabilities for rails create challenges for long-term systematic monitoring. Between 8 April and 16 May 2022, we flew a small aerial drone equipped with a thermal camera to survey for six species of rail (Black Rail ( Laterallus jamaicensis), Yellow Rail ( Coturnicops noveboracensis), Sora ( Porzana carolina), Virginia Rail ( Rallus limicola), Clapper Rail ( Rallus crepitans), and King Rail ( Rallus elegans)) along the Gulf Coast of Texas to assess the feasibility of long-term drone monitoring. We successfully conducted 33 flights at 15 m above ground level and detected rails on the first visit at 42% of known occupied points. We achieved 27 total rail detections, including 12 Black Rail/Yellow Rail detections. Of the birds detected, 81% exhibited no response to the drone’s first approach. We intend for this preliminary data to shape future survey protocol for secretive species occupying difficult to navigate terrain.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2022-0046",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2022-0046"
+  ]
+ },
+ {
+  "doi": "10.3390/s25185648",
+  "title": "Towards Robotic Pruning: Automated Annotation and Prediction of Branches for Pruning on Trees Reconstructed Using RGB-D Images",
+  "year": 2025,
+  "venue": "Sensors",
+  "cites": 6,
+  "abstract": " This paper presents a comprehensive pipeline for automated prediction of branches to be pruned, integrating 3D reconstruction of fruit trees, automatic branch labeling, and pruning prediction. The workflow begins with capturing multi-view RGB-D images in orchard settings, followed by generating and preprocessing point clouds to reconstruct partial 3D models of pear trees using the TEASER++ algorithm. Differences between pre- and post-pruning models are used to automatically label branches to be pruned, creating a valuable dataset for both reconstruction methods and training machine learning models. A neural network based on PointNet++ is trained to predict branches to be pruned directly on point clouds, with performance evaluated through quantitative metrics and visual inspections. The pipeline demonstrates promising results, enabling real-time prediction suitable for robotic implementation. While some inaccuracies remain, this work lays a solid foundation for future advancements in autonomous orchard management, aiming to improve precision, speed, and practicality of robotic pruning systems. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/25/18/5648/pdf?version=1757589054",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/25/18/5648/pdf?version=1757589054"
+  ]
+ },
+ {
+  "doi": "10.3390/su9101856",
+  "title": "Effect of Topping Trees on Biomass and Nitrogen Removal in the Thinning of Norway Spruce Stands",
+  "year": 2017,
+  "venue": "Sustainability",
+  "cites": 4,
+  "abstract": " In Central Europe, full-tree (FT) harvesting is an increasingly common harvesting method in steep terrain harvesting due to the increased use of highly economical processor tower yarders. In conventional FT harvesting, nutrient removal from harvest sites is substantially higher than in cut-to-length (CTL) harvesting due to the extraction of nutrient-rich branches and foliage. One strategy to reduce the adverse impact of FT harvesting is to cut off the tops of felled trees prior to extraction (topping). The purpose of this study was to assess the effect of implementing topping treatments in FT harvesting on biomass and nutrient removal. The effect of conventional FT harvesting on the amount of logging residues left on the site was assessed in three different Norway spruce (Picea abies)-dominated stands following cable yarding operations by collecting logging residues from the forest floor. The additional effect of topping trees on the amount of logging residues was assessed by using biomass models. These models were created based on the data of 25 sample trees, which were felled and sampled destructively within the stands. The results show that conventional FT harvesting considerably increases nutrient removal in comparison to CTL, but still do not remove all nutrients from the sites. After conventional FT harvesting, 5–18% of the nutrients remained on the sites. Topping trees at a diameter of 8 cm substantially increased the amount of remaining nutrients to 30–34%. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2071-1050/9/10/1856/pdf?version=1508244417",
+  "pdfs": [
+   "https://www.mdpi.com/2071-1050/9/10/1856/pdf?version=1508244417"
+  ]
+ },
+ {
+  "doi": "10.1155/2020/8883655",
+  "title": "ARSS: A Novel Aerial Robot Performs Tree Pruning Tasks",
+  "year": 2020,
+  "venue": "Discrete Dynamics in Nature and Society",
+  "cites": 3,
+  "abstract": " In this article, we present a novel aerial robot with a suspended saw (ARSS) for pruning trees that are close to electric power lines. The Robot’s movement process includes free flight and aerial pruning. We first established a dynamic model and designed a controller based on the Active Disturbance Rejection Control (ADRC) on the model. Aiming at the problem of saw swing and residual oscillation during the free flight movement, we adopt the linear state feedback to design a swing angle controller. Finally, we use Matlab/Simulink and CoppeliaSim for simulation, and the simulation results verify the effectiveness and feasibility of the controller. ",
+  "oa": true,
+  "oa_url": "https://downloads.hindawi.com/journals/ddns/2020/8883655.pdf",
+  "pdfs": [
+   "https://downloads.hindawi.com/journals/ddns/2020/8883655.pdf"
+  ]
+ },
+ {
+  "doi": "10.7717/peerj-cs.2477",
+  "title": "YH-RTYO: an end-to-end object detection method for crop growth anomaly detection in UAV scenarios",
+  "year": 2024,
+  "venue": "PeerJ Computer Science",
+  "cites": 3,
+  "abstract": " \n                Background \n                Small object detection  via  unmanned Aerial vehicle (UAV) is crucial for smart agriculture, enhancing yield and efficiency. \n             \n             \n                Methods \n                This study addresses the issue of missed detections in crowded environments by developing an efficient algorithm tailored for precise, real-time small object detection. The proposed Yield Health Robust Transformer-YOLO (YH-RTYO) model incorporates several key innovations to advance conventional convolutional models. The model features an efficient convolutional expansion module that captures additional feature information through extended branches while maintaining parameter efficiency by consolidating features into a single convolution during validation. It also includes a local feature pyramid module designed to suppress background interference during feature interaction. Furthermore, the loss function is optimized to accommodate various object scales in different scenes by adjusting the regression box size and incorporating angle factors. These enhancements collectively contribute to improved detection performance and address the limitations of traditional methods. \n             \n             \n                Result \n                Compared to YOLOv8-L, the YH-RTYO model achieves superior performance in all key accuracy metrics, with a 13% reduction in the scale of model. Experimental results demonstrate that the YH-RTYO model outperfo",
+  "oa": true,
+  "oa_url": "https://doi.org/10.7717/peerj-cs.2477",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11784890/pdf/"
+  ]
+ },
+ {
+  "doi": "10.2139/ssrn.3145203",
+  "title": "Drone Invasion: Unmanned Aerial Vehicles and the Right to Privacy",
+  "year": 2018,
+  "venue": "SSRN Electronic Journal",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/50038/50898",
+  "pdfs": [
+   "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/50038/50898",
+   "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/57973/58705"
+  ]
+ },
+ {
+  "doi": "10.1016/j.ifacol.2025.11.766",
+  "title": "Development and Evaluation of a Four Fingered Robotic End Effector for Selective Apple Fruitlet Thinning",
+  "year": 2025,
+  "venue": "IFAC-PapersOnLine",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.ifacol.2025.11.766",
+  "pdfs": [
+   "https://pub.epsilon.slu.se/39163/1/jangali-r-et-al-20260113.pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.cropro.2025.107160",
+  "title": "Drivers of cotton yield response to topping in farmers’ fields in Mali",
+  "year": 2025,
+  "venue": "Crop Protection",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.cropro.2025.107160",
+  "pdfs": [
+   "https://agritrop.cirad.fr/614006/1/614006.pdf",
+   "https://hal.science/hal-05079920v1/document"
+  ]
+ },
+ {
+  "doi": "10.1155/2021/9981123",
+  "title": "Model Predictive Control for an Aerial Tree‐Pruning Robot Based on Alternating Direction Method of Multipliers",
+  "year": 2021,
+  "venue": "Complexity",
+  "cites": 1,
+  "abstract": " Obstacles of some trees within the electric power transmission line channel are of great threat to the electricity supply. Nowadays, the tasks of clearing threatening tree branches are still mostly operated by hand and simple tools. In this article, an aerial tree‐pruning robot with a novel structure is designed to improve the pruning operation efficiency and enhance the safety of the staff. However, the long arm of the pruning tool results in much higher rotational inertia of the robot, which brings difficulties for the robot to remain stable. Therefore, a control scheme based on model predictive control is proposed for the aerial tree‐pruning robot and to deal with an uncertain system during the pruning operation period. One of the main contributions is that an ADMM (alternating direction method of multipliers) algorithm that solves the constrained QP (quadratic programming) is adopted to implement the model predictive control on embedded computers with limited computational power. The dynamic model of the pruning robot is firstly presented. Then, the control scheme of MPC for the pruning robot is presented. Moreover, the QP problem of robot control is addressed with ADMM. Finally, simulation experiments of attitude tracking as well as the antidisturbances capability verification have been conducted. Results for the system of aerial tree‐pruning robot are given to demonstrate the effectiveness of the developed attitude tracking control scheme using ADMM‐based MPC. ",
+  "oa": true,
+  "oa_url": "https://downloads.hindawi.com/journals/complexity/2021/9981123.pdf",
+  "pdfs": [
+   "https://downloads.hindawi.com/journals/complexity/2021/9981123.pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.cropro.2024.107016",
+  "title": "Effect of manual topping on insect pest incidence and cotton yield",
+  "year": 2025,
+  "venue": "Crop Protection",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.cropro.2024.107016",
+  "pdfs": [
+   "https://agritrop.cirad.fr/611008/1/Maiga2024Topping.pdf",
+   "https://hal.science/hal-05182487/document"
+  ]
+ },
+ {
+  "doi": "10.5545/sv-jme.2017.5084",
+  "title": "Design of an Apple-Picking End Effector",
+  "year": 2018,
+  "venue": "Strojniški vestnik - Journal of Mechanical Engineering",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sv-jme.eu?ns_articles_pdf=/ns_articles/files/ojs/5084/public/5084-27724-1-PB.pdf&id=6101",
+  "pdfs": [
+   "https://www.sv-jme.eu?ns_articles_pdf=/ns_articles/files/ojs/5084/public/5084-27724-1-PB.pdf&id=6101"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0025",
+  "title": "Cooperative aerial search by an innovative optimized map-sharing algorithm",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 1,
+  "abstract": "  In this paper, the problem of cooperative search and tracking by multiple flying vehicles is studied. An algorithm is proposed based on optimal planning by minimizing a suitably defined cost function. In order to define the cost function, three maps are proposed: uncertainty map, detection probability map, and emitter map. In the uncertainty map, the geometrical status of the vehicle with respect to the region is considered and its suitability is measured. The detection probability map is defined such that the group of vehicles can detect new emitters that appear in their sensors’ coverage. Finally, the emitter map is a tool to keep tracking the detected emitters with acceptable error while searching the region. The assumption that the vehicles are equipped with only one commonly used radar range indicator sensor makes the proposed algorithms more applicable in the real world for a cost-effective system. The efficiency of the proposed method from the search, detection, and tracking points of view is verified through simulations.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025"
+  ]
+ },
+ {
+  "doi": "10.1299/jsmermd.2019.1p2-n10",
+  "title": "Development of the aerial manipulator based on the multi-rotor UAV with tilt propeller mechanism",
+  "year": 2019,
+  "venue": "The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/jsmermd/2019/0/2019_1P2-N10/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/jsmermd/2019/0/2019_1P2-N10/_pdf"
+  ]
+ },
+ {
+  "doi": "10.54097/5cka6v19",
+  "title": "Crop Recognition Method Based On End-effector",
+  "year": 2024,
+  "venue": "Highlights in Science, Engineering and Technology",
+  "cites": 0,
+  "abstract": " With the increasing global population, the demand for agriculture is also on the rise. The crucial stages of agricultural production, namely fruit identification and picking, play a vital role in enhancing product quality and minimizing losses. Traditional manual processing methods, although time-tested, are not only inefficient but also challenging to maintain consistency, making them inadequate to meet the large-scale requirements of modern agricultural production. Consequently, the integration of automation technology has become a necessity. For agricultural robot the machine vision system often need to work in two typical environments, the field environment and the orchard environment. Depending on the varying objectives of operation in diverse environments, crop robots require the ability to rapidly identify fruits within images featuring significant color disparities between crops and two-dimensional field backgrounds. Consequently, a visual servo control system is being investigated. A novel camera attitude search method that employs active visual servo technology to minimize occlusions during orchard search is proposed. The recognition function of the end-effector is exceedingly crucial. The precision of the end effector's identification capabilities directly influences the success rate of automated operations. This is particularly evident in fruit picking, sorting, and other tasks, where the diverse shapes, maturity levels, and colors of fruits present significant c",
+  "oa": true,
+  "oa_url": "https://drpress.org/ojs/index.php/HSET/article/download/21760/21283",
+  "pdfs": [
+   "https://drpress.org/ojs/index.php/HSET/article/download/21760/21283"
+  ]
+ },
+ {
+  "doi": "10.1002/aisy.70585",
+  "title": "A Vacuum‐Suction and Rotate End Effector for Robotic Apple Fruitlet Thinning: Comparative Development, Integrated Field Evaluation, and Preliminary Harvesting",
+  "year": 2026,
+  "venue": "Advanced Intelligent Systems",
+  "cites": 0,
+  "abstract": " Apple fruitlet thinning and harvesting are labor‐intensive operations requiring fruit to be detached from the tree. This paper presents a robotic end effector that uses vacuum suction to grasp target fruit and rotation to detach it. The suction cup is separated from the rotation drive, allowing it to be replaced according to fruit size and damage tolerance. Because thinning is restricted to a short seasonal window, four detachment principles were developed and tested in parallel off‐season using artificial fruitlet structures, enabling year‐round testing before field trials. In comparative field trials with 50 attempts per end effector, the suction design achieved the highest success rate at 70%, compared with 44% for cutting and 26% for the paraboloid design. Off‐season screening distinguished the strongest and weakest concepts but overestimated absolute field performance, indicating that in this study the artificial structure worked better as a feasibility filter than as a predictor of orchard performance. Integrated with vision and path planning, the suction end effector achieved a 66.1% success rate over 127 attempts in a commercial New Zealand orchard, with localization error the main cause of failure. Fitted with a harvesting cup, the same device also successfully detached mature apples in a preliminary demonstration. ",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.70585",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.70585"
+  ]
+ },
+ {
+  "doi": "10.56726/irjmets47226",
+  "title": "Multi End Effector CNC Milling Machine",
+  "year": 2023,
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.56726/irjmets47226",
+  "pdfs": [
+   "https://doi.org/10.56726/irjmets47226"
+  ]
+ },
+ {
+  "doi": "10.5194/ica-abs-1-303-2019",
+  "title": "UAV Based Agricultural Crop Canopy Mapping for Crop Field Monitoring",
+  "year": 2019,
+  "venue": "Abstracts of the ICA",
+  "cites": 0,
+  "abstract": " Abstract. Nowadays, mapping of agricultural crop canopy in different growing stages are vital data for crop field monitoring than field-based observations in large scale agricultural crop fields. By mapping agricultural crop canopy, it is very easy to analyse the status of an agricultural crop field by using different vegetation indices. Further, the data can be used to estimate the yield. These information are timely and reliable spatial information to the farmers and decision makers. Mapping of crop canopy in an agricultural crop field in different growing stages are very challenging using satellite imagery mainly due to the difficulty of recording with high cloud coverage. Also, the cost for satellite imagery are higher in proportion to the spatial resolution. It takes some time to order a satellite imagery and sometimes can’t cover some growing stages. This problem can be solved by using low cost RGB based UAV imageries which can be operated at low altitudes (below the clouds) which and when necessary. This study is therefore aimed at mapping of a maize crop canopy using RGB based UAV imageries. UAV flights at different growth stages were carried out with a high resolution RGB camera over a maize field in Ampara District, Sri Lanka. For accurate crop canopy mapping, very high-resolution multi-temporal ortho-mosaicked images were derived from UAV imageries using free and open source image processing platforms with spatial resolution in centimetre level. The resultant mult",
+  "oa": true,
+  "oa_url": "https://www.abstr-int-cartogr-assoc.net/1/303/2019/ica-abs-1-303-2019.pdf",
+  "pdfs": [
+   "https://www.abstr-int-cartogr-assoc.net/1/303/2019/ica-abs-1-303-2019.pdf"
+  ]
+ },
+ {
+  "doi": "10.56702/nihb9726/jdrolaw_0101.3",
+  "title": "Aerial Insurgency: Non-State Actor Use of Uncrewed Aerial Vehicles and Public International Air Law Implications",
+  "year": 2020,
+  "venue": "Journal of Drone Law and Policy",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://egrove.olemiss.edu/cgi/viewcontent.cgi?article=1002&context=j_drone_l",
+  "pdfs": [
+   "https://egrove.olemiss.edu/cgi/viewcontent.cgi?article=1002&context=j_drone_l"
+  ]
+ },
+ {
+  "doi": "10.1016/j.compag.2014.02.013",
+  "title": "Identification of pruning branches in tall spindle apple trees for automated pruning",
+  "year": 2014,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 115,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/mra.2018.2888911",
+  "title": "An Integrated Delta Manipulator for Aerial Repair: A New Aerial Robotic System",
+  "year": 2019,
+  "venue": "IEEE Robotics &amp; Automation Magazine",
+  "cites": 114,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://qmro.qmul.ac.uk/xmlui/handle/123456789/55781",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.isprsjprs.2021.10.014",
+  "title": "S3ANet: Spectral-spatial-scale attention network for end-to-end precise crop classification based on UAV-borne H2 imagery",
+  "year": 2022,
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "cites": 65,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.robot.2018.02.019",
+  "title": "An innovative tri-rotor drone and associated distributed aerial drone swarm control",
+  "year": 2018,
+  "venue": "Robotics and Autonomous Systems",
+  "cites": 65,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://research.manchester.ac.uk/en/publications/4b61945e-f961-44c9-8b22-ad644b49f726",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2021.3062795",
+  "title": "A Switchable Unmanned Aerial Manipulator System for Window-Cleaning Robot Installation",
+  "year": 2021,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 52,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/dsa-2023-0093",
+  "title": "A systematic review on metaheuristic approaches for autonomous path planning of unmanned aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 50,
+  "abstract": " In the path planning of UAVs, autonomous decision-making and control are challenging tasks in the uncertain 3D environment consisting of static and dynamic obstacles. Hence, the selection of appropriate path-planning approaches is essential. In the proposed work, we have considered the meta-heuristic approaches only for an in-depth review. Metaheuristic approaches have been remarkably known for solving complex problems, optimal solutions, and lesser computational complexity compared to deterministic approaches that produce an inefficient solution. An in-depth review has been made by considering the approaches used for path planning, their advantages, disadvantages, applications, the type of time domain (offline or online), type of environment (simulation or real time), hybridization with other approaches, single or multiple UAV system, and obstacle handled (static or dynamic). It is observed that current meta-heuristic methods face constraints like inadequate convergence rates, entrapment in local optima, and complex operations, necessitating continuous development of novel approaches. Implementation of path-planning approaches are very much limited to simulation study over experimental analysis. Hybrid algorithms emerge as a potential solution for tackling these hurdles and optimizing UAV navigation, particularly in dynamic environments involving multiple UAVs. The paper highlights key research gaps, trends, along with prospects in the field of research. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1139/dsa-2023-0093",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2023.107880",
+  "title": "Design of a novel end-effector for robotic bud thinning of Agaricus bisporus mushrooms",
+  "year": 2023,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 17,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/drones6120380",
+  "title": "Lightweight Multipurpose Three-Arm Aerial Manipulator Systems for UAV Adaptive Leveling after Landing and Overhead Docking",
+  "year": 2022,
+  "venue": "Drones",
+  "cites": 14,
+  "abstract": " In aerial manipulation, the position and size of a manipulator attached to an aerial robot defines its workspace relative to the robot. However, the working region of a multipurpose robot is determined by its task and is not always predictable prior to deployment. In this paper, the development of a multipurpose manipulator design for a three-armed UAV with a large workspace around its airframe is proposed. The manipulator is designed to be lightweight and slim in order to not disrupt the UAV during in-flight manipulator movements. In the experiments, we demonstrate various advanced and critical tasks required of an aerial robot when deployed in a remote environment, focusing on the landing and docking tasks, which is accomplished using a single manipulator system. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/drones6120380",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.ifacol.2018.11.268",
+  "title": "Force control design for a robot manipulator attached to a UAV",
+  "year": 2018,
+  "venue": "IFAC-PapersOnLine",
+  "cites": 12,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.ifacol.2018.11.268",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2022.3154040",
+  "title": "Adaptive Center-of-Mass Relocation for Aerial Manipulator Fault Tolerance",
+  "year": 2022,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 12,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2023.108607",
+  "title": "A comb-type end-effector for inflorescence thinning of table grapes",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 11,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2023.3245399",
+  "title": "Aerial Shooting Manipulator for Distant Grasping",
+  "year": 2023,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 10,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/ja.14974",
+  "title": "Green Fruit Removal Dynamics for Development of Robotic Green Fruit Thinning End-Effector",
+  "year": 2022,
+  "venue": "Journal of the ASABE",
+  "cites": 10,
+  "abstract": "  Highlights      Pulling and stem-cutting methods were used for measuring the green fruit removal dynamics.    A stem-cutting end-effector prototype was designed, developed, and tested for green fruit removal.    No significant correlation was found between the fruit or stem size and the force required for fruit removal.    The success rate of the stem-cutting end-effector prototype for all experiments was over 90%.      Abstract.  Green fruit thinning is one of the most important operations in apple production for obtaining high-quality fruit. Manual thinning is time-intensive, making it impractical for large orchards. Some alternative methods, such as chemical and mechanical thinning, have greatly improved work efficiency, but both methods have drawbacks due to non-selective targeting. Robotic green fruit thinning can potentially be as selective as manual thinning. This study developed an effective end-effector for robotic green fruit thinning. Prior to designing the end-effector, a series of fruit removal dynamics tests were conducted to determine the forces required for robotic thinning using pulling or stem-cutting methods on three different apple cultivars. The overall mean forces for pulling detachment were 24.78 ±0.48 N and 19.91 ±0.55 N when detaching stem from the fruit-end and the spur-end, respectively. The average force required for stem-cutting was 33.6 ±8.0 N among the three cultivars. No significant differences were found between the fruit or stem dimensions ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.14214/sf.10178",
+  "title": "Effect of prior tree marking, thinning method and topping diameter on harvester performance in a first thinning operation – a field experiment",
+  "year": 2019,
+  "venue": "Silva Fennica",
+  "cites": 10,
+  "abstract": " The effect of harvester operator tree selection or prior tree marking in thinning operations on satisfactory results and performance has been widely discussed. In harvester operator tree selection, the machine operator decides on the fly which trees are selected to remain or cut. The objective of the study was to analyze the effect of prior tree marking, thinning method and topping diameter on harvester performance in low-diameter thinning operations. The entire thinning operation was captured using video technology. Overall, 2.36 ha divided into 48 plots with 5202 trees were thinned with an average diameter at breast height (dbh) over bark for all plots of between 12.5 and 14.7 cm. In total, 3122 trees were harvested, resulting in 60% removal of stem number over all plots. The harvester achieved a mean productivity of 7.38 m PMH with 1.48 m PMH SEM, with stem volume having the major influence on harvesting productivity. Prior tree marking, topping and thinning method did not significantly affect productivity. Without prior tree marking by the foresters, harvesting removal was shifted toward lower diameters. Within the unmarked plots, 7.0% of the residual trees were damaged compared with 3.2% in marked plots. 3  0  â1  3  0  â1  ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.14214/sf.10178",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.ifacol.2024.08.253",
+  "title": "Safe learning-based control for an aerial robot with manipulator arms",
+  "year": 2024,
+  "venue": "IFAC-PapersOnLine",
+  "cites": 7,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "http://dx.doi.org/10.1016/j.ifacol.2024.08.253",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1080/01140671.2025.2469625",
+  "title": "Development and evaluation of a soft end effector for kiwifruit harvesting",
+  "year": 2025,
+  "venue": "New Zealand Journal of Crop and Horticultural Science",
+  "cites": 6,
+  "abstract": " ABSTRACT \n                   With the continuous expansion of the kiwifruit industry and the decrease in workforce due to the COVID‐19 pandemic, the development of autonomous harvesting robots is of significant importance. Current harvesting robots' end‐effectors face challenges such as lack of flexibility and the potential to damage fruits. This study proposes a soft picking end‐effector that effectively addresses these issues. The soft fingers achieve clamping of the kiwifruit by bending through inflation. Comprehensive assessments of its compliance and fingertip force have been conducted through finite element analysis and experiments. In a free state, applying 90 KPa of air pressure can enable the fingers to achieve bending of over 110° Under a pulling picking method, applying an air pressure of 115 KPa can provide a fruit gripping force of 3.5N, sufficient to separate the fruit from the stem. Experiments in field conditions have shown that the average picking time per kiwifruit is 6.7s, with fruit detachment rate, harvesting rate, and damage rate at 90.90%, 86.36% and 5.00%, respectively, and the fruit gripping damage rate is 0%. The kiwifruit soft‐bodied end‐effector proposed in this study provides a reference for the entire non‐destructive harvesting process of kiwifruit. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/dsa-2023-0010",
+  "title": "Terra-22: an aerial soil sampling in densely compacted agricultural fields",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 6,
+  "abstract": " Soil sampling is used in agriculture to monitor fields and plan fertilizer application. This task is typically performed manually, but ground robots have recently been introduced. However, ground robots are often slow and heavy, which contributes to soil compaction. Fast-flying drones could provide an interesting alternative to ground robots. However, drones are severely limited in their payload and in the forces that they can apply to the soil. This paper presents the Terra-22, the first airborne system capable of sampling densely compacted agricultural soils. To do so, many challenges were addressed, including the development of (i) a high-power density drilling system that outperforms typical brushed DC gear motor by 39%, (ii) a drill design that is 48% lighter than traditional steel auger drills and that keeps cross-contamination under 4%, and (iii) a drill penetration rate controller that reduces the torque requirement by 33% and the axial force requirement by eight folds when compared to a constant penetration speed controller. Outdoor soil sampling tests in a corn field (sandy loam soil, compaction between 0.8 and 2 MPa) demonstrated a 94% success rate on flat terrain and a sampling duration under one minute. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1139/dsa-2023-0010",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2023.3346797",
+  "title": "Singularity-Free Flight using Rotor-Distributed Aerial Manipulator",
+  "year": 2024,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 3,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s10341-025-01730-y",
+  "title": "The Effects of Leaf Removal, Cluster Thinning and Topping Applications on Yield and Quality of ‘Alphonse Lavallée’ Grape Cultivar",
+  "year": 2026,
+  "venue": "Applied Fruit Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18535/ijecs/v5i6.05",
+  "title": "Unmanned Aerial Vehicle (DRONE)",
+  "year": 2016,
+  "venue": "International Journal Of Engineering And Computer Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/aerospace13070652",
+  "title": "An Adaptive Cylindrical-Pruning Decision Tree Method for Conflict Detection During Low-Altitude Multi-UAV Operations",
+  "year": 2026,
+  "venue": "Aerospace",
+  "cites": 0,
+  "abstract": " Dense low-altitude multi-UAV operations require conflict detection methods that can rapidly identify potential conflicts while preserving detection reliability under realistic motion constraints. This paper proposes an Adaptive Cylindrical-Pruning Decision Tree Method (AC-DTPM) for short-term conflict detection in dense low-altitude UAV traffic. A realistic UAV motion model is first constructed by considering speed limits, acceleration constraints, climb/descent limits, response delay, positioning error, and wind disturbance. Based on this model, a double-layer cylindrical protection zone is established, including a core conflict zone and an outer warning zone. The proposed AC-DTPM improves the basic Decision Tree Pruning Method through two mechanisms: adaptive time segmentation, which adjusts trajectory-segment length according to UAV speed and local traffic density, and cylindrical warning-zone lower-bound pruning, which eliminates impossible conflict candidates by separately evaluating horizontal and vertical distance lower bounds during tree search. Simulation experiments were conducted for 100–800 UAVs under locally dense and crossing-route scenarios. At 800 UAVs, AC-DTPM reduced the number of evaluated candidate pairs from 601.0 with the basic DTPM to 178.8, corresponding to a 70.3% reduction and a candidate compression ratio of 5.59×10−4. Compared with the basic DTPM, AC-DTPM reduced total detection time by 32.5% and memory cost by approximately 17.0%, while maintaini",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/aerospace13070652",
+  "pdfs": []
+ },
+ {
+  "doi": "10.4028/www.scientific.net/amr.1039.345",
+  "title": "Tilt Analysis and Control in Climbing Process of Tree-Pruning Robot",
+  "year": 2014,
+  "venue": "Advanced Materials Research",
+  "cites": 0,
+  "abstract": " Tree-pruning robot can appear tilt problem in the climbing process because of the trunk shape and mechanical mechanism of its climbing legs. According to the robot's tilt problem, this paper guarantees the level of tree-pruning robot using the method of controlling the motor speed at different locations. This paper establishes a three-dimensional virtual prototype model about tree-pruning robot in ADAMS software, design controller in Matlab software, and conduct ADAMS-Matlab co-simulation. The simulation results and experimental prototypes show that the designed control method can effectively overcome the tilt problem in the crawling process. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/automation7020051",
+  "title": "Innovative Real-Time Palm Tree Detection, Geo-Localization and Counting from Unmanned Aerial Vehicle (UAV) Aerial Images Using Deep Learning",
+  "year": 2026,
+  "venue": "Automation",
+  "cites": 0,
+  "abstract": " Accurate real-time detection, geolocation, and counting of palm trees are essential for plantation management, yield estimation, and resource allocation in precision agriculture. Traditional approaches such as manual surveys or offline image processing are labor-intensive and unsuitable for large-scale applications. This study introduces a fully onboard real-time framework that integrates Unmanned Aerial Vehivle (UAV) imagery, the YOLOv12 deep learning model, and a camera projection technique to detect, geolocate, and count palm trees directly during flight. The lightweight YOLOv12n variant, deployed on an NVIDIA Jetson Nano edge device, achieved a detection precision of 92.4%, an average geolocation error of 2.14 m, and a counting error of only 0.2% across 915 trees. Unlike many existing methods that rely on offline processing or offboard computation, the proposed system performs all computations in real time, enabling immediate decision-making for tasks such as plantation density analysis, replanting planning, and yield forecasting. Experimental results demonstrate that the proposed approach provides a scalable, cost-effective, and autonomous solution for modern precision agriculture. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/automation7020051",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/ja.16582",
+  "title": "Machine Vision-Guided Multi-DoF Cutting End-Effector for Early Apple Crop Load Management",
+  "year": 2026,
+  "venue": "Journal of the ASABE",
+  "cites": 0,
+  "abstract": " \n                     \n                       Highlights \n                     \n                   \n                   \n                     \n                       \n                         Developed a 3-DoF cutting mechanism as a robotic bud thinning end-effector. \n                       \n                       \n                         Integrated and validated a cylindrical manipulator with the end-effector for apple bud thinning. \n                       \n                       \n                         Simulations recommended a manipulability region (500–1000 mm) to guide effective selection of target buds. \n                       \n                       \n                         Field trials confirmed the precise end-effector positioning for bud removal across canopy spatial configurations. \n                       \n                     \n                   \n                   \n                     \n                       ABSTRACT. \n                     \n                    Apple bud thinning is an essential early-season operation for achieving optimal crop load and high fruit quality; however, it is a labor-intensive task dependent on skilled labor. A robotic system featuring a 3 DoF cutting end-effector integrated with a cylindrical manipulator was developed and validated to automate apple bud thinning in orchard environments. Model-based simulations evaluated the manipulator’s reachable workspace and dexterity, identifying recommended manipulability regions between 500",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18178/ijmerr.14.2.96-102",
+  "title": "Design of a Light-Weight, Low-Cost Three-Finger End Effector",
+  "year": 2025,
+  "venue": "International Journal of Mechanical Engineering and Robotics Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.18178/ijmerr.14.2.96-102",
+  "pdfs": []
+ },
+ {
+  "doi": "10.35633/inmateh-76-87",
+  "title": "DESIGN AND EXPERIMENTAL RESEARCH ON THE END EFFECTOR OF FRUIT ORCHARD COMB-TYPE FLOWER THINNING",
+  "year": 2025,
+  "venue": "INMATEH Agricultural Engineering",
+  "cites": 0,
+  "abstract": " Flower thinning is an important agricultural process in orchards. To address issues such as insufficient thinning accuracy and the need for secondary operations in traditional orchard thinning mechanisms, and to meet the agricultural demands for precise flower thinning, this study designs a comb-type flower thinning end effector based on the physical characteristics of the flowers and the agronomic requirements for thinning. This study adopts a flower thinning method combining thinning leaf spring piece and comb teeth. By optimizing the design of the spring piece dimensions, the study first systematically analyzes the force characteristics of the spring piece during the working process, as well as the force conditions of the flowers under different operating conditions, to identify the key factors affecting flower abscission. Next, ADAMS software is used for rigid-flexible coupling dynamic simulation analysis to determine the optimal working speed of the key flower thinning device as 230–250 r/min. Finally, field tests were conducted to verify the working reliability of the flower thinning machine. The test results show that the machine meets the expected design goals, providing technical support for efficient and precise flower thinning operations in orchards. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.37896/jxu14.9/095",
+  "title": "Anthropomorphic Tendon Driven Dexterous End Effector",
+  "year": 2020,
+  "venue": "Journal of Xidian University",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.3183227",
+  "title": "Space Robot End-Effector Tracking Control Complexities",
+  "year": 2018,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.3183227",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3795/ksme-a.2025.49.3.213",
+  "title": "End-Effector Path Planning for Manipulators Using Catmull-Rom Spline in 3D Space",
+  "year": 2025,
+  "venue": "Transactions of the Korean Society of Mechanical Engineers - A",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(16)31855-3",
+  "title": "Aerial drone",
+  "year": 2016,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(15)31677-8",
+  "title": "Aerial drone",
+  "year": 2015,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "title": "Mapeamento aéreo com drone para planejamento urbano",
+  "year": 2020,
+  "venue": "Revista Políticas Públicas &amp; Cidades",
+  "cites": 0,
+  "abstract": " O desenvolvimento urbano está atrelado a produção capitalista, as relações entre os indivíduos e formas de ocupação do espaço. Esta pesquisa tem por objetivo determinar as características legais, estruturais e ambientais da expansão urbana por loteamento em Pau dos Ferros-RN. Realizou-se uma análise em 23 loteamentos no município, por meio de investigação documental e mapeamento com um drone em conjunto com softwares para processamento e análises das imagens. Evidenciou-se viabilidade econômica e benefícios ambientais no uso de Drone para planejamento urbano. Para tanto, recomenda-se adequações destes empreendimentos na regularidade dos tributos, posse da Licença Ambiental e padronização da estrutura.   ",
+  "oa": true,
+  "oa_url": "http://doi.org/10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5376/bm.2026.17.0004",
+  "title": "The Effects of Different Winter Pruning Intensities on The Proportion of Fruiting Branches and Fruit Quality of Kiwifruit",
+  "year": 2026,
+  "venue": "Bioscience Methods",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.5376/bm.2026.17.0004",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.3754425",
+  "title": "Drone Technology, Airspace Design, and Aerial Law in States and Cities",
+  "year": 2020,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.3754425",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.3744931",
+  "title": "Drone Technology, Airspace Design, and Aerial Law in States and Cities",
+  "year": 2020,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.3744931",
+  "pdfs": []
+ }
+]

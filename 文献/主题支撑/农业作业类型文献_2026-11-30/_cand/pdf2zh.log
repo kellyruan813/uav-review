@@ -1,0 +1,736 @@
+
+=== START 01-09_Unknown2022_Drones_UAVIndependentControlSprayer.pdf 08:11:38
+1-30\01_植物保护\_zh\01-0                  
+                             9_Unknown2022_Drones_UAVIndepend                  
+                             entControlSprayer.no_watermark.z                  
+                             h-CN.dual.pdf                                     
+                    INFO     INFO:babeldoc.format.pdf translation_config.py:472
+                             .translation_config:INFO                          
+                             :babeldoc.format.pdf.tra                          
+                             nslation_config:cleanup                           
+                             temp files:                                       
+                             C:\Users\30394\AppData\L                          
+                             ocal\Temp\tmpvhjo78oy                             
+translate                                              ----- 100/… 0:06… 0:00:…
+Parse PDF and Create Intermediate Representation (1/1) ----- 23/23 0:00… 0:00:…
+DetectScannedFile (1/1)                                ----- 23/23 0:00… 0:00:…
+Parse Page Layout (1/1)                                ----- 46/46 0:00… 0:00:…
+Parse Paragraphs (1/1)                                 ----- 23/23 0:00… 0:00:…
+Parse Formulas and Styles (1/1)                        ----- 23/23 0:00… 0:00:…
+Automatic Term Extraction (1/1)                        ----- 1306… 0:00… 0:00:…
+Translate Paragraphs (1/1)                             ----- 1306… 0:04… 0:00:…
+Typesetting (1/1)                                      ----- 46/46 0:00… 0:00:…
+Add Fonts (1/1)                                        ----- 1246… 0:00… 0:00:…
+Generate drawing instructions (1/1)                    ----- 23/23 0:00… 0:00:…
+Subset font (1/1)                                      ----- 1/1   0:00… 0:00:…
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 08:18:33] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 310                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 103                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+--stderr--
+
+=== END rc=0 416s
+
+=== START 02-01_Unknown2026_Agriculture_UAVDirectSeedingDeviceRiceEDEM.pdf 08:18:34
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x1bd980c98e0 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:07 -:--:--
+
+--stderr--
+
+=== END rc=0 77s
+
+=== START 02-02_Unknown2020_ApplSci_AerialSeedingSystemRapeseed.pdf 08:19:52
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x189671d9d60 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:07 -:--:--
+
+--stderr--
+
+=== END rc=0 75s
+
+=== START 02-03_Unknown2022_Drones_OilseedRapeAerialSeedingParameterOptimization.pdf 08:21:07
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x1dfbfd49d60 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 75s
+
+=== START 03-01_Unknown2022_Agriculture_SingleNeuronPIDUAVFertilizer.pdf 08:22:23
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x16f02449ee0 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 75s
+
+=== START 03-02_Unknown2023_Agronomy_AirflowRectificationSpreadingUniformity.pdf 08:23:38
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x183de029b80 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 75s
+
+=== START 03-03_Unknown2024_Drones_GranularFertilizerSpreadingDepositionModel.pdf 08:24:54
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x15803ec9e20 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 74s
+
+=== START 03-04_Unknown2026_Agronomy_MultiRotorUAVGranularSpreadingOptimization.pdf 08:26:08
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x1fb0ef19d90 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 75s
+
+=== START 04-05_Unknown2024_Agronomy_PearLiquidPollinationParameters.pdf 08:27:24
+                                            
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             404, in wrapped_f                                 
+                                 return copy(f, *args, **kw)                   
+                                        ^^^^^^^^^^^^^^^^^^^^                   
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             550, in __call__                                  
+                                 do =                                          
+                             self.iter(retry_state=retry_stat                  
+                             e)                                                
+                                      ^^^^^^^^^^^^^^^^^^^^^^^                  
+                             ^^^^^^^^^^^                                       
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             440, in iter                                      
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x1a7cf5995b0 state=finished                      
+                             raised ProxyError>]                               
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+--stderr--
+
+=== END rc=0 74s
+
+=== START 04-07_Unknown2022_Machines_FlowerPollinationDroneVisualNavigation.pdf 08:28:39
+ 12:20:44] INFO     INFO:babeldoc.docvision.doclayout: doclayout.py:72
+                             INFO:babeldoc.docvision.doclayout:                
+                             Available Provider:                               
+                             CPUExecutionProvider                              
+[11/30/26 12:20:46] INFO     INFO:babeldoc.format.pdf.high_le high_level.py:473
+                             vel:INFO:babeldoc.format.pdf.hig                  
+                             h_level:start to translate:                       
+                             D:\study\无人机\农业作业类型文献                  
+                             _2026-11-30\04_授粉\04-07_Unknow                  
+                             n2022_Machines_FlowerPollination                  
+                             DroneVisualNavigation.pdf                         
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+[11/30/26 12:20:48] INFO     INFO:pdf2zh_next.high_level:Tran high_level.py:472
+                             slate process did not finish in                   
+                             time, terminate it                                
+[11/30/26 12:20:49] WARNING  WARNING:pdf2zh_next.high_level:L high_level.py:493
+                             og thread did not finish in time                  
+                    ERROR    ERROR:pdf2zh_next.high_level:Tra high_level.py:670
+                             nslation error: Translation                       
+                             subprocess crashed with exit                      
+                             code -15 (exit code: -15)                         
+                    ERROR    ERROR:pdf2zh_next.high_level:Err high_level.py:766
+                             or translating file                               
+                             D:\study\无人机\农业作业类型文献                  
+                             _2026-11-30\04_授粉\04-07_Unknow                  
+                             n2022_Machines_FlowerPollination                  
+                             DroneVisualNavigation.pdf:                        
+                             Translation subprocess crashed                    
+                             with exit code -15 (exit code:                    
+                             -15)                                              
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+                    ERROR    ERROR:pdf2zh_next.high_level:Err high_level.py:767
+                             or type: SubprocessCrashError                     
+translate                                            0/100 3:52:02 -:--:--
+
+--stderr--
+
+=== END rc=0 13930s
+
+=== 01-10_Unknown2024_PrecisionAgric_UASSsprayingPerformance.pdf rc=0 394s out=['01-10_Unknown2024_PrecisionAgric_UASSsprayingPerformance.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpgek5t8xy                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 12:38:34] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 107                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 53                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 02-01_Unknown2026_Agriculture_UAVDirectSeedingDeviceRiceEDEM.pdf rc=0 180s out=['02-01_Unknown2026_Agriculture_UAVDirectSeedingDeviceRiceEDEM.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpnkyd926o                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 12:41:35] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 114                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 3                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 45                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 02-02_Unknown2020_ApplSci_AerialSeedingSystemRapeseed.pdf rc=0 176s out=['02-02_Unknown2020_ApplSci_AerialSeedingSystemRapeseed.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpc1mqgbwf                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 12:44:31] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 100                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 2                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 44                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 02-03_Unknown2022_Drones_OilseedRapeAerialSeedingParameterOptimization.pdf rc=0 177s out=['02-03_Unknown2022_Drones_OilseedRapeAerialSeedingParameterOptimization.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmp9b_1l0qv                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 12:47:29] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 45                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 24                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 03-01_Unknown2022_Agriculture_SingleNeuronPIDUAVFertilizer.pdf rc=0 249s out=['03-01_Unknown2022_Agriculture_SingleNeuronPIDUAVFertilizer.no_watermark.zh-CN.dual.pdf']
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 12:51:38] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 104                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 39                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 03-02_Unknown2023_Agronomy_AirflowRectificationSpreadingUniformity.pdf rc=0 711s out=['03-02_Unknown2023_Agronomy_AirflowRectificationSpreadingUniformity.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpo0yt_d7f                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 13:03:29] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 235                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 75                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 03-03_Unknown2024_Drones_GranularFertilizerSpreadingDepositionModel.pdf rc=0 553s out=['03-03_Unknown2024_Drones_GranularFertilizerSpreadingDepositionModel.no_watermark.zh-CN.dual.pdf']
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 13:12:42] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 366                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 41                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 03-04_Unknown2026_Agronomy_MultiRotorUAVGranularSpreadingOptimization.pdf rc=0 77s out=[]
+    
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x1df5f156990 state=finished                      
+                             raised ConnectError>]                             
+                                                                               
+translate                                            0/100 0:01:07 -:--:--
+
+
+=== 04-05_Unknown2024_Agronomy_PearLiquidPollinationParameters.pdf rc=0 77s out=[]
+    
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x11a9f6d7da0 state=finished                      
+                             raised ConnectError>]                             
+                                                                               
+translate                                            0/100 0:01:07 -:--:--
+
+
+=== 04-07_Unknown2022_Machines_FlowerPollinationDroneVisualNavigation.pdf rc=0 75s out=[]
+    
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x2afb0587350 state=finished                      
+                             raised ConnectError>]                             
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+
+=== 04-08_Unknown2023_Agronomy_ArtificialPollinationTechnologiesReview.pdf rc=0 74s out=[]
+    
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x21c5f966ea0 state=finished                      
+                             raised ConnectError>]                             
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+
+=== 06-06_Unknown2019_Sensors_AerialGraspingLightweightManipulator.pdf rc=0 74s out=[]
+    
+                                 result = action(retry_state)                  
+                                          ^^^^^^^^^^^^^^^^^^^                  
+                               File                                            
+                             "D:\zotero-pdf2zh\server\zotero-                  
+                             pdf2zh-next-venv\Lib\site-packag                  
+                             es\tenacity\__init__.py", line                    
+                             483, in exc_check                                 
+                                 raise retry_exc from                          
+                             fut.exception()                                   
+                             tenacity.RetryError:                              
+                             RetryError[<Future at                             
+                             0x287036d6c90 state=finished                      
+                             raised ConnectError>]                             
+                                                                               
+translate                                            0/100 0:01:06 -:--:--
+
+
+=== 03-04_Unknown2026_Agronomy_MultiRotorUAVGranularSpreadingOptimization.pdf rc=0 541s out=['03-04_Unknown2026_Agronomy_MultiRotorUAVGranularSpreadingOptimization.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpf9l699t2                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 13:37:02] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 132                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 4                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 46                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 04-05_Unknown2024_Agronomy_PearLiquidPollinationParameters.pdf rc=0 474s out=['04-05_Unknown2024_Agronomy_PearLiquidPollinationParameters.no_watermark.zh-CN.dual.pdf']
+Save PDF (1/1)                                         ----- 2/2   0:00… 0:00:…
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 13:44:57] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 212                                   
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 1                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 73                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 04-07_Unknown2022_Machines_FlowerPollinationDroneVisualNavigation.pdf rc=0 435s out=['04-07_Unknown2022_Machines_FlowerPollinationDroneVisualNavigation.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmpjzjvirm2                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 13:52:13] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 99                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 28                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+
+
+=== 04-08_Unknown2023_Agronomy_ArtificialPollinationTechnologiesReview.pdf rc=TIMEOUT 18212s out=[]
+
+
+=== 06-06_Unknown2019_Sensors_AerialGraspingLightweightManipulator.pdf rc=0 248s out=['06-06_Unknown2019_Sensors_AerialGraspingLightweightManipulator.no_watermark.zh-CN.dual.pdf']
+                             ocal\Temp\tmp2kbqsjit                             
+                    INFO     INFO:babeldoc.progress_mon progress_monitor.py:258
+                             itor:INFO:babeldoc.progres                        
+                             s_monitor:Translation                             
+                             canceled                                          
+                    INFO     INFO:pdf2zh_next.high_level:List high_level.py:397
+                             ener stopped.                                     
+[11/30/26 18:59:54] INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 79                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+                    INFO     siliconflowfree translate    base_translator.py:57
+                             call count: 25                                    
+                    INFO     siliconflowfree translate    base_translator.py:60
+                             cache call count: 0                               
+

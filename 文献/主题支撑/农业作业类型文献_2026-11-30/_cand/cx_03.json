@@ -1,0 +1,908 @@
+[
+ {
+  "doi": "10.3390/s17030502",
+  "title": "Development of an Unmanned Aerial Vehicle-Borne Crop-Growth Monitoring System",
+  "year": 2017,
+  "venue": "Sensors",
+  "cites": 46,
+  "abstract": " In view of the demand for a low-cost, high-throughput method for the continuous acquisition of crop growth information, this study describes a crop-growth monitoring system which uses an unmanned aerial vehicle (UAV) as an operating platform. The system is capable of real-time online acquisition of various major indexes, e.g., the normalized difference vegetation index (NDVI) of the crop canopy, ratio vegetation index (RVI), leaf nitrogen accumulation (LNA), leaf area index (LAI), and leaf dry weight (LDW). By carrying out three-dimensional numerical simulations based on computational fluid dynamics, spatial distributions were obtained for the UAV down-wash flow fields on the surface of the crop canopy. Based on the flow-field characteristics and geometrical dimensions, a UAV-borne crop-growth sensor was designed. Our field experiments show that the monitoring system has good dynamic stability and measurement accuracy over the range of operating altitudes of the sensor. The linear fitting determination coefficients (R2) for the output RVI value with respect to LNA, LAI, and LDW are 0.63, 0.69, and 0.66, respectively, and the Root-mean-square errors (RMSEs) are 1.42, 1.02 and 3.09, respectively. The equivalent figures for the output NDVI value are 0.60, 0.65, and 0.62 (LNA, LAI, and LDW, respectively) and the RMSEs are 1.44, 1.01 and 3.01, respectively. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/17/3/502/pdf?version=1488783755",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/17/3/502/pdf?version=1488783755"
+  ]
+ },
+ {
+  "doi": "10.3390/drones7100616",
+  "title": "Efficient YOLOv7-Drone: An Enhanced Object Detection Approach for Drone Aerial Imagery",
+  "year": 2023,
+  "venue": "Drones",
+  "cites": 42,
+  "abstract": " In recent years, the rise of low-cost mini rotary-wing drone technology across diverse sectors has emphasized the crucial role of object detection within drone aerial imagery. Low-cost mini rotary-wing drones come with intrinsic limitations, especially in computational power. Drones come with intrinsic limitations, especially in resource availability. This context underscores an urgent need for solutions that synergize low latency, high precision, and computational efficiency. Previous methodologies have primarily depended on high-resolution images, leading to considerable computational burdens. To enhance the efficiency and accuracy of object detection in drone aerial images, and building on the YOLOv7, we propose the Efficient YOLOv7-Drone. Recognizing the common presence of small objects in aerial imagery, we eliminated the less efficient P5 detection head and incorporated the P2 detection head for increased precision in small object detection. To ensure efficient feature relay from the Backbone to the Neck, channels within the CBS module were optimized. To focus the model more on the foreground and reduce redundant computations, the TGM-CESC module was introduced, achieving the generation of pixel-level constrained sparse convolution masks. Furthermore, to mitigate potential data losses from sparse convolution, we embedded the head context-enhanced method (HCEM). Comprehensive evaluation using the VisDrone and UAVDT datasets demonstrated our model’s efficacy and practica",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/7/10/616/pdf?version=1696236817",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/7/10/616/pdf?version=1696236817"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2024-0005",
+  "title": "Multi-sensor data fusion for autonomous flight of unmanned aerial vehicles in complex flight environments",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 36,
+  "abstract": " The flight environment of unmanned aerial vehicles faces various challenges. To effectively navigate and perform tasks, they need to effectively integrate multiple sensors. This study applies the adaptive weighted average method, combined with data from global positioning system, inertial measurement unit, three-dimensional optical detection and ranging, and uses linear Kalman filtering to smooth the merged velocity data. High-order B-spline curves for route planning and applying flight constraint formulas to better adapt are used to the dynamics of unmanned aerial vehicles. The research results indicated that the improved adaptive weighting algorithm had high comprehensive performance for multi-sensor data fusion, with the highest accuracy, robustness, real-time performance, and consistency of 94.2%, 93.7%, 100%, and 95.6%, respectively. The flight path lengths planned by the A* algorithm and higher-order B-spline curve were 15.7 and 16.3 m, respectively, and the flight time was 8.2 and 7.1 s, respectively. The flight path planned by higher-order B-spline curve was further away from obstacles. The use of adaptive weighted fusion and linear Kalman filtering facilitates the fusion of multi-sensor data, and autonomous flight routes planned using high-order B-spline curves can also meet the needs of unmanned aerial vehicle flight in complex flight environments. ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0005",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0005"
+  ]
+ },
+ {
+  "doi": "10.3390/rs13132639",
+  "title": "Estimation of Grapevine Crop Coefficient Using a Multispectral Camera on an Unmanned Aerial Vehicle",
+  "year": 2021,
+  "venue": "Remote Sensing",
+  "cites": 34,
+  "abstract": " Crop water status and irrigation requirements are of great importance to the horticultural industry due to changing climatic conditions leading to high evaporative demands, drought and water scarcity in semi-arid and arid regions worldwide. Irrigation scheduling strategies based on evapotranspiration (ET), such as regulated deficit irrigation, requires the estimation of seasonal crop coefficients (kc). The ET-driven irrigation decisions for grapevines rely on the sampling of several kc values from each irrigation zone. Here, we present an unmanned aerial vehicle (UAV)-based technique to estimate kc at the single vine level in order to capture the spatial variability of water requirements in a commercial vineyard located in South Australia. A UAV carrying a multispectral sensor is used to extract the spectral, as well as the structural, information of Cabernet Sauvignon grapevines. The spectral and structural information, acquired at the various phenological stages of the vine through two seasons, is used to model kc using univariate (simple linear), multivariate (generalised linear and additive) and machine learning (convolution neural network and random forest) model frameworks. The structural information (e.g., canopy top view area) had the strongest correlation with kc throughout the season (p ≤ 0.001; Pearson R = 0.56), while the spectral indices (e.g., normalised indices) turned less-sensitive post véraison—the onset of ripening in grapes. Combining structural and spect",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/13/13/2639/pdf?version=1625483041",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/13/13/2639/pdf?version=1625483041"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy11020247",
+  "title": "Simulation of Granular Organic Fertilizer Application by Centrifugal Spreader",
+  "year": 2021,
+  "venue": "Agronomy",
+  "cites": 30,
+  "abstract": " There is no specialized equipment designed to spread granular cylindrical organic fertilizer in the soil. There are also no rational recommendations available on how to spread this type of fertilizer. Mineral fertilizer spreaders are most often used for spreading granulated organic fertilizer. However, these fertilizers are significantly different from mineral fertilizers. Due to these differences, organic granular fertilizers often are spread unevenly, and the fertilizer does not reach the required working width. Furthermore, the rate of spreading is not accurate, and the fertilizer is often crushed too much. The objective of this research is to develop a simulation model for granular organic fertilizer applications with a centrifugal spreader in EDEM (extended distinct element method) software. It is possible to develop a numerical model that corresponds to a real spreader, and to determine the key physical–mechanical parameters for the application of granular organic fertilizer. This model can also be used for evaluating the transverse uniformity of the fertilizer in the field (along the trajectory normal to the machine). The results of this research show that the distance traveled by the fertilizer granules partially depends on the particle size, initial speed, type of fertilizer and the parameters of the spinning discs of the spreader. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/11/2/247/pdf?version=1612232519",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/11/2/247/pdf?version=1612232519",
+   "https://iris.unipa.it/bitstream/10447/476557/2/agronomy-11-00247.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/rs13173526",
+  "title": "A New Method for Crop Row Detection Using Unmanned Aerial Vehicle Images",
+  "year": 2021,
+  "venue": "Remote Sensing",
+  "cites": 23,
+  "abstract": " Crop row detection using unmanned aerial vehicle (UAV) images is very helpful for precision agriculture, enabling one to delineate site-specific management zones and to perform precision weeding. For crop row detection in UAV images, the commonly used Hough transform-based method is not sufficiently accurate. Thus, the purpose of this study is to design a new method for crop row detection in orthomosaic UAV images. For this purpose, nitrogen field experiments involving cotton and nitrogen and water field experiments involving wheat were conducted to create different scenarios for crop rows. During the peak square growth stage of cotton and the jointing growth stage of wheat, multispectral UAV images were acquired. Based on these data, a new crop detection method based on least squares fitting was proposed and compared with a Hough transform-based method that uses the same strategy to preprocess images. The crop row detection accuracy (CRDA) was used to evaluate the performance of the different methods. The results showed that the newly proposed method had CRDA values between 0.99 and 1.00 for different nitrogen levels of cotton and CRDA values between 0.66 and 0.82 for different nitrogen and water levels of wheat. In contrast, the Hough transform method had CRDA values between 0.93 and 0.98 for different nitrogen levels of cotton and CRDA values between 0.31 and 0.53 for different nitrogen and water levels of wheat. Thus, the newly proposed method outperforms the Hough trans",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/13/17/3526/pdf?version=1630833937",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/13/17/3526/pdf?version=1630833937"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy13030909",
+  "title": "Effect of N Fertilizer Dosage and Base/Topdressing Ratio on Potato Growth Characteristics and Yield",
+  "year": 2023,
+  "venue": "Agronomy",
+  "cites": 19,
+  "abstract": " Nitrogen fertilizer is an important kinetic energy for potato production. To study the effect of nitrogen(N) fertilizer application and the topdressing ratio on potato growth and yield, different N application levels: N75 (75 kg ha−1), N150 (150 kg ha−1), N225 (225 kg ha−1) and different N fertilizer base/topdressing ratios: T1 (2:8), T2 (5:5), T3 (8:2), and T4 (10:0) were used to find the best N fertilizer operation. The results showed that higher yields can be obtained when 120–180 kg ha−1 N was applied under the base/topdressing ratio of 8:2 in silt loam (sand–silt–clay: 29-50-21). The base N fertilizer dosage largely determined the root morphology, while topdressing fertilizer mainly affected the leaf photosystem, however, rhizosphere topdressing at the early stages of bud emergence did not immediately affect the leaf soluble protein and the sugar content. Topdressing N increased the tuber crude protein and ascorbic acid content to some extent, but had weak effect on the amylose/amylopectin ratio, for the starch content was mainly influenced by total N application. When base N fertilizer was low, it could be compensated by applying fertilizer during flowering, though when the amount of base fertilizer was sufficient, topdressing would cause a decrease in the average single potato weight and an increase in potato sets per plant, thereby reducing the commercial potato rate. Overall, adopting a suitable base/topdressing ratio can promote plant growth and improve tuber quali",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/13/3/909/pdf?version=1679278571",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/3/909/pdf?version=1679278571"
+  ]
+ },
+ {
+  "doi": "10.3390/drones8090474",
+  "title": "Investigation of a Tube-Launched Unmanned Aerial Vehicle with a Variable-Sweep Wing",
+  "year": 2024,
+  "venue": "Drones",
+  "cites": 18,
+  "abstract": " Foldable wings are designed for tube-launched unmanned aerial vehicles (UAVs), aiming to improve portability and meet launch platform requirements. However, conventional tube-launched UAVs cannot operate across the wide speed ranges required for the performance of multiple missions, due to the fixed configuration of their wings after launch. This study therefore proposes a tube-launched UAV which can change wing-sweep angle to expand the flight speed range and enhance the UAV’s agility. A computational aerodynamics method is employed to assess the transient aerodynamic performance of the UAV during the sweep morphing process. The simulation results indicate that the transient aerodynamic forces generate a dynamic hysteresis loop around the quasi-steady data. The lift and drag coefficients exhibit maximum relative deviations of 18.5% and 12.7% from the quasi-steady data for the sweep morphing period of 0.5 s. The hysteresis effect of the flow structure, rather than the additional velocity resulting from wing-sweep morphing, is the major contributor to the aerodynamic hysteresis loop. Compared to the conventional tube-launched UAVs, the proposed tube-launched UAV with a variable-sweep wing shows a wider flight speed range, from 22.59 to 90.12 m/s, and achieves an 82.84% increase in loitering speed. To verify the effectiveness of the wing-sweeping concept, a prototype was developed, and a flight test was carried out. The test data obtained from flight control system agree well ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/8/9/474/pdf?version=1726019512",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/8/9/474/pdf?version=1726019512"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2018-0022",
+  "title": "Wildfire early warning system based on wireless sensors and unmanned aerial vehicle",
+  "year": 2019,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 17,
+  "abstract": "  Wildfires erupt annually around the world causing serious loss of life and property damage. Despite the rapid progress of science and technology, there are no effective means to forecast wildfires. Various wildfire monitoring systems are deployed in different countries, most depend on photos or videos to identify features of wildfire after the first outbreak, while the delay of confirmation varies with technology. An autonomous forest wildfire early warning system is presented in this paper, which employs a state-of-the-art unmanned aerial vehicle (UAV) to fly around a forest regularly according to established routes and strict procedures, to collect environmental data from sensors installed on trees, to monitor and predict wildfire, then provide early warning before eruption if a danger emerges. Bluetooth Low Energy (BLE) is employed to exchange data between UAV and the host of sensors. The collected monitoring data, such as temperature and humidity, is effective to reflect the real condition of the forest, which could result in early warning of wildfires. The application of this system in the environment will enhance the ability of wildfire prediction for the community.  ",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151540",
+  "title": "Multi-Rotors: A Revolution In Unmanned Aerial Vehicle",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 13,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151540",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151540"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture13061135",
+  "title": "Theoretical and Experimental Verification of Organic Granular Fertilizer Spreading",
+  "year": 2023,
+  "venue": "Agriculture",
+  "cites": 12,
+  "abstract": " Due to the continuous creation of organic granular fertilizers of the new composition, there is a lack of knowledge about their properties and the influence of the norm on spreading efficiency. To increase the efficiency of the use of granular organic fertilizers, their spreading aims are to properly choose the most rational spreading parameters and fertilizer norms, considering the characteristics of the fertilizer. To determine this quickly and with lower costs, various theoretical models and computer programs are used to study the dynamics of fertilizer spreading. The purpose of this work was to perform theoretical and experimental comparative studies of the influence of the characteristics and dosage norms of granular fertilizers of poultry manure on the spreading efficiency. During the research, the physical properties of granular poultry manure fertilizers were determined, which have an impact on the quality of spreading. Experimental studies of fertilizer spreading were carried out using two centrifugal spreaders with the same parameters (Amazone ZA-M-1001 (spreading dosage norm, 200 kg ha−1 and 400 kg ha−1; driving speed, 10 km h−1) and ZA-M-1201 (spreading dosage norm, 600 kg ha−1, 800 kg ha−1, and 1000 kg ha−1; driving speed, 5 km h−1)). Before the fertilizer was spread, measurements were made of the flow rate of the spreadable fertilizer through one bunker shutter. Fertilizer application simulations were performed using the discrete element simulation program EDEM",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/13/6/1135/pdf?version=1685264775",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/13/6/1135/pdf?version=1685264775"
+  ]
+ },
+ {
+  "doi": "10.3390/rs16142679",
+  "title": "Detection of Individual Corn Crop and Canopy Delineation from Unmanned Aerial Vehicle Imagery",
+  "year": 2024,
+  "venue": "Remote Sensing",
+  "cites": 12,
+  "abstract": " Precise monitoring of individual crop growth and health status is crucial for precision agriculture practices. However, traditional inspection methods are time-consuming, labor-intensive, prone to human error, and may not provide the comprehensive coverage required for the detailed analysis of crop variability across an entire field. This research addresses the need for efficient and high-resolution crop monitoring by leveraging Unmanned Aerial Vehicle (UAV) imagery and advanced computational techniques. The primary goal was to develop a methodology for the precise identification, extraction, and monitoring of individual corn crops throughout their growth cycle. This involved integrating UAV-derived data with image processing, computational geometry, and machine learning techniques. Bi-weekly UAV imagery was captured at altitudes of 40 m and 70 m from 30 April to 11 August, covering the entire growth cycle of the corn crop from planting to harvest. A time-series Canopy Height Model (CHM) was generated by analyzing the differences between the Digital Terrain Model (DTM) and the Digital Surface Model (DSM) derived from the UAV data. To ensure the accuracy of the elevation data, the DSM was validated against Ground Control Points (GCPs), adhering to standard practices in remote sensing data verification. Local spatial analysis and image processing techniques were employed to determine the local maximum height of each crop. Subsequently, a Voronoi data model was developed to del",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/rs16142679",
+  "pdfs": [
+   "https://www.preprints.org/manuscript/202404.1076/v1/download"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2024-0007",
+  "title": "U-SMART: unified swarm management and resource tracking framework for unoccupied aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 12,
+  "abstract": "  Unoccupied aerial vehicle (UAV) swarms have the ability to exhibit improved capabilities and performance when compared to individual UAVs. However, their target operation environment is fraught with disruptions, including communication limitations, sensor failures, and dynamic environmental conditions, which can significantly impact swarm performance and robustness. To address these challenges, the proposed unified swarm management and resource tracking (U-SMART) framework focuses on enabling resiliency within UAV swarms. Resiliency refers to the swarm's ability to adapt, recover, and maintain functionality in the face of disruptions. The framework integrates features such as agent well-being tracking, collision and obstacle avoidance, energy management, and task control to enhance the swarm's ability to withstand disruptions and continue operating effectively to provide a comprehensive solution for unified swarm management. The modular design allows flexible configuration, upgrades, and the addition of new components. This facilitates easy adaptation to specific swarm requirements and evolving operational needs. Using frameworks like U-SMART, swarm operators can efficiently manage and control UAV swarms, mitigate disruptions, and maintain high situational awareness in challenging environments. Performance is validated for the integrated modules to test feasibility for different experiment scenarios. For each module and feasibility test, thresholds were set to indicate acce",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0007",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0007"
+  ]
+ },
+ {
+  "doi": "10.3390/rs12060940",
+  "title": "Editorial for the Special Issue “Estimation of Crop Phenotyping Traits using Unmanned Ground Vehicle and Unmanned Aerial Vehicle Imagery”",
+  "year": 2020,
+  "venue": "Remote Sensing",
+  "cites": 9,
+  "abstract": " High-throughput crop phenotyping is harnessing the potential of genomic resources for the genetic improvement of crop production under changing climate conditions. As global food security is not yet assured, crop phenotyping has received increased attention during the past decade. This spectral issue (SI) collects 30 papers reporting research on estimation of crop phenotyping traits using unmanned ground vehicle (UGV) and unmanned aerial vehicle (UAV) imagery. Such platforms were previously not widely available. The special issue includes papers presenting recent advances in the field, with 22 UAV-based papers and 12 UGV-based articles. The special issue covers 16 RGB sensor papers, 11 papers on multi-spectral imagery, and further 4 papers on hyperspectral and 3D data acquisition systems. A total of 13 plants’ phenotyping traits, including morphological, structural, and biochemical traits are covered. Twenty different data processing and machine learning methods are presented. In this way, the special issue provides a good overview regarding potential applications of the platforms and sensors, to timely provide crop phenotyping traits in a cost-efficient and objective manner. With the fast development of sensors technology and image processing algorithms, we expect that the estimation of crop phenotyping traits supporting crop breeding scientists will gain even more attention in the future. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/12/6/940/pdf?version=1584436123",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/12/6/940/pdf?version=1584436123"
+  ]
+ },
+ {
+  "doi": "10.3390/s23167297",
+  "title": "Touchless Heart Rate Monitoring from an Unmanned Aerial Vehicle Using Videoplethysmography",
+  "year": 2023,
+  "venue": "Sensors",
+  "cites": 8,
+  "abstract": " Motivation: The advancement of preventive medicine and, subsequently, telemedicine drives the need for noninvasive and remote measurements in patients’ natural environments. Heart rate (HR) measurements are particularly promising and extensively researched due to their quick assessment and comprehensive representation of patients’ conditions. However, in scenarios such as endurance training or emergencies, where HR measurement was not anticipated and direct access to victims is limited, no method enables obtaining HR results that are suitable even for triage. Methods: This paper presents the possibility of remotely measuring of human HR from a series of in-flight videos using videoplethysmography (VPG) along with skin detection, human pose estimation and image stabilization methods. An unmanned aerial vehicle (UAV) equipped with a camera captured ten segments of video footage featuring volunteers engaged in free walking and running activities in natural sunlight. The human pose was determined using the OpenPose algorithm, and subsequently, skin areas on the face and forearms were identified and tracked in consecutive frames. Ultimately, HR was estimated using several VPG methods: the green channel (G), green-red difference (GR), excess green (ExG), independent component analysis (ICA), and a plane orthogonal to the skin (POS). Results: When compared to simultaneous readings from a reference ECG-based wearable recorder, the root-mean-squared error ranged from 17.7 (G) to 27.7",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/23/16/7297/pdf?version=1692608955",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/23/16/7297/pdf?version=1692608955",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10459503/pdf/sensors-23-07297.pdf"
+  ]
+ },
+ {
+  "doi": "10.1590/1809-4430-eng.agric.v36n5p928-937/2016",
+  "title": "Broadcast distribution uniformity of fertilizer with centrifugal spreaders used in variable rate application",
+  "year": 2016,
+  "venue": "Engenharia Agrícola",
+  "cites": 7,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.scielo.br/pdf/eagri/v36n5/1809-4430-eagri-36-5-0928.pdf",
+  "pdfs": [
+   "https://www.scielo.br/pdf/eagri/v36n5/1809-4430-eagri-36-5-0928.pdf"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0026",
+  "title": "Direct drive or slider-crank? Comparing motor-actuated flapping-wing micro aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  For flapping-wing micro aerial vehicles, the common approach to converting the rotational motion of a DC motor to the reciprocal flapping motion is using a slider-crank mechanism. However, frictional losses in sliders and rotational joints can hinder the performance of such a system. An alternative is a direct drive system where the wings are directly connected to a DC motor that has been driven by an AC signal. These two approaches are compared in this paper, to evaluate their performances and assess which one provides a better solution for flapping-wing micro drones. The electromechanical model of the two systems is used in this paper to compare their performances. System parameters for both types of drones were derived through a multi-variable optimisation process using the same DC motor. The comparisons are made in terms of input power requirement, aerodynamic power, system efficiency, and lift. The direct drive model can generate about 16% higher average lift at 5 V with 50% lower input electrical power. It has 29% larger aerodynamic power and the system efficiency is 16.0% higher than that of the slider-crank model.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0026",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0026",
+   "https://discovery.ucl.ac.uk/id/eprint/10188354/1/2024-direct-drive-or-slider-crank-comparing-motor-actuated-flapping-wing-micro-aerial-vehicles.pdf"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2021-0014",
+  "title": "Adaptive augmented torque control of a quadcopter with an aerial manipulator",
+  "year": 2022,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  A quadcopter manipulator system is an aerial robot consisting of a quadcopter with a robotic arm attached to it. The system has coupled nonlinear dynamics with uncertain time-varying parameters. The work in this paper focuses on designing an adaptive nonlinear controller to facilitate the uncertain system’s trajectory tracking and stability. The novelty of the proposed work is the design and implementation of an adaptive feedback linearization controller, called adaptive augmented torque (AAT) control, for the aerial robot. The control law is based on a feedback linearization controller with model reference adaptive controller and a tracking error-based augmented term. Using the input-to-state stability concept, a bound on the parameter estimation error is also developed. In the presented methodology, the controller uses estimated values of system parameters obtained from the adaptive mechanism and the tracking error to compute the control input using the AAT control law. An adaptive law for estimating unknown parameters is obtained using the strictly positive real-Lyapunov method. The asymptotic stability of the closed-loop system is analyzed via the Lyapunov theory. Simulations implemented in MATLAB and ROS/Gazebo and preliminary hardware experiments are presented to validate the theoretical results and to corroborate the performance of the AAT control law.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/juvs-2021-0014",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/juvs-2021-0014"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2022-0046",
+  "title": "Preliminary assessment of thermal imaging equipped aerial drones for secretive marsh bird detection",
+  "year": 2023,
+  "venue": "Drone Systems and Applications",
+  "cites": 7,
+  "abstract": "  Rails are a highly secretive group of marshland obligate species that are difficult to consistently survey and detect. Current survey efforts utilize either call–playback or autonomous recording devices, but the low detection probabilities for rails create challenges for long-term systematic monitoring. Between 8 April and 16 May 2022, we flew a small aerial drone equipped with a thermal camera to survey for six species of rail (Black Rail ( Laterallus jamaicensis), Yellow Rail ( Coturnicops noveboracensis), Sora ( Porzana carolina), Virginia Rail ( Rallus limicola), Clapper Rail ( Rallus crepitans), and King Rail ( Rallus elegans)) along the Gulf Coast of Texas to assess the feasibility of long-term drone monitoring. We successfully conducted 33 flights at 15 m above ground level and detected rails on the first visit at 42% of known occupied points. We achieved 27 total rail detections, including 12 Black Rail/Yellow Rail detections. Of the birds detected, 81% exhibited no response to the drone’s first approach. We intend for this preliminary data to shape future survey protocol for secretive species occupying difficult to navigate terrain.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2022-0046",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2022-0046"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy13102661",
+  "title": "Impact of Airflow Rectification on Spreading Uniformity for UAV-Based Multichannel Pneumatic Granular Fertilizer Spreader",
+  "year": 2023,
+  "venue": "Agronomy",
+  "cites": 6,
+  "abstract": " Unmanned aerial vehicles (UAVs) are an important part of smart farms and have been widely used in granular fertilizer spreading. The multichannel pneumatic granular fertilizer spreader (MPGFS) has the advantages of light weight and precision spreading, and has been applied to UAV variable rate fertilization. Based on the problem that the airflow field disorder of the existing MPGFS reduces the uniformity of spreading, the aim of this study was to further improve the performance of the MPGFS through rectification. The computational fluid dynamics and discrete element method (CFD-DEM) and coupling simulation method were used to study the characteristics of the airflow field and fertilizer particle motion, and a honeycomb rectifier and grid rectifier were developed. The aperture of the honeycomb rectifier and the grid size of the grid rectifier were optimized. Then, the test bench was built to test the consistency of the discharge rate of each channel and the spreading uniformity of the MPGFS. The simulation results of the existing MPGFS showed that the airflow provided by the axial flow fan was rotational, and this caused the particles’ motion to be skewed in the shrinkage section, so the discharge rate of each channel was inconsistent. The airflow field analysis results of the shrinkage section showed that the airflow rotation was reduced after the rectification of the honeycomb rectifier and the grid rectifier. The bench test results showed that the coefficient of variation ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/13/10/2661/pdf?version=1698057062",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/10/2661/pdf?version=1698057062"
+  ]
+ },
+ {
+  "doi": "10.1016/j.heliyon.2024.e37922",
+  "title": "Effects of number of vanes, vane angle and disc peripheral speed on the distribution uniformity of twin-disc granular fertilizer broadcaster",
+  "year": 2024,
+  "venue": "Heliyon",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.heliyon.2024.e37922",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11422596/pdf/main.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/rs15153903",
+  "title": "A Study on Leveraging Unmanned Aerial Vehicle Collaborative Driving and Aerial Photography Systems to Improve the Accuracy of Crop Phenotyping",
+  "year": 2023,
+  "venue": "Remote Sensing",
+  "cites": 6,
+  "abstract": " Unmanned aerial vehicle (UAV)-based aerial images have enabled a prediction of various factors that affect crop growth. However, the single UAV system leaves much to be desired; the time lag between images affects the accuracy of crop information, lowers the image registration quality and a maximum flight time of 20–25 min, and limits the mission coverage. A multiple UAV system developed from our previous study was used to resolve the problems centered on image registration, battery duration and to improve the accuracy of crop phenotyping. The system can generate flight routes, perform synchronous flying, and ensure capturing and safety protocol. Artificial paddy plants were used to evaluate the multiple UAV system based on leaf area index (LAI) and crop height measurements. The multiple UAV system exhibited lower error rates on average than the single UAV system, with 13.535% (without wind effects) and 17.729–19.693% (with wind effects) for LAI measurements and 5.714% (without wind effect) and 4.418% (with wind effects) for crop’s height measurements. Moreover, the multiple UAV system reduced the flight time by 66%, demonstrating its ability to overcome battery-related barriers. The developed multiple UAV collaborative system has enormous potential to improve crop growth monitoring by addressing long flight time and low-quality phenotyping issues. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/15/15/3903/pdf?version=1691406523",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/15/15/3903/pdf?version=1691406523"
+  ]
+ },
+ {
+  "doi": "10.3390/drones9010016",
+  "title": "Predictive Model of Granular Fertilizer Spreading Deposition Distribution Based on GA-GRNN Neural Network",
+  "year": 2024,
+  "venue": "Drones",
+  "cites": 5,
+  "abstract": " In this paper, we investigate the particle deposition distribution characteristics in granular fertilizer spreading, establish a relationship model between operational parameters and particle deposition distribution, and design an unmanned aerial vehicle (UAV) fertilizer particle deposition prediction system based on neural network decision making, which provides a decision-making basis for the variable fertilizer application model under multifactorial interactions. The particle deposition distribution data under different operating parameters were obtained by EDEM simulation and data superposition methods, and a generalized regression neural network (GRNN) based on a genetic algorithm (GA) was used to establish the prediction model of particle deposition, which was validated by bench test. The results show that the prediction accuracy and training effect of the GA-GRNN model are better than those of the GRNN, with a coefficient of determination of 0.839, and that the results of the GA-GRNN model are closer to the actual data when predicting the effective amplitude of the deposition amount, which is more accurate. The bench-scale validation test shows that the simulation is basically consistent with the actual measured deposition amount, and the deposition curve is normally distributed with a lateral error of about 3%. The results validate the reliability of the data superposition method for particle deposition distribution and the feasibility of the GA-GRNN model in multifa",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/9/1/16/pdf?version=1735306236",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/9/1/16/pdf?version=1735306236"
+  ]
+ },
+ {
+  "doi": "10.3390/electronics12163438",
+  "title": "Joint Unmanned Aerial Vehicle Location and Beamforming and Caching Optimization for Cache-Enabled Multi-Unmanned-Aerial-Vehicle Networks",
+  "year": 2023,
+  "venue": "Electronics",
+  "cites": 4,
+  "abstract": " Due to the advantages such as high flexibility, low cost and easy implementation offered by unmanned aerial vehicles (UAVs), a UAV-assisted network is regard as an appealing solution to a seamless coverage, high disaster-tolerant and on-demand wireless system. In this paper, we focus on the downlink transmission in a cache-enabled UAV-assisted wireless communication network, where UAVs cache popular content from a macro base station in advance and cooperatively transfer the content to users. We aim to minimize the average transmission latency of the system and to formulate an optimization problem that jointly optimizes the UAV location, beamforming and caching strategy. However, the formulated problem is very challenging because of its non-convexity and the highly coupled optimization variables. To solve this resulting problem efficiently, we decompose it into two subproblems, namely UAV location and beamforming optimization, and UAV caching strategy optimization. The first subproblem is an NP-hard joint optimization problem, while the second one is a linear programing problem. By adopting the first-order Taylor expansion, we propose a convex optimization algorithm based on the difference-of-convex (DC) method. Specifically, we bring out a method to apply linear approximation in the DC-based algorithm, which is particularly suitable to the problems involving complicated summations. The numerical results demonstrate that the proposed DC-based iterative optimization algorithm ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034",
+  "pdfs": [
+   "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034"
+  ]
+ },
+ {
+  "doi": "10.3390/app152413076",
+  "title": "Investigation of Granular Organic Fertilizer Distribution Uniformity in Disk-Type Spreaders with Standard and Modified Vane Configurations",
+  "year": 2025,
+  "venue": "Applied Sciences",
+  "cites": 3,
+  "abstract": " Organic granular fertilizers are increasingly used in sustainable agriculture, yet their physical properties and spreading behavior remain underexplored. This study aimed to evaluate the mechanical resistance and field distribution efficiency of grain husk granules compared to poultry manure granules, using a disk-type spreader (Kuhn MDS 9.19). Laboratory tests assessed the granule geometry, density, moisture content, and compressive strength, while field experiments measured distribution patterns under controlled conditions. Two disk configurations were tested: the manufacturer’s original design and a modified version with custom-designed vanes. The results showed that grain husk granules had sufficient compressive strength (189.45 ± 92.53 N) for practical use; however, it was lower than poultry manure granules (382.56 ± 78.08 N). The distribution analysis revealed that grain husk granules provided more uniform lateral coverage, while poultry manure granules exhibited higher central accumulation. Modified vanes significantly improved the spreading uniformity and application rates for both fertilizer types. A statistical analysis confirmed that differences in the distribution were driven by granule properties and the vane geometry. This study concludes that grain husk granules are a viable alternative organic fertilizer and that spreader design optimization can enhance application efficiency and reduce environmental risks. These findings contribute to the development of more",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/15/24/13076/pdf?version=1765466177",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/15/24/13076/pdf?version=1765466177"
+  ]
+ },
+ {
+  "doi": "10.24857/rgsa.v18n5-019",
+  "title": "Influence of Organic Granular Fertilizer, Chemical and Granular Organic Fertilizer with Hormone Mixed Formula (Ho), and Chemical Fertilizer to the Yield and Starch Content of Cassava",
+  "year": 2024,
+  "venue": "Revista de Gestão Social e Ambiental",
+  "cites": 3,
+  "abstract": " Objective: The purpose of this study was to the influence of fertilizers and the use rate of fertilizer for soil improvement on the yields, and starch content of cassava.\r\n \r\nMethod: The experiment design was in RCBD with 9 treatments, which were as follows; T1 (Control), T2 (ORG 50 kilograms/rai.), T3 (ORG 100 kilograms/rai.), T4 (HO-1 50 kilograms/rai.), T5 (HO-1 100 kilograms/rai.), T6 (HO-2 50 kilograms/rai.), T7 (HO-2 100 kilograms/rai.), T8 (CHEM 50 kilograms/rai.), and T9 (CHEM 100 kilograms/rai.) The experiment plots were located at Pasao, Muang District, Uttaradit Province, from June 2017 – June 2018. by using the DMRT method at 95% confidence.\r\n \r\nResults and Conclusions: The result showed that yield components, the use of HO-2 fertilizer 100 kilograms/rai. The formula of yield quality for cassava. It has the mean number of tubers per plant 17.00 tuber/ plant, number of root length 47.75 cm., and the cassava tuber circumference 25.25 cm. significantly different at 95%. While the components of average weight/tuber 0.67 kilograms/tuber and yield weight/tree 10.55 kilograms/plant were the highest among other treatments. But there was no statistical difference at 95%. However, when considering the highest average yield per rai, It was found that using HO-2 fertilizer 100 kg/rai gave a higher yield than other treatments (5,110 kilograms/rai). The rate of 100 kilograms/rai resulted in a higher percentage of cassava starch content than other methods (30.50%), which was st",
+  "oa": true,
+  "oa_url": "https://rgsa.emnuvens.com.br/rgsa/article/download/5410/2005",
+  "pdfs": [
+   "https://rgsa.emnuvens.com.br/rgsa/article/download/5410/2005"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2017-0008",
+  "title": "Development of a low-cost multispectral camera for aerial crop monitoring",
+  "year": 2017,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/277fc49b-6f04-469c-866f-e01a98a8b1e0/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/277fc49b-6f04-469c-866f-e01a98a8b1e0/download"
+  ]
+ },
+ {
+  "doi": "10.2139/ssrn.3145203",
+  "title": "Drone Invasion: Unmanned Aerial Vehicles and the Right to Privacy",
+  "year": 2018,
+  "venue": "SSRN Electronic Journal",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/50038/50898",
+  "pdfs": [
+   "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/50038/50898",
+   "https://scholarworks.iu.edu/journals/index.php/ilj/article/download/57973/58705"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy16060662",
+  "title": "Spreading Uniformity and Parameter Optimization of Multi-Rotor UAVs for Granular Fertilizer Application",
+  "year": 2026,
+  "venue": "Agronomy",
+  "cites": 1,
+  "abstract": " Unmanned Aerial Vehicle (UAV) fertilization is important for precision agriculture. However, multi-rotor UAVs show a lot of inconsistencies in homogeneity and unclear deposition patterns when they spread granular fertilizer in different operational situations. This study utilized the DJI T40 UAV to measure discharge rates and create a correlation model. An orthogonal design combined DEM simulation with field experiments to look at how flight height and disc speed affected spreading uniformity and effective swath for single and overlapping flight paths. The discharge rate has a strong linear relationship with control parameters (R2 &gt; 0.94), which means that it is very easy to predict for all particle sizes. Single-pass deposition shows an “M-shaped” bimodal profile with particles of different sizes arranged in a radial pattern. The best values for H and n were found to be 7 m and 1200 rpm, respectively, and gave a 10 m effective swath width and a coefficient of variation (CV) of 13.79%. Deposition patterns change nonlinearly with flight height and disc speed. Particle size consistency is critical for distribution stability, with flight height being the key quality determinant and particle size variation the primary source of instability. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/16/6/662/pdf?version=1774018260",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/16/6/662/pdf?version=1774018260"
+  ]
+ },
+ {
+  "doi": "10.47432/2022.38.1.9",
+  "title": "DEVELOPMENT AND TESTING OF WALK-BEHIND GRANULAR FERTILIZER APPLICATOR FOR PRECISE FERTILIZER APPLICATION",
+  "year": 2022,
+  "venue": "Pakistan Journal of Agriculture, Agricultural Engineering and Veterinary Sciences",
+  "cites": 1,
+  "abstract": " The balanced use of fertilizer play vital role to maintain required nutrients level in the plants for their better growth. Currently, most of the fertilizer addition is carried out using manual broadcasting that reduces the fertilizer use efficiency due to non-uniform fertilizer distribution. Moreover, the excessive use of fertilizer not only results fertilizer wastage but also affect output quality of produce along with environmental pollution. Thus, in order to address these serious concerns and to increase fertilizer use efficiency, this research study was carried out for the development and testing of walk behind granular fertilizer applicator. The development of the applicator was carried out using locally available materials to reduce its capital cost. The performance evaluation of fertilizer applicator was carried out under laboratory and actual field conditions to determine various parameters like application rate, fertilizer missing index, fertilizer droppage rate, wheel slippage and field efficiency. The results showed that the average fertilizer rate for maize and cotton crop was found to be 69.17 and 157.05 kg/ha respectively. The fertilizer missing index was found to be zero. The average theoretical and effective field capacity was found to be 0.245 and 0.197 ha/h respectively with an average field efficiency of 81.52%. The average wheel slippage was calculated to be 8.78%. ",
+  "oa": true,
+  "oa_url": "https://pjaaevs.sau.edu.pk/index.php/ojs/article/download/597/407",
+  "pdfs": [
+   "https://pjaaevs.sau.edu.pk/index.php/ojs/article/download/597/407"
+  ]
+ },
+ {
+  "doi": "10.24017/science.2019.2.19",
+  "title": "Assessment of Chickpea (Cicer Arietinum L.) Growth and Yield Component by Application of Local Granular Organic Fertilizer, Peat and Inorganic Fertilizer: Comparative Study",
+  "year": 2019,
+  "venue": "Kurdistan Journal of Applied Research",
+  "cites": 1,
+  "abstract": " This study was conducted to increase the productivity of a local variety of chickpea in the Kurdistan region by amending and improving Bakrajo soil with locally made granular organic fertilizer (GOF) and peat and also optimizing the rate of inorganic nitrogen fertilizer (INR). The experimental design used in this study was randomized complete block design with three replications. In this study, Bakrajo soil was treated with two types of organic fertilizer with different rates which were granular organic fertilizer (GOF) and peat. The treatment combinations were soil amendment (SA) with three different rates which were (Soil + 0, 4 and 8 % granular organic fertilizer (GOF)(w/w)) and (Soil + 0, 4 and 8 % peat (w/w)). The inorganic N fertilizer used in this study was applied in three different rates (0, 30 and 60 ppm INR) in form of Urea in water) each rate of INR was measured according to the weight of the soil in the pot. Growth characteristic and yield components were determined in this research. The growth characteristics included the height of plant, number of branches, days to 50% flowering (days), days to physiological maturity (days) and yield components were:  pods number /plant, seed number/plant, seeds weight/plant (g), hundred seed weight (g) and grain yield (kg/ha. The result showed that the main effect of SA gave maximum plant height, number of branches, number of pods/plant, number of seeds/plant, weight of seeds/plant, hundred seeds weight and grain yield was ob",
+  "oa": true,
+  "oa_url": "https://kjar.spu.edu.iq/index.php/kjar/article/download/409/248",
+  "pdfs": [
+   "https://kjar.spu.edu.iq/index.php/kjar/article/download/409/248"
+  ]
+ },
+ {
+  "doi": "10.15302/j-fase-2025662",
+  "title": "Time-varying dynamic modeling and trajectory tracking control for variable-load unmanned aerial vehicle",
+  "year": 2026,
+  "venue": "Frontiers of Agricultural Science and Engineering",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://journal.hep.com.cn/fase/EN/PDF/10.15302/J-FASE-2025662",
+  "pdfs": [
+   "https://journal.hep.com.cn/fase/EN/PDF/10.15302/J-FASE-2025662"
+  ]
+ },
+ {
+  "doi": "10.3390/agriengineering6010028",
+  "title": "Peculiarities of Unmanned Aerial Vehicle Use in Crop Production in Russia: A Review",
+  "year": 2024,
+  "venue": "AgriEngineering",
+  "cites": 1,
+  "abstract": " This review article examines the potential for intensifying Russian crop production through digital transformation, particularly through the use of unmanned aerial vehicles (UAVs). (1) The importance of this topic is driven by declining food security in some parts of the world and the Russian government’s goal to increase grain exports by 2050. (2) Comparisons of agriculture technologies suggest that the use of UAVs for crop treatment with agrochemicals is economically effective in certain cases. (3) Specifically, UAV treatment is advantageous for plots with irregular shapes, larger than 2 ha, and containing between 9 and 19% infertile land. It is also important to agree on the flight parameters of the UAV, such as speed and altitude, as well as the type of on-board sprayer and agrochemical. In case of insufficient funds or expertise, it is recommended to hire specialized companies. (4) The listed peculiarities of Russian crop production led to assumptions about the regions where the use of UAVs for agrochemical treatment of crops would be economically effective. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2624-7402/6/1/28/pdf?version=1708507380",
+  "pdfs": [
+   "https://www.mdpi.com/2624-7402/6/1/28/pdf?version=1708507380"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151216",
+  "title": "Design and Fluid Flow Analysis of Unmanned Aerial Vehicle (UAV)",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151216",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151216"
+  ]
+ },
+ {
+  "doi": "10.51534/tiha.1199782",
+  "title": "Rusya Federasyonu’nun İnsansız Hava Aracı/Silahlı İnsansız Hava Aracı Kabiliyetlerinin Değerlendirilmesi",
+  "year": 2023,
+  "venue": "Türkiye İnsansız Hava Araçları Dergisi",
+  "cites": 1,
+  "abstract": " Bu çalışma Rusya Federasyonu’nun (RF); insansız hava aracı (İHA)/silahlı insansız hava aracı (SİHA) sistemleri imkân ve kabiliyetlerini, İHA/SİHA sistemleri geliştirme sürecini ve mevcut İHA/SİHA kabiliyetlerini askeri harekâtlarında nasıl kullandığını ortaya çıkarmayı amaçlamaktadır. Çalışmanın temel iddiası RF’nin uzun menzilli ve orta/yüksek irtifa İHA/SİHA sistemlerinde ileri seviyede bulunmadığı, ancak bahse konu yetenek eksikliklerini kısa sürede gidermek maksadıyla çeşitli politikalar izlediğidir. RF askeri güç parametreleri göz önüne alındığında genel olarak her alanda dünyanın önde gelen ülkeleri arasında bulunmaktadır. Ancak RF’nin İHA ve SİHA sistemleri imkân ve kabiliyetleri bu durumun istisnasını oluşturmaktadır. RF, 1990’lı ve 2000’li yıllarda İHA/SİHA sistemlerine çeşitli nedenlerle görece ilgisiz kalmıştır. Bu nedenle günümüzde İHA/SİHA sistemlerinin muharebe sahasında yarattığı kuvvet çarpanı etkisinden yeterince yararlanamamaktadır. Taktik İHA sistemlerinde belirli bir seviyede bulunan RF, uzun menzilli, orta ve yüksek irtifa İHA/SİHA sistemlerine ihtiyaç duymaktadır. Bu kapsamda 2010’lu yıllarda başlatılan projeler, son yıllarda hız kazanmıştır. RF günümüzde İHA/SİHA’lara yönelik acil ihtiyaçlarını kendi imkânlarıyla karşılamaya çalışmakta, mümkün olmadığı takdirde ise İran gibi ülkelerden tedarik etmeye çalışmaktadır. RF, planlanan İHA/SİHA projelerini gerçekleştirebilmesi durumunda yakın dönemde önemli bir İHA/SİHA üreticisi ve kullanıcısı durumuna gelec",
+  "oa": true,
+  "oa_url": "https://dergipark.org.tr/tr/download/article-file/2752789",
+  "pdfs": [
+   "https://dergipark.org.tr/tr/download/article-file/2752789"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0025",
+  "title": "Cooperative aerial search by an innovative optimized map-sharing algorithm",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 1,
+  "abstract": "  In this paper, the problem of cooperative search and tracking by multiple flying vehicles is studied. An algorithm is proposed based on optimal planning by minimizing a suitably defined cost function. In order to define the cost function, three maps are proposed: uncertainty map, detection probability map, and emitter map. In the uncertainty map, the geometrical status of the vehicle with respect to the region is considered and its suitability is measured. The detection probability map is defined such that the group of vehicles can detect new emitters that appear in their sensors’ coverage. Finally, the emitter map is a tool to keep tracking the detected emitters with acceptable error while searching the region. The assumption that the vehicles are equipped with only one commonly used radar range indicator sensor makes the proposed algorithms more applicable in the real world for a cost-effective system. The efficiency of the proposed method from the search, detection, and tracking points of view is verified through simulations.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025"
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-68966-w",
+  "title": "Development of fertilizer spreading mechanism for UAV-based fertilizer applicator",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-68966-w_reference.pdf",
+  "pdfs": [
+   "https://www.nature.com/articles/s41598-026-68966-w_reference.pdf"
+  ]
+ },
+ {
+  "doi": "10.15242/ijaaee.c0317010",
+  "title": "Application of Granular Organic Fertilizer to Improve Yield of Red Onion",
+  "year": 2017,
+  "venue": "International Journal of Advances in Agricultural and Environmental Engineering",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.15242/ijaaee.c0317010",
+  "pdfs": [
+   "https://doi.org/10.15242/ijaaee.c0317010"
+  ]
+ },
+ {
+  "doi": "10.23880/oajar-16000303",
+  "title": "Unmanned Aerial Vehicle (UAV) in Precision Agriculture to Identify the Crop Water Shortage by Using Multi-Spectral Sensor",
+  "year": 2023,
+  "venue": "Open Access Journal of Agricultural Research",
+  "cites": 0,
+  "abstract": " Accurate diagnosis of crop water shortage and scientific irrigation decisions are crucial. A new method of multi-spectral imaging remote sensing image extraction of tea canopy temperature is proposed, and an automatic processing system of remote sensing thermal imaging images is established. In this short communication, A UAV (Unmanned Aerial Vehicle) with multi-spectral sensors used to capture the images. The research results show that the system can efficiently mosaic images without image gap, and ensure that the soil background is wholly eliminated. This research gives us new methods to set an intelligent method for precision agriculture, which greatly improves the level of agricultural intelligence. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.23880/oajar-16000303",
+  "pdfs": [
+   "https://doi.org/10.23880/oajar-16000303"
+  ]
+ },
+ {
+  "doi": "10.33140/amlai.03.02.05",
+  "title": "Unmanned Aerial Vehicle Application in Mining User case in Rwanda",
+  "year": 2022,
+  "venue": "Advances in Machine Learning &amp; Artificial Intelligence",
+  "cites": 0,
+  "abstract": " Drones have piqued the interest of the mining industry, which has expressed a strong interest in the usage of UAVs/drones for regular tasks Unmanned Aerial Vehicles(UAVs)/drones, sometimes known as Micro Air Vehicles (MAVs), are mostly drones that are used for a number of commercial and military applications, including surveillance and reconnaissance. These unmanned aerial vehicles (UAVs)/drones are capable of transporting of a wide range sensors depending on the nature of their missions, including acoustic, optical, biochemical, and bio sensors. In order to improve the performance and efficiency of drones/UAV, researchers have concentrated on the design optimization of drones, which has resulted in the creation and construction of a variety of Aerial Vehicles/drones with diverse abilities and capabilities. As a consequence, previous research as well as information from firms that supply drones for the mining industry are being explored further. An investigation of the application of drone/UAVs in surface and subsurface mines is presented in this research. The usage of drones/UAVs in abandoned mines, both on the surface and below, is also discussed. It also includes a thorough discussion of the instruments or sensors that are frequently used in mining drones. In this paper/article, we address the difficulties linked with the usage of drones technologies in underground mines, as well as potential solutions to these difficulties. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33140/amlai.03.02.05",
+  "pdfs": [
+   "https://doi.org/10.33140/amlai.03.02.05"
+  ]
+ },
+ {
+  "doi": "10.66857/jirt.v3i2.65",
+  "title": "Rate-Splitting Coordination for Emergency Unmanned Aerial Vehicle Network Coverage Optimization",
+  "year": 2026,
+  "venue": "Journal of Innovative Research and Technology",
+  "cites": 0,
+  "abstract": " The rapid deployment of communication infrastructure is critical during natural disasters, where terrestrial networks are frequently compromised or entirely destroyed. Unmanned aerial vehicles have emerged as a highly flexible solution to provide on-demand emergency wireless coverage. However, managing co-channel interference and optimizing the trajectory of multiple unmanned aerial vehicles in a highly dynamic environment pose significant technical challenges. This paper investigates the application of rate-splitting multiple access as a coordination mechanism for emergency unmanned aerial vehicle networks. By splitting user messages into common and private parts, rate-splitting multiple access provides a generalized and robust interference management framework that bridges the gap between space-division multiple access and non-orthogonal multiple access. We formulate a joint optimization problem to maximize the minimum user rate, ensuring fairness and optimal coverage in disaster zones, by jointly optimizing the multi-unmanned aerial vehicle trajectories, power allocation, and rate-splitting parameters. Given the non-convex nature of the problem, we propose an alternating optimization algorithm based on successive convex approximation. Extensive simulations demonstrate that the proposed rate-splitting coordination approach significantly outperforms conventional orthogonal and non-orthogonal multiple access schemes in terms of coverage probability, energy efficiency, and ov",
+  "oa": true,
+  "oa_url": "https://jirt.org/index.php/JIRT/article/download/65/71",
+  "pdfs": [
+   "https://jirt.org/index.php/JIRT/article/download/65/71"
+  ]
+ },
+ {
+  "doi": "10.26904/rf-139-2255861004",
+  "title": "Intellispread®: Precision aerial topdressing",
+  "year": 2022,
+  "venue": "Research Features",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://mro.massey.ac.nz/bitstreams/c0baf7ef-d05e-4ea9-b1ee-4ef021d561c4/download",
+  "pdfs": [
+   "https://mro.massey.ac.nz/bitstreams/c0baf7ef-d05e-4ea9-b1ee-4ef021d561c4/download"
+  ]
+ },
+ {
+  "doi": "10.56702/nihb9726/jdrolaw_0101.3",
+  "title": "Aerial Insurgency: Non-State Actor Use of Uncrewed Aerial Vehicles and Public International Air Law Implications",
+  "year": 2020,
+  "venue": "Journal of Drone Law and Policy",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://egrove.olemiss.edu/cgi/viewcontent.cgi?article=1002&context=j_drone_l",
+  "pdfs": [
+   "https://egrove.olemiss.edu/cgi/viewcontent.cgi?article=1002&context=j_drone_l"
+  ]
+ },
+ {
+  "doi": "10.3173/air.27.28",
+  "title": "Development of Data Distribution and Display Methods for Time Series Aerial Drone Images in International Image Interoperability Framework",
+  "year": 2018,
+  "venue": "Agricultural Information Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/air/27/2/27_28/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/air/27/2/27_28/_pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.robot.2018.02.019",
+  "title": "An innovative tri-rotor drone and associated distributed aerial drone swarm control",
+  "year": 2018,
+  "venue": "Robotics and Autonomous Systems",
+  "cites": 65,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://research.manchester.ac.uk/en/publications/4b61945e-f961-44c9-8b22-ad644b49f726",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2020.105835",
+  "title": "Determination of pin-roller parameters and evaluation of the uniformity of granular fertilizer application metering devices in precision farming",
+  "year": 2020,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 55,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/dsa-2023-0093",
+  "title": "A systematic review on metaheuristic approaches for autonomous path planning of unmanned aerial vehicles",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 50,
+  "abstract": " In the path planning of UAVs, autonomous decision-making and control are challenging tasks in the uncertain 3D environment consisting of static and dynamic obstacles. Hence, the selection of appropriate path-planning approaches is essential. In the proposed work, we have considered the meta-heuristic approaches only for an in-depth review. Metaheuristic approaches have been remarkably known for solving complex problems, optimal solutions, and lesser computational complexity compared to deterministic approaches that produce an inefficient solution. An in-depth review has been made by considering the approaches used for path planning, their advantages, disadvantages, applications, the type of time domain (offline or online), type of environment (simulation or real time), hybridization with other approaches, single or multiple UAV system, and obstacle handled (static or dynamic). It is observed that current meta-heuristic methods face constraints like inadequate convergence rates, entrapment in local optima, and complex operations, necessitating continuous development of novel approaches. Implementation of path-planning approaches are very much limited to simulation study over experimental analysis. Hybrid algorithms emerge as a potential solution for tackling these hurdles and optimizing UAV navigation, particularly in dynamic environments involving multiple UAVs. The paper highlights key research gaps, trends, along with prospects in the field of research. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1139/dsa-2023-0093",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2024.109197",
+  "title": "Extraction of crop canopy features and decision-making for variable spraying based on unmanned aerial vehicle LiDAR data",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 39,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.4718075",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18520/cs/v111/i7/1208-1213",
+  "title": "Digital Map-Based Site-Specific Granular Fertilizer Application System",
+  "year": 2016,
+  "venue": "Current Science",
+  "cites": 32,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2024.108928",
+  "title": "Distribution uniformity improvement methods of a large discharge rate disc spreader for UAV fertilizer application",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 22,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/juvs-2016-0018",
+  "title": "Aerial and underwater sound of unmanned aerial vehicles (UAV, drones)",
+  "year": 2017,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 19,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.still.2024.106111",
+  "title": "Combining base to topdressing ratio and layered application of phosphorus fertilizer enhanced cotton yield by regulating root distribution and activity",
+  "year": 2024,
+  "venue": "Soil and Tillage Research",
+  "cites": 14,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s11104-023-05955-2",
+  "title": "Postponed nitrogen fertilizer topdressing enhances nitrogen use efficiency in pea/maize intercropping",
+  "year": 2023,
+  "venue": "Plant and Soil",
+  "cites": 13,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2017.07.004",
+  "title": "On-the-field simulation of fertilizer spreading: Part 2 – Uniformity investigation",
+  "year": 2017,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 12,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2025.111389",
+  "title": "Modeling the impact of multi-rotor UAV downwash on granular fertilizer distribution in precision agriculture",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 6,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2024.106736",
+  "title": "Increased outlet design of flat-fan nozzle improves octocopter unmanned aerial vehicle sprayer's efficiency",
+  "year": 2024,
+  "venue": "Crop Protection",
+  "cites": 6,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/dsa-2023-0010",
+  "title": "Terra-22: an aerial soil sampling in densely compacted agricultural fields",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 6,
+  "abstract": " Soil sampling is used in agriculture to monitor fields and plan fertilizer application. This task is typically performed manually, but ground robots have recently been introduced. However, ground robots are often slow and heavy, which contributes to soil compaction. Fast-flying drones could provide an interesting alternative to ground robots. However, drones are severely limited in their payload and in the forces that they can apply to the soil. This paper presents the Terra-22, the first airborne system capable of sampling densely compacted agricultural soils. To do so, many challenges were addressed, including the development of (i) a high-power density drilling system that outperforms typical brushed DC gear motor by 39%, (ii) a drill design that is 48% lighter than traditional steel auger drills and that keeps cross-contamination under 4%, and (iii) a drill penetration rate controller that reduces the torque requirement by 33% and the axial force requirement by eight folds when compared to a constant penetration speed controller. Outdoor soil sampling tests in a corn field (sandy loam soil, compaction between 0.8 and 2 MPa) demonstrated a 94% success rate on flat terrain and a sampling duration under one minute. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1139/dsa-2023-0010",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2134/cm-2013-0103-rs",
+  "title": "Granular Fertilizer Spreader Swath Uniformity Achieved at Varying Target Application Rates",
+  "year": 2014,
+  "venue": "Crop Management",
+  "cites": 5,
+  "abstract": " This study measured the within‐swath uniformity of both spinner and pneumatic spreaders over a range of material application rates commonly associated with precision agriculture schemes (25 to 200 lb/acre). Although small pan sampling is not appropriate for spreader rate calibration, results suggested that five of the spreaders delivered rates ranging from 50 to 200 lb/acre with reasonable accuracy. Four of the five spreaders also appeared capable of delivering an even lower rate, 25 lb/acre. Within swath coefficients of variability (CV) values ranged from 16 to 30% for the most uniform of the spreaders tested, and from 45 to 122% for the least uniform. When different products were applied by multi‐bin spreaders, substantial fluctuation in measured product ratios occurred for bulk bin products. For a single spreader evaluated with a micronutrient bin, micronutrient application rates and variability were relatively consistent regardless of the co‐applied bulk bin product rate. The type of spreader (spinner or pneumatic) did not appear to determine the uniformity of application. Our data suggests a within‐swath CV of 20 to 30% as a reasonable uniformity target for granular fertilizer spreaders under North Carolina commercial farm conditions. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/drones8100592",
+  "title": "Probabilistic Risk Assessment for Data Rate Maximization in Unmanned Aerial Vehicle-Assisted Wireless Networks",
+  "year": 2024,
+  "venue": "Drones",
+  "cites": 5,
+  "abstract": " The evolution of beyond fifth generation (B5G) wireless networks poses significant technical and economic challenges across urban, suburban, and rural areas, demanding increased capacity for users whose positions continually change. This study investigated the dynamic positioning of an unmanned aerial vehicle (UAV), acting as a mobile base station (MoBS) to enhance network efficiency and meet ground terminals (GTs) expectations for data rates, particularly in emergency scenarios or temporary events. While UAVs show great promise, existing research often assumes certainty in network architecture, overlooking the complexities of unpredictable user movements. We introduce a decision-making framework utilizing the ordered weighted averaging (OWA) operator to address uncertainties in GT locations, enabling the optimization of UAV trajectories to maximize the overall network data rate. An optimization problem is formulated by modeling GT dynamics through a Markov process and discretizing UAV movements while accounting for communication thresholds and movement constraints. Extensive simulations reveal that our approach significantly improves expected data rates by up to 48% compared to traditional fixed base stations (BSs) and predefined UAV movement patterns. This research underscores the potential of UAV-assisted networks to bolster communication reliability while effectively managing dynamic user movements to maintain optimal quality of service (QoS). ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/drones8100592",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/trans.57.10605",
+  "title": "An Image-Based Application Rate Measurement System for a Granular Fertilizer Applicator",
+  "year": 2014,
+  "venue": "Transactions of the ASABE",
+  "cites": 4,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.52151/aet2021454.1545",
+  "title": "Application uniformity assessment of deep fertilizer placement machine for urea briquettes",
+  "year": 2025,
+  "venue": "Agricultural Engineering Today",
+  "cites": 2,
+  "abstract": " Deep placement of fertilizer has not only a positive agronomic and socioeconomic impact, but also an environmental benefit. A Deep Fertilizer Placement Machine was evaluated for uniformity of fertilizer application at different level of urea briquette in fertilizer box. Various physical and engineering properties of urea briquette viz. size, shape, bulk density, briquette weight, angle of repose and coefficient of friction were measured for design and selection of machine components. The calibration of machine was done at three peripheral speed of ground wheel (3.5, 4.5 and 5.5 km h-1) and four different level of fill (full, 3/4th, half and 1/4th) of fertilizer box. The performance of machine was best at 4.5 km h-1 peripheral speed of ground wheel and fertilizer box filled up to 3/4th level. The field evaluation data revel that approximately 51 number of urea briquette per row were dropped in 15 m distance with average spacing of 301.4 mm with standard deviation of 90 mm among the spacing of dropped urea briquette. The observed miss index, multiple index, quality feed index and precision index of machine was 0.06, 0.06, 0.89 and 0.11 respectively. The effective field capacity of machine was 0.71 ha h-1 with average working width of 1.94 m. The fertilizer application rate, average draft requirement, field efficiency and fuel consumption during field evaluation of machine was observed as 186 kg ha-1, 656 kg, 80.75 % and 2.9 l h-1 respectively. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1590/1809-4430-eng.agric.v46e20250116/2026",
+  "title": "Interactive effects of fertilizer particle-size distribution and spreader settings on application uniformity and particle segregation",
+  "year": 2026,
+  "venue": "Engenharia Agrícola",
+  "cites": 2,
+  "abstract": " Abstract Double-disc centrifugal fertilizer spreaders are widely used because of their high operational capacity and low cost for applying granular fertilizers. However, achieving adequate application uniformity remains a challenge. This study evaluated fertilizer distribution by examining transverse application uniformity and the intensity of particle-size segregation. The variables included fertilizer type, application rate, disc rotation speed, and vane shape, totaling sixteen treatments arranged in a factorial design. Transverse distribution data were analyzed to determine the coefficient of variation (CV) and the granulometric spread index (GSI). Results showed that effective application width depended on the interaction between fertilizer type and disc rotation speed. The fertilizer with the most homogeneous particle-size distribution (GSI = 16) produced wider effective spreading widths, exceeding 30 m. In contrast, the fertilizer with a higher initial GSI exhibited greater segregation across the spreading width, with the GSI increasing from 34 to 47. The surface area of fertilizer particles deposited along the spreading width also varied, and this effect was more pronounced for the product with initially higher quality. This study provides a detailed quantification of how fertilizer–machine interactions influence spreading performance, offering insights to improve broadcast fertilization accuracy and mitigate segregation-driven nonuniformity in precision agriculture. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1590/1809-4430-eng.agric.v46e20250116/2026",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18535/ijecs/v5i6.05",
+  "title": "Unmanned Aerial Vehicle (DRONE)",
+  "year": 2016,
+  "venue": "International Journal Of Engineering And Computer Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture16212372",
+  "title": "AI-Assisted Simulation of Organic Granular Fertilizer Spreading: Comparative Evaluation and Experimental Validation",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " Artificial intelligence (AI) tools are increasingly used to support scientific modeling; however, the reliability of AI-generated mathematical models for predicting agricultural machinery performance remains insufficiently understood. This study evaluated the ability of ChatGPT and Microsoft Copilot to independently formulate numerical models of the transverse distribution of organic granular fertilizers applied using a centrifugal spreader. AI-generated models are essentially statistical–probabilistic models that do not explicitly represent or reconstruct the physical mechanisms underlying particle dynamics. The tools received identical descriptions of the experimental conditions and input parameters. The tools received identical descriptions of the experimental conditions and input parameters. The generated models were subsequently applied under field-based operating conditions and benchmarked against measured fertilizer masses collected across the spreading width. Two types of fertilizer with contrasting physical characteristics—grain husk granules and poultry manure granules—were investigated. Model performance was assessed using average collected mass, transverse distribution characteristics, and coefficient of variation (CV). For grain husk granules, the experimental average mass and CV were 4.93 g and 7.78%, respectively. ChatGPT predicted an average of 5.33 g, whereas Copilot predicted 6.66 g; both models overestimated distribution variability, with CV values of 16.5",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture16212372",
+  "pdfs": []
+ },
+ {
+  "doi": "10.15547/ast.2026.02.018",
+  "title": "Analysis of the influence of wind on the uniformity of fertilizer spreading and the possibilities for compensation through the WindControl system",
+  "year": 2026,
+  "venue": "Agricultural Science and Technology",
+  "cites": 0,
+  "abstract": " This paper presents an analytical review of the influence of wind speed on the uniformity of mineral fertilizer distribution and the possibilities for its compensation using the WindControl system. The analysis is based on scientific literature, technical documentation, and publicly available manufacturer data and illustrations related to the operation of the ArgusTwin and WindControl systems. The integration of the system with ISOBUS and CAN communication technologies is examined, along with its operating principle, in which wind speed and direction data are used for automatic adjustment of the fertilizer spreader parameters. A comparative interpretation of the published data indicates that, without the WindControl system activated, coverage quality deteriorates at wind speeds above approximately 1.5 m/s, whereas with the system in operation, a more stable distribution is maintained at wind speeds of up to about 4.5-5 m/s. The synthesized findings suggest that WindControl has the potential to improve fertilization accuracy and extend the operational range under unfavorable wind conditions. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.15547/ast.2026.02.018",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s11119-026-10456-0",
+  "title": "Toward enhancing granular fertilizer use efficiency for winter wheat topdressing with UAV operational parameters optimization",
+  "year": 2026,
+  "venue": "Precision Agriculture",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.21884/ijmter.2017.4120.y54mr",
+  "title": "An Overview On Unmanned Aerial Vehicle",
+  "year": 2017,
+  "venue": "International Journal of Modern Trends in Engineering &amp; Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21884/ijmter.2017.4120.y54mr",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(16)31855-3",
+  "title": "Aerial drone",
+  "year": 2016,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(15)31677-8",
+  "title": "Aerial drone",
+  "year": 2015,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "title": "Mapeamento aéreo com drone para planejamento urbano",
+  "year": 2020,
+  "venue": "Revista Políticas Públicas &amp; Cidades",
+  "cites": 0,
+  "abstract": " O desenvolvimento urbano está atrelado a produção capitalista, as relações entre os indivíduos e formas de ocupação do espaço. Esta pesquisa tem por objetivo determinar as características legais, estruturais e ambientais da expansão urbana por loteamento em Pau dos Ferros-RN. Realizou-se uma análise em 23 loteamentos no município, por meio de investigação documental e mapeamento com um drone em conjunto com softwares para processamento e análises das imagens. Evidenciou-se viabilidade econômica e benefícios ambientais no uso de Drone para planejamento urbano. Para tanto, recomenda-se adequações destes empreendimentos na regularidade dos tributos, posse da Licença Ambiental e padronização da estrutura.   ",
+  "oa": true,
+  "oa_url": "http://doi.org/10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "pdfs": []
+ },
+ {
+  "doi": "10.21273/hortsci19106-25",
+  "title": "Evaluating the Impact of Topdressing-controlled Release Fertilizer on Rice Hull Mulch by Assessing Its Effects on Ornamental Plant Growth",
+  "year": 2026,
+  "venue": "HortScience",
+  "cites": 0,
+  "abstract": " \n                    The objective of this study was to evaluate the effects of topdressing controlled-release fertilizer (CRF) over rice hull mulch on nutrient release and ornamental plant quality over time. Two ornamental species, Robyn coleus (\n                     Plectranthus scutellarioides \n                    ‘Robyn’) and chaste tree (\n                     Vitex agnus-castus \n                    ), were grown under combinations of three rice hull mulch depths (0, 2.5, and 5 cm) and two CRF placements (topdressed or incorporated). Leachate was collected weekly to determine nutrient leaching in response to mulch depth and fertilizer placement. The plant growth index was measured at 2, 4, 8, and 12 weeks after potting (WAP), and shoot dry weight was recorded at the conclusion of the trial (12 WAP). For both species, CRF incorporation produced larger plants and greater shoot dry weight than topdressing. Compared with incorporation, topdressing reduced shoot dry weight of Robyn coleus by 24% and that of chaste tree by 10%. The incorporation of CRF also reduced NH\n                     4 \n                    -N leaching by up to 85% at 12 WAP compared with topdressing, while NO\n                     3 \n                    -N leaching decreased over time across all treatments, likely because of increased plant uptake and reduced fertilizer release rates. Overall, the results indicate that CRF incorporation in combination with rice hull mulch (2.5–5 cm) enhances plant growth a",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21273/hortsci19106-25",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.3744931",
+  "title": "Drone Technology, Airspace Design, and Aerial Law in States and Cities",
+  "year": 2020,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.3744931",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.3754425",
+  "title": "Drone Technology, Airspace Design, and Aerial Law in States and Cities",
+  "year": 2020,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.3754425",
+  "pdfs": []
+ },
+ {
+  "doi": "10.36463/idw.2023.0832",
+  "title": "Laser Aerial Projection Systems using Drone",
+  "year": 2023,
+  "venue": "Proceedings of the International Display Workshops",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ }
+]

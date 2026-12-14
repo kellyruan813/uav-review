@@ -1,0 +1,386 @@
+{
+ "code": "01-01",
+ "title": "Design of Plant Protection UAV Variable Spray System Based on Neural Networks",
+ "n": 23,
+ "ref_from": 21,
+ "ev": {
+  "mech": {
+   "strong": [
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Finally, a relation model between the influence factors and spray volume was built."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The UAV was built of aluminum profiles (ES 3030, Yi njun Aluminum Co., Ltd., Guangdong, China)."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The UAV was built of aluminum profiles (ES 3030, Yinjun Aluminum Co., Ltd., Guangdong, China)."
+    },
+    {
+     "p": 11,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "First, a BP neural network model was constructed in the spraying decision control system and trained using the data."
+    },
+    {
+     "p": 15,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "Predicted and Experimental Depositions Based on the training of the BP neural networ k model, the software named Droplet Deposition Prediction System for agricultural UAV (UAVDDPS) was designed and developed to predict droplet deposition for agricultural UAVs."
+    },
+    {
+     "p": 15,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "Predicted and Experimental Depositions Based on the training of the BP neural network model, the software named Droplet Deposition Prediction System for agricultural UAV (UAVDDPS) was designed and developed to predict droplet deposition for agricultural UAVs."
+    },
+    {
+     "p": 16,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "Four pressure nozzles were mounted below four opposite rotors."
+    }
+   ],
+   "weak": [
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The ratio of droplet deposition to prescription value in each unit is approximately equal, and a variable spray operation under different conditions is realized."
+    },
+    {
+     "p": 7,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Finally, the droplet deposition per unit area was obtained using the concentration."
+    },
+    {
+     "p": 11,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Working Principle of Variable Spray System In this study, a variable spray system including the variable rate spray system based on the BP neural network decision model and environmental meteorological collection module was established."
+    },
+    {
+     "p": 11,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The training results were stored in the decision module."
+    },
+    {
+     "p": 11,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Then, the environmental information collection module collected real-time environmental temperature, humidity and wind speed data, which were transmitted to the neural network decision module through a wireless transmission station."
+    },
+    {
+     "p": 12,
+     "sec": "§1 Introduction",
+     "fig": [
+      "Figure 10"
+     ],
+     "s": "The physical drawings of the neural network decision module and variable spray actuator module are shown in Figure 10."
+    }
+   ]
+  },
+  "contact": {
+   "strong": [],
+   "weak": []
+  },
+  "payload": {
+   "strong": [
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Depending on the number of multi-rotor UAV rotors in China's agricultural UAV market, 4, 6, 8 carbon fiber rotors were set up in the sample collection tests."
+    }
+   ],
+   "weak": [
+    {
+     "p": 16,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "Four pressure nozzles were mounted below four opposite rotors."
+    }
+   ]
+  },
+  "kinema": {
+   "strong": [],
+   "weak": [
+    {
+     "p": 11,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Simultaneously, the position and flight parameter information were acquired by the UAV airborne Global Posi tion System (GPS)."
+    },
+    {
+     "p": 12,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Sensors 2019, 19, 1112 12 of 23 Simultaneously, the position and flight parameter information were acquired by the UAV airborne Global Position System (GPS)."
+    },
+    {
+     "p": 13,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "When the system operated, the flight parameters (speed and altitude) and position information of the UAV were obtained using the communication protocol (NME A0183) of GPS."
+    },
+    {
+     "p": 13,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "The spraying operation prescription value of the UAV's current flying position was determined by location information matching."
+    },
+    {
+     "p": 13,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "The prescription value of th e current position was obtained by matching the position of the UAV with that of the prescripti on map [51]."
+    },
+    {
+     "p": 13,
+     "sec": "§4 Experiments",
+     "fig": [],
+     "s": "The prescription value of the current position was obtained by matching the position of the UAV with that of the prescription map [51]."
+    }
+   ]
+  },
+  "control": {
+   "strong": [
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Based on existing variable spray research, a plant protection UAV variable spray system integrating neural network based decision making is designed."
+    },
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Using the existing data on plant protection UAV operations, combined with artificial neural network (ANN) technology, an error back propagation (BP) neural network model between the factors affecting droplet deposition is trained."
+    },
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Subsequently, the BP neural network model is combined with variable rate spray control for plant protection UAVs, and real-time information is collected by multi-sensor."
+    },
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The deposition rate is determined by the neural network model, and the flow rate of the spray system is regulated according to the predicted deposition amount."
+    },
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Keywords: UAV; BP neural network; droplet deposition; variable spray 1."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Deng et al [15] built a constant-pressure sprayer that was controlled by a closed-loop proportional integral derivative algorithm."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "An artificial neural network (ANN) is a large-scale parallel nonlinear dynamic system."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "And neural network is a mathematical model used to find the relation between input and output datasets with complex relations [18,19]."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The inputs of the neural network model include height, flow rate, pressure and wind speed."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "This study demonstrates the important advantage of a neural network in predicting drift, but it is not combined with the actual plant protection operation."
+    }
+   ],
+   "weak": [
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "It proposed that we should vigorously promote pesticide reduction and control of pesticides, actively explore the way to develop modern agriculture with high efficiency, product safety, resource saving and environmental friendliness, and strive to achieve zero increase in total pesticide use by 2020."
+    },
+    {
+     "p": 3,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The core of an ANN for realizing its function is the algorithm [26]."
+    },
+    {
+     "p": 4,
+     "sec": "§1 Introduction",
+     "fig": [
+      "Table 1"
+     ],
+     "s": "The flow diagram of the BP algorithm used in this study is shown in Table 1."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The experimental data collection covered the whole tillering stage to control variou s diseases and insect pests."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "That is, they should occur during the whole period of rice tillering stage for disease and pest control [34]."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The experimental data collection covered the whole tillering stage to control various diseases and insect pests."
+    }
+   ]
+  },
+  "exp": {
+   "strong": [
+    {
+     "p": 3,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Section 4 presents the performance evaluation of neural network model and the analysis of experimental results."
+    },
+    {
+     "p": 3,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Section 4 presents the performa nce evaluation of neural network model and the analysis of experimental results."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "One is to collect the relevant experimental data of multi-rotor UAVs by consulting the literature, and the other is to conduct the experiment through the wind tunnel laboratory of the National Center for International Collaboration Research on Precision Agricultural Aviation Pesticide Spraying Technology."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Wind tunnel laboratory Sample data collection in the wind tunnel environment was an important source of data in this study."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The experiment was conducted in the wind tunnel laboratory of South China Agricultural University."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The wind tunnel is a high/low-speed composite wind tunnel specially used for researching the agricultural aviation application technology."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Because of the high probability of occurrence of diseases and insect pests at the tiller ing stage, the rice at tillering stage was simulated by 40-50 cm height brackets in the wind tunnel tests [32,33]."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The simulated field experiments were conducted to collect relevant data."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Sample data collection in the wind tunnel environment was an important source of data in this study."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Because of the high probability of occurrence of diseases and insect pests at the tillering stage, the rice at tillering stage was simulated by 40-50 cm height brackets in the wind tunnel tests [32,33]."
+    }
+   ],
+   "weak": [
+    {
+     "p": 1,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The outdoor tests show that the error between the predicted droplet deposition and actual droplet deposition is less than 20%."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "An ANN model of input and output was established and its validity was verified experimentally."
+    },
+    {
+     "p": 3,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The neural network model between the influence factors and droplet deposition is trained using considerable existing experimental data, originating from the published literature and our own experiments."
+    },
+    {
+     "p": 4,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Sample Data Collection Experiment Scheme BP Neural network training requires considerable sample data."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "The experimental data collection covered the whole tillering stage to control variou s diseases and insect pests."
+    },
+    {
+     "p": 5,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "Therefore, the data collection experiment continued from June 2018 to December 2018."
+    }
+   ]
+  },
+  "limit": {
+   "strong": [],
+   "weak": [
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "However, owing the influence of environmental factors and rotor wind field, UAVs suffer from droplet drift and droplet sticking [6]."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "However, environmental factors and spray system parameters influence the spray effect [12]."
+    },
+    {
+     "p": 2,
+     "sec": "§1 Introduction",
+     "fig": [],
+     "s": "However, the traditional linear relation model of traffic flow and various factors is not flexible enough, it is impossible to distinguish the influence degree of each factor."
+    }
+   ]
+  }
+ }
+}

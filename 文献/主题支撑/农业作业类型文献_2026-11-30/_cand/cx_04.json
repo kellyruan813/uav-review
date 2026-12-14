@@ -1,0 +1,857 @@
+[
+ {
+  "doi": "10.21273/hortsci16739-22",
+  "title": "Innovative and Effective Spray Method for Artificial Pollination of Date Palm Using Drone",
+  "year": 2022,
+  "venue": "HortScience",
+  "cites": 33,
+  "abstract": " Traditional pollination of date palms is a time-consuming and labor-intensive process. Hence, the objectives of this study were 1) to develop a rapid, efficient, and low-cost pollination method that results in an acceptable level of fruit set (FS) with smaller amount of pollen grains, and labor costs using a platform-mounted robotic (drone) supplemented with water-suspended pollen grains, and 2) to investigate the effect of this method on date palm FS percentage, pollination efficiency (PE), fruit retention, total yield, and fruit quality. Date palm cultivars Barhi, Lulu, and Khesab were pollinated using traditional hand pollination (HP), spray pollination (HS), and drone pollination (DS) with water-suspended pollen grains (3 g/L). The results revealed that DS had a significantly lower FS percentage than the HP and HS methods in the Lulu and Khesab cultivars, but the difference was not statistically significant in Barhi cultivar. Fruit PE was unaffected by any of the pollination methods in Barhi and Lulu cultivars, but in the Khesab cultivar, DS pollination had lower PE (0.81) than HS (0.94) and HP (0.99) methods. DS had significantly lower levels of fruit retention and bunch weight than other methods. DS significantly improved fruit physical quality at harvest in all cultivars compared with HP and HS methods. Nevertheless, fruit color, firmness, total soluble solids (TSS) %, acidity, pH, and vitamin C level were unaffected by any of the pollination methods. Although the DS ",
+  "oa": true,
+  "oa_url": "https://journals.ashs.org/downloadpdf/journals/hortsci/57/10/article-p1298.pdf",
+  "pdfs": [
+   "https://journals.ashs.org/downloadpdf/journals/hortsci/57/10/article-p1298.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/machines10050364",
+  "title": "Autonomous Visual Navigation for a Flower Pollination Drone",
+  "year": 2022,
+  "venue": "Machines",
+  "cites": 30,
+  "abstract": " In this paper, we present the development of a visual navigation capability for a small drone enabling it to autonomously approach flowers. This is a very important step towards the development of a fully autonomous flower pollinating nanodrone. The drone we developed is totally autonomous and relies for its navigation on a small on-board color camera, complemented with one simple ToF distance sensor, to detect and approach the flower. The proposed solution uses a DJI Tello drone carrying a Maix Bit processing board capable of running all deep-learning-based image processing and navigation algorithms on-board. We developed a two-stage visual servoing algorithm that first uses a highly optimized object detection CNN to localize the flowers and fly towards it. The second phase, approaching the flower, is implemented by a direct visual steering CNN. This enables the drone to detect any flower in the neighborhood, steer the drone towards the flower and make the drone’s pollinating rod touch the flower. We trained all deep learning models based on an artificial dataset with a mix of images of real flowers, artificial (synthetic) flowers and virtually rendered flowers. Our experiments demonstrate that the approach is technically feasible. The drone is able to detect, approach and touch the flowers totally autonomously. Our 10 cm sized prototype is trained on sunflowers, but the methodology presented in this paper can be retrained for any flower type. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2075-1702/10/5/364/pdf?version=1652350897",
+  "pdfs": [
+   "https://www.mdpi.com/2075-1702/10/5/364/pdf?version=1652350897"
+  ]
+ },
+ {
+  "doi": "10.1155/2018/6906295",
+  "title": "Biological Flower Pollination Algorithm with Orthogonal Learning Strategy and Catfish Effect Mechanism for Global Optimization Problems",
+  "year": 2018,
+  "venue": "Mathematical Problems in Engineering",
+  "cites": 25,
+  "abstract": " The flower pollination algorithm (FPA) is a novel optimization technique derived from the pollination behavior of flowers. However, the shortcomings of the FPA, such as a tendency towards premature convergence and poor exploitation ability, confine its application in engineering problems. To further strengthen FPA optimization performance, an orthogonal learning (OL) strategy based on orthogonal experiment design (OED) is embedded into the local pollination operator. OED can predict the optimal factor level combination by constructing a smaller but representative test set based on an orthogonal array. Using this characteristic of OED, the OL strategy can extract a promising solution from various sources of experience information, which leads the population to a potentially reasonable search direction. Moreover, the catfish effect mechanism is introduced to focus on the worst individuals during the iteration process. This mechanism explores new valuable information and maintains superior population diversity. The experimental results on benchmark functions show that our proposed algorithm significantly enhances the performance of the basic FPA and offers stronger competitiveness than several state-of-the-art algorithms. ",
+  "oa": true,
+  "oa_url": "https://downloads.hindawi.com/journals/mpe/2018/6906295.pdf",
+  "pdfs": [
+   "https://downloads.hindawi.com/journals/mpe/2018/6906295.pdf"
+  ]
+ },
+ {
+  "doi": "10.1007/s00521-019-04179-9",
+  "title": "Exploiting flower constancy in flower pollination algorithm: improved biotic flower pollination algorithm and its experimental evaluation",
+  "year": 2019,
+  "venue": "Neural Computing and Applications",
+  "cites": 20,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s00521-019-04179-9.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s00521-019-04179-9.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/horticulturae8020150",
+  "title": "Pollen Application Methods Affecting Fruit Quality and Seed Formation in Artificial Pollination of Yellow-Fleshed Kiwifruit",
+  "year": 2022,
+  "venue": "Horticulturae",
+  "cites": 18,
+  "abstract": " This study investigated pollen application methods for artificial pollination in tetraploid kiwifruit cultivars ‘Halla Gold’ and ‘Sweet Gold’ grown in a nonheated plastic-film house in Jeju, Korea. Pollen of the hexaploid cultivar ‘Bohwa’ (A. chinensis var. deliciosa) bred in Korea was used for artificial pollination. We examined the effect of repeated pollination, pretreatment of stigma with wetting materials, application of dry pollen or pollen in suspension on fruit quality, and seed formation. With repeated pollination, pollen tubes in the pistil reached and penetrated the ovule three days after artificial pollination, although the pattern varied depending on the number of dry pollen applications. In both cultivars, the number of pollen tubes was clearly higher following repeated pollination than following single pollination, and fruit weight, dry matter (DM), number of seeds, and 100-seed weight were also higher. When pistillate flowers were pollinated with dry pollen immediately after water sprinkle, both cultivars showed the lowest fruit weight, DM, firmness, number of seeds, and 100-seed weight, whereas there were no significant differences in fruit quality or seed formation for dry pollen application 1 h after water sprinkle, or immediately or 1 h after suspension medium sprinkle. For pollination using a pollen suspension, the fruit weight was lower in both cultivars. There were no significant differences in fruit quality and seed formation following application of ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2311-7524/8/2/150/pdf?version=1644817360",
+  "pdfs": [
+   "https://www.mdpi.com/2311-7524/8/2/150/pdf?version=1644817360"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2018-0022",
+  "title": "Wildfire early warning system based on wireless sensors and unmanned aerial vehicle",
+  "year": 2019,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 17,
+  "abstract": "  Wildfires erupt annually around the world causing serious loss of life and property damage. Despite the rapid progress of science and technology, there are no effective means to forecast wildfires. Various wildfire monitoring systems are deployed in different countries, most depend on photos or videos to identify features of wildfire after the first outbreak, while the delay of confirmation varies with technology. An autonomous forest wildfire early warning system is presented in this paper, which employs a state-of-the-art unmanned aerial vehicle (UAV) to fly around a forest regularly according to established routes and strict procedures, to collect environmental data from sensors installed on trees, to monitor and predict wildfire, then provide early warning before eruption if a danger emerges. Bluetooth Low Energy (BLE) is employed to exchange data between UAV and the host of sensors. The collected monitoring data, such as temperature and humidity, is effective to reflect the real condition of the forest, which could result in early warning of wildfires. The application of this system in the environment will enhance the ability of wildfire prediction for the community.  ",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download"
+  ]
+ },
+ {
+  "doi": "10.1155/2018/1973604",
+  "title": "Solutions to No‐Wait Flow Shop Scheduling Problem Using the Flower Pollination Algorithm Based on the Hormone Modulation Mechanism",
+  "year": 2018,
+  "venue": "Complexity",
+  "cites": 17,
+  "abstract": " A flower pollination algorithm is proposed based on the hormone modulation mechanism (HMM‐FPA) to solve the no‐wait flow shop scheduling problem (NWFSP). This algorithm minimizes the maximum accomplished time. Random keys are encoded based on an ascending sequence of components to make the flower pollination algorithm (FPA) suitable for the no‐wait flow shop scheduling problem. The hormone modulation factor is introduced to strengthen information sharing among the flowers and improve FPA cross‐pollination to enhance the algorithm global search performance. A variable neighborhood search strategy based on dynamic self‐adaptive variable work piece blocks is constructed to improve the local search quality. Three common benchmark instances are applied to test the proposed algorithm. The result verifies that this algorithm is effective. ",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2018/1973604",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2018/1973604"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151540",
+  "title": "Multi-Rotors: A Revolution In Unmanned Aerial Vehicle",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 13,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151540",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151540"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0049",
+  "title": "Malicious UAV detection using various modalities",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 11,
+  "abstract": "  Unmanned aerial vehicles, also known as drones, have seen increasing interest in recent years. This surge of interest is based on technological advancements, enhanced performance, affordability, and their large array of applications. Despite their utility in various applications, drones could also be used for malicious intent. The increasing concern regarding malicious drones triggers the use of various technologies and countermeasures, including drone detection and counter-drone systems. In this paper, we raise concerns about the malicious use of drone systems by providing a brief description of the major security threats. We also present the architecture of unmanned aerial systems, drone types, and their communication methods. We provide an in-depth overview of various drone detection techniques including vision-based, radio-frequency-based, and audio-based techniques, and discuss recent studies that address this issue using machine learning and deep learning models. We highlight the importance of using a hybrid approach for more accurate results.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0049",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0049"
+  ]
+ },
+ {
+  "doi": "10.3390/f10121139",
+  "title": "Patterns of Effective Pollen Dispersal in Larch: Linking Levels of Background Pollination with Pollen Dispersal Kernels",
+  "year": 2019,
+  "venue": "Forests",
+  "cites": 11,
+  "abstract": " Monitoring patterns of mating and pollen dispersal in forest tree populations subjected to nature conservation is essential to understanding the dynamics of their reproductive processes and might be helpful in making management decisions aimed at conserving genetic diversity and integrity over the long term. However, little is known about effective pollen dispersal in natural populations of conifers, particularly in subdominant species such as larch. We investigated patterns of pollen dispersal in the Polish larch population of Świętokrzyski National Park. The studied population was located on Chełmowa Mountain in a forest complex 160 ha in size, which is relatively isolated from other forest stands. We assessed if local pollen dispersal inferred from pollen dispersal kernels could provide indications of the level of background pollination from sources located outside of the forest complex. The analysis focused on two plots, each encompassing 126 adult trees, and seed samples (n = 600) collected from 20 trees. Using 11 nuclear microsatellites and spatially explicit mating models, we identified details of mating patterns. The rate of self-fertilization was low (0.0268). Background pollination was moderate (0.4058), and the mean pollen dispersal was found to be 167 m and 111 m, based on exponential-power and Weibull dispersal kernels, respectively. Specific simulations performed based on the estimated pollen dispersal kernels provided background pollination levels comparable t",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1999-4907/10/12/1139/pdf?version=1576660753",
+  "pdfs": [
+   "https://www.mdpi.com/1999-4907/10/12/1139/pdf?version=1576660753"
+  ]
+ },
+ {
+  "doi": "10.1186/s12859-019-2649-0",
+  "title": "Protein complex detection based on flower pollination mechanism in multi-relation reconstructed dynamic protein networks",
+  "year": 2019,
+  "venue": "BMC Bioinformatics",
+  "cites": 10,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-019-2649-0",
+  "pdfs": [
+   "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-019-2649-0"
+  ]
+ },
+ {
+  "doi": "10.3390/s21134442",
+  "title": "Identifying the Branch of Kiwifruit Based on Unmanned Aerial Vehicle (UAV) Images Using Deep Learning Method",
+  "year": 2021,
+  "venue": "Sensors",
+  "cites": 8,
+  "abstract": " It is important to obtain accurate information about kiwifruit vines to monitoring their physiological states and undertake precise orchard operations. However, because vines are small and cling to trellises, and have branches laying on the ground, numerous challenges exist in the acquisition of accurate data for kiwifruit vines. In this paper, a kiwifruit canopy distribution prediction model is proposed on the basis of low-altitude unmanned aerial vehicle (UAV) images and deep learning techniques. First, the location of the kiwifruit plants and vine distribution are extracted from high-precision images collected by UAV. The canopy gradient distribution maps with different noise reduction and distribution effects are generated by modifying the threshold and sampling size using the resampling normalization method. The results showed that the accuracies of the vine segmentation using PSPnet, support vector machine, and random forest classification were 71.2%, 85.8%, and 75.26%, respectively. However, the segmentation image obtained using depth semantic segmentation had a higher signal-to-noise ratio and was closer to the real situation. The average intersection over union of the deep semantic segmentation was more than or equal to 80% in distribution maps, whereas, in traditional machine learning, the average intersection was between 20% and 60%. This indicates the proposed model can quickly extract the vine distribution and plant position, and is thus able to perform dynamic ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/21/13/4442/pdf?version=1624951604",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/21/13/4442/pdf?version=1624951604"
+  ]
+ },
+ {
+  "doi": "10.21894/jopr.2020.0035",
+  "title": "ANALYSIS OF MULTISPECTRAL IMAGERY FROM UNMANNED AERIAL VEHICLE (UAV) USING OBJECT-BASED IMAGE ANALYSIS FOR DETECTION OF Ganoderma DISEASE IN OIL PALM",
+  "year": 2020,
+  "venue": "Journal of Oil Palm Research",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://jopr.mpob.gov.my/wp-content/uploads/2020/09/joprv32sept2020-izzuddin.pdf",
+  "pdfs": [
+   "https://jopr.mpob.gov.my/wp-content/uploads/2020/09/joprv32sept2020-izzuddin.pdf"
+  ]
+ },
+ {
+  "doi": "10.26786/1920-7603(2017)447",
+  "title": "Does lack of pollination extend flower life?",
+  "year": 2017,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 6,
+  "abstract": " Across angiosperm species, the longevity of individual flowers can range from fixed to highly plastic. The orchid family is noteworthy for frequent reports of species in which flower lifespans are greatly prolonged if flowers are not pollinated. Less dramatic cases of pollination-induced senescence of anthesis have been reported for various species in other families, but such reports are scattered. Frequently, such findings are peripheral components of more general pollination studies. Because pollination-dependent plasticity can ameliorate phenological dislocations between plants and pollinators, it is worthwhile to conduct systematic surveys of its magnitude and taxonomic distribution. As a start, we report a set of experiments comparing the active lifespans of pollinated flowers to those of unpollinated controls in a set of nine species from a local subalpine flora. In all species, unpollinated flowers had longer mean times of receptiveness than pollinated ones, although the differences in means were often small. Three species exhibited significantly extended floral longevity in the absence of pollination. ",
+  "oa": true,
+  "oa_url": "https://pollinationecology.org/index.php/jpe/article/download/447/154",
+  "pdfs": [
+   "https://pollinationecology.org/index.php/jpe/article/download/447/154"
+  ]
+ },
+ {
+  "doi": "10.12791/ksbec.2014.23.3.256",
+  "title": "Effect of Artificial Pollination, Pollination Time, and Pollen Bulking Agent on Seed Formation and Fruit Quality in the Shelter Greenhouse Cultivation of Kiwifruit",
+  "year": 2014,
+  "venue": "Protected horticulture and Plant Factory",
+  "cites": 5,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.ksbec.org/articles/pdf/vMby/phpf-2014-023-03-13.pdf",
+  "pdfs": [
+   "https://www.ksbec.org/articles/pdf/vMby/phpf-2014-023-03-13.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/electronics12163438",
+  "title": "Joint Unmanned Aerial Vehicle Location and Beamforming and Caching Optimization for Cache-Enabled Multi-Unmanned-Aerial-Vehicle Networks",
+  "year": 2023,
+  "venue": "Electronics",
+  "cites": 4,
+  "abstract": " Due to the advantages such as high flexibility, low cost and easy implementation offered by unmanned aerial vehicles (UAVs), a UAV-assisted network is regard as an appealing solution to a seamless coverage, high disaster-tolerant and on-demand wireless system. In this paper, we focus on the downlink transmission in a cache-enabled UAV-assisted wireless communication network, where UAVs cache popular content from a macro base station in advance and cooperatively transfer the content to users. We aim to minimize the average transmission latency of the system and to formulate an optimization problem that jointly optimizes the UAV location, beamforming and caching strategy. However, the formulated problem is very challenging because of its non-convexity and the highly coupled optimization variables. To solve this resulting problem efficiently, we decompose it into two subproblems, namely UAV location and beamforming optimization, and UAV caching strategy optimization. The first subproblem is an NP-hard joint optimization problem, while the second one is a linear programing problem. By adopting the first-order Taylor expansion, we propose a convex optimization algorithm based on the difference-of-convex (DC) method. Specifically, we bring out a method to apply linear approximation in the DC-based algorithm, which is particularly suitable to the problems involving complicated summations. The numerical results demonstrate that the proposed DC-based iterative optimization algorithm ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034",
+  "pdfs": [
+   "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14101791",
+  "title": "Study of Pollen Traits, Production, and Artificial Pollination Methods in Zea mays L.",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 3,
+  "abstract": " The optimization of artificial pollination is crucial in breeding programs for allogamous plants. In maize, achieving a balance between the labor-intensive nature of controlled pollinations and the need for large-scale production of hybrid seeds, along with considerations of germinability and pollen production, determines the success of genetic improvement programs. Breeding programs in maize have resulted in a reduction in the number of tassel branches to increase light interception and plant density in production fields. However, despite this genetic improvement, the decreased pollen production per plant has raised critical concerns regarding pollination and subsequent ear filling, especially under adverse environmental conditions. The aim of this work was the analysis of factors that can contribute to increasing the efficiency of controlled pollination in maize. The data obtained showed that pollen diameter, flavonoid, and phenolic acid content do not influence the percentage of germination and therefore the efficiency of pollination. The quantity of pollen is a central factor in ensuring the efficiency of controlled pollinations, and the data obtained by comparing traditional varieties with modern hybrids of maize showed that an increase in pollen production is determined by the increase in branching of the male inflorescence. Furthermore, we propose the use of a “smart” pollination method to make this step in maize breeding programs easier and faster. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/10/1791/pdf?version=1728724959",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/10/1791/pdf?version=1728724959"
+  ]
+ },
+ {
+  "doi": "10.7235/hort.20220044",
+  "title": "Pollen Germination Characteristics under Temperature and Relative Humidity Treatments for Artificial Pollination of Apples",
+  "year": 2022,
+  "venue": "Horticultural Science and Technology",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.hst-j.org/articles/pdf/4DEk/kshs-2022-040-05-5.pdf",
+  "pdfs": [
+   "https://www.hst-j.org/articles/pdf/4DEk/kshs-2022-040-05-5.pdf"
+  ]
+ },
+ {
+  "doi": "10.2503/hrj.19.365",
+  "title": "Artificial Pollination of Japanese Pear and Kiwifruit Using Electrostatic Pollen Dusting Machines",
+  "year": 2020,
+  "venue": "Horticultural Research (Japan)",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/hrj/19/4/19_365/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/hrj/19/4/19_365/_pdf"
+  ]
+ },
+ {
+  "doi": "10.2503/hrj.17.19",
+  "title": "Effects of Artificial Pollination and Grafting of Pollen Cultivar on Physiological Fruit Drop in ‘Soshu’ Persimmon",
+  "year": 2018,
+  "venue": "Horticultural Research (Japan)",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/hrj/17/1/17_19/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/hrj/17/1/17_19/_pdf"
+  ]
+ },
+ {
+  "doi": "10.33545/2618060x.2024.v7.i2g.2783",
+  "title": "Artificial Pollination by Nano drone Technology: A review",
+  "year": 2024,
+  "venue": "International Journal of Research in Agronomy",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.agronomyjournals.com/article/view/2783/8-4-53",
+  "pdfs": [
+   "https://www.agronomyjournals.com/article/view/2783/8-4-53"
+  ]
+ },
+ {
+  "doi": "10.13057/biodiv/d250919",
+  "title": "Estimating oil palm (Elaeis guineensis) production potential using Unmanned Aerial Vehicle",
+  "year": 2024,
+  "venue": "Biodiversitas Journal of Biological Diversity",
+  "cites": 2,
+  "abstract": " Abstract. Charloq, Thoha AS, Yazid A, Sidiq AM, Lubis OA. 2024. Estimating oil palm (Elaeis guineensis) production potential using Unmanned Aerial Vehicle. Biodiversitas 25: 2981-2989. The vast expanse of oil palm (Elaeis guineensis Jacq.) plantations utilized Unmanned Aerial Vehicle (UAV) technology, identified as a suitable tool for mapping the health condition and production potential of oil palm plants. A plant census was conducted to confirm the correct number of plants, utilizing GPS to record each plant's coordinates, assess its health status, and estimate its production potential. This study aimed to estimate oil palm production potential with maximum accuracy using drone technology over a 22.23-hectare plantation. The research method involved drone based mapping of plant numbers and health, thereby estimating the potential production of oil palm. Orthomosaic data processed using Oil Palm Analysis (OPA) software were analyzed and compared with field survey data (plant census) through the Student t test with ? = 5%. In conclusion, from the study of drone/UAV technology based estimation of oil palm (E. guineensis) production potential in the field on an area of 22.23 ha at PT. Eastern Indonesia Bukit Maradja Estate, North Sumatra Province, Indonesia, it can be concluded that the use of drone technology for oil palm production estimation through OPA is highly effective, with no significant discrepancies between drone results and traditional field census methods. This co",
+  "oa": true,
+  "oa_url": "https://smujo.id/biodiv/article/download/17926/7972",
+  "pdfs": [
+   "https://smujo.id/biodiv/article/download/17926/7972"
+  ]
+ },
+ {
+  "doi": "10.26786/1920-7603(2023)703",
+  "title": "Effect of climate, anther morphology and pollination syndrome on pollen availability in Penstemon",
+  "year": 2023,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 1,
+  "abstract": " Traditionally, pollen presentation is thought to be a function of pollinator type and visitation frequency. However, despite the repeated observation that pollen presentation is influenced by flower morphology and abiotic factors, these aspects have been little studied in the wild. Here, we evaluated the effect of climate, anther morphology, and pollination syndrome on anther dehiscence time (the length of time an anther takes to fully dehisce after a flower opens). We recorded anther dehiscence time in twelve species of Penstemon including the four major anther types and the two most common pollination syndromes. We also conducted an experiment to measure the effect of humidity and temperature on anther dehiscence. We found that anther morphology was correlated with anther dehiscence time. Anthers with wide openings take the longest time to dehiscence. These results provide some support for the hypothesis that anther dehiscence time has evolved to decrease pollen wastage. Contrary to the assumption that bird-pollinated species have simultaneous pollen presentation, hummingbird-pollinated species had longer anther dehiscence time than most bee-pollinated species. The experiment revealed that high humidity and low temperature increase anther dehiscence time. Our results suggest that pollen presentation is influenced by anther morphology, pollination syndrome, and the physical environment. Optimal pollen presentation presumably maximizes conspecific pollen transfer and reduces",
+  "oa": true,
+  "oa_url": "https://pollinationecology.org/index.php/jpe/article/download/703/451",
+  "pdfs": [
+   "https://pollinationecology.org/index.php/jpe/article/download/703/451",
+   "https://bora.uib.no/bora-xmlui/bitstream/11250/3145506/1/JPE703_Rodriguez-Pena.pdf"
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-35487-5",
+  "title": "Premature pollen development hinders autonomous self-pollination and promotes insect pollination in soybean (Glycine max L.)",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-35487-5_reference.pdf",
+  "pdfs": [
+   "https://www.nature.com/articles/s41598-026-35487-5_reference.pdf"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2024-0049",
+  "title": "Optimization Research on UAV Semantic Communication System Based on SVD-MADRL",
+  "year": 2025,
+  "venue": "Drone Systems and Applications",
+  "cites": 1,
+  "abstract": "  The study optimizes the flight trajectory and power of multiple unmanned aerial vehicles with the deep deterministic policy gradient algorithm, and constructs a multi-unmanned aerial vehicle semantic communication optimization model based on singular value decomposition and multi-agent deep reinforcement learning. The results show that the relay system developed in this study is better than traditional algorithms in terms of coverage and flight path, with a coverage rate of up to 90%. Moreover, the energy consumption of the model to complete task transmission is only 2835 joules, and the delay time is only 15 seconds. In addition, compared with traditional algorithms, the semantic communication optimization model constructed in this study performs the best in terms of total reward, data collection efficiency, and accuracy. It has strong stability and convergence ability, with an accuracy close to 1, significantly improving the accuracy and efficiency of unmanned aerial vehicle communication transmission. The effectiveness of the two models designed for research is relatively high, both superior to traditional methods, providing a theoretical basis for optimizing the overall performance of unmanned aerial vehicle communication. It is of great significance in promoting the widespread application of unmanned aerial vehicle technology.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0049",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2024-0049"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151216",
+  "title": "Design and Fluid Flow Analysis of Unmanned Aerial Vehicle (UAV)",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151216",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151216"
+  ]
+ },
+ {
+  "doi": "10.1038/s41598-026-39739-2",
+  "title": "AI-enabled drones for date palm pollination",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.nature.com/articles/s41598-026-39739-2_reference.pdf",
+  "pdfs": [
+   "https://www.nature.com/articles/s41598-026-39739-2_reference.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13022482/pdf/41598_2026_Article_39739.pdf"
+  ]
+ },
+ {
+  "doi": "10.51534/tiha.1199782",
+  "title": "Rusya Federasyonu’nun İnsansız Hava Aracı/Silahlı İnsansız Hava Aracı Kabiliyetlerinin Değerlendirilmesi",
+  "year": 2023,
+  "venue": "Türkiye İnsansız Hava Araçları Dergisi",
+  "cites": 1,
+  "abstract": " Bu çalışma Rusya Federasyonu’nun (RF); insansız hava aracı (İHA)/silahlı insansız hava aracı (SİHA) sistemleri imkân ve kabiliyetlerini, İHA/SİHA sistemleri geliştirme sürecini ve mevcut İHA/SİHA kabiliyetlerini askeri harekâtlarında nasıl kullandığını ortaya çıkarmayı amaçlamaktadır. Çalışmanın temel iddiası RF’nin uzun menzilli ve orta/yüksek irtifa İHA/SİHA sistemlerinde ileri seviyede bulunmadığı, ancak bahse konu yetenek eksikliklerini kısa sürede gidermek maksadıyla çeşitli politikalar izlediğidir. RF askeri güç parametreleri göz önüne alındığında genel olarak her alanda dünyanın önde gelen ülkeleri arasında bulunmaktadır. Ancak RF’nin İHA ve SİHA sistemleri imkân ve kabiliyetleri bu durumun istisnasını oluşturmaktadır. RF, 1990’lı ve 2000’li yıllarda İHA/SİHA sistemlerine çeşitli nedenlerle görece ilgisiz kalmıştır. Bu nedenle günümüzde İHA/SİHA sistemlerinin muharebe sahasında yarattığı kuvvet çarpanı etkisinden yeterince yararlanamamaktadır. Taktik İHA sistemlerinde belirli bir seviyede bulunan RF, uzun menzilli, orta ve yüksek irtifa İHA/SİHA sistemlerine ihtiyaç duymaktadır. Bu kapsamda 2010’lu yıllarda başlatılan projeler, son yıllarda hız kazanmıştır. RF günümüzde İHA/SİHA’lara yönelik acil ihtiyaçlarını kendi imkânlarıyla karşılamaya çalışmakta, mümkün olmadığı takdirde ise İran gibi ülkelerden tedarik etmeye çalışmaktadır. RF, planlanan İHA/SİHA projelerini gerçekleştirebilmesi durumunda yakın dönemde önemli bir İHA/SİHA üreticisi ve kullanıcısı durumuna gelec",
+  "oa": true,
+  "oa_url": "https://dergipark.org.tr/tr/download/article-file/2752789",
+  "pdfs": [
+   "https://dergipark.org.tr/tr/download/article-file/2752789"
+  ]
+ },
+ {
+  "doi": "10.53106/199115992022043302005",
+  "title": "A Guided Mutation Grey Wolf Optimizer Algorithm Integrating Flower Pollination Mechanism",
+  "year": 2022,
+  "venue": "電腦學刊",
+  "cites": 1,
+  "abstract": " \n                        &lt;p&gt;The basic Grey Wolf Optimizer (GWO) has some shortcomings, for example, the convergence speed is slow, it is easy to fall into local extremum, and high-dimensional optimization ability is poor and so on. In response to these shortcomings, an improved grey wolf algorithm which combines flower pollination mechanism, teaching mechanism and polynomial variation is proposed in this study. The flower pollination mechanism is integrated with GWO algorithm, Levy distribution is introduced into the global search of grey wolf population. And the double random mechanism is added in the local search, for these improvements, this algorithm&amp;rsquo;s overall optimization performance is improved. The teaching mechanism is added to  wolf to improve the algorithm&amp;rsquo;s convergence speed. Polynomial mutation is applied to the individuals with poor optimization effect to improve the algorithm&amp;rsquo;s accuracy and its ability to jump out of local extremum. Theoretical analysis shows that the time complexity of the improved algorithm is the same as that of the basic algorithm. The test results of five representative comparison algorithms on multiple different characteristics and different dimensions of CEC2017 benchmark functions and two classical engineering problems show that FMGWO algorithm has high optimization accuracy, convergence speed and solution stability. Therefore, it has obvious advantages in global optimization.&lt;/p&gt;\n&lt;p&gt;&amp;",
+  "oa": true,
+  "oa_url": "https://doi.org/10.53106/199115992022043302005",
+  "pdfs": [
+   "https://doi.org/10.53106/199115992022043302005"
+  ]
+ },
+ {
+  "doi": "10.26786/1920-7603(2026)870",
+  "title": "Disentangling effects of flower symmetry and orientation on pollination",
+  "year": 2026,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 1,
+  "abstract": " Some Saxifraga species possess an intraindividual variation of flower symmetry and orientation: flowers with horizontally oriented corolla planes are radially symmetrical, whereas flowers with vertically oriented corolla planes are bilaterally symmetrical. Petal size, petal colouration, sequence of stamen movement, and interpetal angles are induced by gravity and thus correlate with symmetry and orientation. The flower visitors' responses to flower symmetry and orientation were tested in the field with fly-pollinated Saxifraga stellaris and S. cuneifolia. Video analysis of approach and landing behaviour showed that the landing site on the flowers was independent of flower symmetry and orientation. The flower visitors’ body axis, however, was aligned with the flowers’ vertical axis in most cases, since most flies land with their heads facing upwards. The flies' movement on the flower is more constrained in vertically oriented flowers: instead of walking around the protruding carpels, they walk over them. In a lab-based experiment, the deposition of pollen surrogate on stigmas of S. fortunei was tested using Episyrphus balteatus hoverflies that were dusted with pigment particles before a single flower visit. The hoverflies deposited more pigment particles on vertically oriented flowers, irrespective of flower symmetry. It is discussed whether vertically oriented bilaterally symmetrical Saxifraga flowers benefit from the avoidance of self-pollination and reduced pollen clogging",
+  "oa": true,
+  "oa_url": "https://pollinationecology.org/index.php/jpe/article/download/870/607",
+  "pdfs": [
+   "https://pollinationecology.org/index.php/jpe/article/download/870/607"
+  ]
+ },
+ {
+  "doi": "10.1139/dsa-2023-0025",
+  "title": "Cooperative aerial search by an innovative optimized map-sharing algorithm",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 1,
+  "abstract": "  In this paper, the problem of cooperative search and tracking by multiple flying vehicles is studied. An algorithm is proposed based on optimal planning by minimizing a suitably defined cost function. In order to define the cost function, three maps are proposed: uncertainty map, detection probability map, and emitter map. In the uncertainty map, the geometrical status of the vehicle with respect to the region is considered and its suitability is measured. The detection probability map is defined such that the group of vehicles can detect new emitters that appear in their sensors’ coverage. Finally, the emitter map is a tool to keep tracking the detected emitters with acceptable error while searching the region. The assumption that the vehicles are equipped with only one commonly used radar range indicator sensor makes the proposed algorithms more applicable in the real world for a cost-effective system. The efficiency of the proposed method from the search, detection, and tracking points of view is verified through simulations.  ",
+  "oa": true,
+  "oa_url": "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025",
+  "pdfs": [
+   "https://cdnsciencepub.com/doi/pdf/10.1139/dsa-2023-0025"
+  ]
+ },
+ {
+  "doi": "10.1007/s10341-026-01999-7",
+  "title": "Enhancing Pistachio Fruit Set and Kernel Quality Through Artificial Pollination with Gibberellin and Brassinosteroid-Enriched Pollen",
+  "year": 2026,
+  "venue": "Applied Fruit Science",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.researchsquare.com/article/rs-9597812/latest.pdf",
+  "pdfs": [
+   "https://www.researchsquare.com/article/rs-9597812/latest.pdf"
+  ]
+ },
+ {
+  "doi": "10.1002/nzc2.70053",
+  "title": "Dragon Fruit ( <i>Hylocereus undatus</i> ) Pollination in New Zealand: A Preliminary Report on Flower Visitors, Natural Pollen Deposition, and Artificial Pollination",
+  "year": 2026,
+  "venue": "New Zealand Journal of Crop and Horticultural Science",
+  "cites": 0,
+  "abstract": " \n                    Dragon fruit (pitaya;\n                     Hylocereus undatus \n                    ) is a promising, new high‐value crop in New Zealand. The large nocturnal flowers open for one night and close early in the morning the following day over a 3‐ to 6‐month long flowering period. In dragon fruit's native range, hawkmoths and bats are key nocturnal pollinators, and honey bees visit flowers during the day, but manual pollination is often required to achieve commercial yields. We assessed floral visitation, natural pollen deposition, and stigma receptivity for a self‐incompatible dragon fruit variety. We also explored different pollen collection, processing, and storage techniques. A range of insects visited flowers during the day and night, and we recorded copious amounts of pollen on the stigma, but little pollen germination was observed; the reason for the lack of pollen germination is unclear. Stigma receptivity was highest at flower opening and gradually declined over time. Pollen could be efficiently collected with a commercially available, handheld keyboard vacuum. Pollen collected within 12 h of anthesis had the highest viability, and desiccating pollen for 30 min over silica gel or 12 h in a drying cabinet had no apparent negative effects on pollen viability, but longer desiccation periods did. Desiccated pollen stored at −20°C for 10 months had pollen viability similar to that of freshly collected pollen. Our results suggest that manual pollination of",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nzc2.70053",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nzc2.70053"
+  ]
+ },
+ {
+  "doi": "10.21894/jopr.2025.0046",
+  "title": "SPRAY COVERAGE AND EFFECTIVENESS OF UNMANNED AERIAL VEHICLE POINT-TOPOINT SPRAYING TECHNOLOGY FOR THE CONTROL OF Oryctes rhinoceros IN IMMATURE OIL PALM",
+  "year": 2025,
+  "venue": "Journal of Oil Palm Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://jopr.mpob.gov.my/wp-content/uploads/2025/09/joprinpress2025-meor.pdf",
+  "pdfs": [
+   "https://jopr.mpob.gov.my/wp-content/uploads/2025/09/joprinpress2025-meor.pdf"
+  ]
+ },
+ {
+  "doi": "10.33140/amlai.03.02.05",
+  "title": "Unmanned Aerial Vehicle Application in Mining User case in Rwanda",
+  "year": 2022,
+  "venue": "Advances in Machine Learning &amp; Artificial Intelligence",
+  "cites": 0,
+  "abstract": " Drones have piqued the interest of the mining industry, which has expressed a strong interest in the usage of UAVs/drones for regular tasks Unmanned Aerial Vehicles(UAVs)/drones, sometimes known as Micro Air Vehicles (MAVs), are mostly drones that are used for a number of commercial and military applications, including surveillance and reconnaissance. These unmanned aerial vehicles (UAVs)/drones are capable of transporting of a wide range sensors depending on the nature of their missions, including acoustic, optical, biochemical, and bio sensors. In order to improve the performance and efficiency of drones/UAV, researchers have concentrated on the design optimization of drones, which has resulted in the creation and construction of a variety of Aerial Vehicles/drones with diverse abilities and capabilities. As a consequence, previous research as well as information from firms that supply drones for the mining industry are being explored further. An investigation of the application of drone/UAVs in surface and subsurface mines is presented in this research. The usage of drones/UAVs in abandoned mines, both on the surface and below, is also discussed. It also includes a thorough discussion of the instruments or sensors that are frequently used in mining drones. In this paper/article, we address the difficulties linked with the usage of drones technologies in underground mines, as well as potential solutions to these difficulties. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33140/amlai.03.02.05",
+  "pdfs": [
+   "https://doi.org/10.33140/amlai.03.02.05"
+  ]
+ },
+ {
+  "doi": "10.1155/ijae/8489436",
+  "title": "An Information Entropy‐Based Adaptive Flower Pollination Algorithm for Unmanned Aerial Vehicle Path Planning",
+  "year": 2026,
+  "venue": "International Journal of Aerospace Engineering",
+  "cites": 0,
+  "abstract": " UAV path planning is a challenging optimization problem, in which feasible trajectories are required to simultaneously satisfy multiple constraints, including path length, flight altitude, energy consumption, and obstacle avoidance. Swarm intelligence optimization algorithms have been widely applied to solve such problems due to their simple structures and favorable optimization performance. However, these algorithms generally suffer from slow convergence, insufficient population diversity in the later search stage, and an imbalance between exploration and exploitation. To address these issues, an information entropy‐based adaptive flower pollination algorithm (AFPA) is proposed for UAV path planning. To balance the exploration and exploitation processes of the algorithm, an information entropy‐based adaptive switching strategy is developed to dynamically regulate the execution ratio between global and local pollination. In the global pollination stage, a spiral search mechanism is incorporated to enhance position updating, thereby improving population diversity and global exploration capability. In the local pollination stage, a critical‐dimension‐based update strategy is introduced to accelerate convergence and further improve solution quality. Experimental results on the CEC2017 benchmark suite demonstrate that AFPA outperforms the comparison algorithms in terms of convergence speed and optimization accuracy. Finally, a three‐dimensional UAV path planning environment is c",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/ijae/8489436",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/ijae/8489436"
+  ]
+ },
+ {
+  "doi": "10.1016/j.renene.2015.04.034",
+  "title": "Hybrid flower pollination algorithm with time-varying fuzzy selection mechanism for wind integrated multi-objective dynamic economic dispatch",
+  "year": 2015,
+  "venue": "Renewable Energy",
+  "cites": 159,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1002/stc.1831",
+  "title": "Bridge related damage quantification using unmanned aerial vehicle imagery",
+  "year": 2016,
+  "venue": "Structural Control and Health Monitoring",
+  "cites": 153,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s00366-020-01025-8",
+  "title": "Hybrid metaheuristic algorithm using butterfly and flower pollination base on mutualism mechanism for global optimization problems",
+  "year": 2020,
+  "venue": "Engineering with Computers",
+  "cites": 80,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1111/evo.12441",
+  "title": "COMPETITION FOR HUMMINGBIRD POLLINATION SHAPES FLOWER COLOR VARIATION IN ANDEAN SOLANACEAE",
+  "year": 2014,
+  "venue": "Evolution",
+  "cites": 74,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.eswa.2020.114505",
+  "title": "Neighborhood global learning based flower pollination algorithm and its application to unmanned aerial vehicle path planning",
+  "year": 2021,
+  "venue": "Expert Systems with Applications",
+  "cites": 59,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.26786/1920-7603(2014)19",
+  "title": "Pollen analyses for pollination research, acetolysis",
+  "year": 2014,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 56,
+  "abstract": " Analysis of the pollen associated with pollinators can reveal their role in pollination, the habitats and plants they visit, from where they migrated, what they eat, and dispersal patterns in and around cropping systems. However, finding pollen on and or in a pollinator depends on the technique used to recover the pollen. Acetolysis can be used to recover pollen from internal insect tissues (gut, alimentary canal, crop, etc.), external tissues (proboscis, legs, eyes, etc.) or both.Acetolysis is the best technique for recovering pollen because any tissue is dissolved and lipids and debris are removed from the sample and the pollen grains.This makes the diagnostic characteristics of the pollen grains more visible so that accurate pollen identification can be made.By using the proper technique, better pollen recovery can be made and thus better data can be obtained. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.26786/1920-7603(2014)19",
+  "pdfs": []
+ },
+ {
+  "doi": "10.26786/1920-7603(2016)14",
+  "title": "Artificial pollen dispensing flowers and feeders for bee behaviour experiments",
+  "year": 2016,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 34,
+  "abstract": " The study of foraging behaviour in plant-pollinator mutualisms has benefitted from the use of artificial flowers to manipulate floral display traits and the delivery of floral rewards. The two most common floral rewards are pollen and nectar; some pollinators, such as bees, are obliged to collect both for survival and reproduction. While flexible designs for artificial flowers providing nectar rewards abound, useful designs for artificial flowers that dispense pollen are few. This disparity mirrors a heavy emphasis on nectar collection in the study of pollinator foraging behaviour. In this study we describe a novel, easily constructed and modifiable artificial flower that dispenses flexible amounts of pollen via an ‘anther’ composed of a chenille stem. Using controlled lab assays, we show that more pulverized honeybee pollen is collected by bumblebee (Bombus impatiens) workers at chenille stem feeders than at dish-type feeders. We suggest that the paucity of studies examining pollinator cognition in the context of pollen rewards might be partly remedied if researchers had access to inexpensive and easily adjustable pollen-offering surrogate flowers.  ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.26786/1920-7603(2016)14",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/juvs-2016-0018",
+  "title": "Aerial and underwater sound of unmanned aerial vehicles (UAV, drones)",
+  "year": 2017,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 19,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.knosys.2021.107125",
+  "title": "A species-based flower pollination algorithm with increased selection pressure in abiotic local pollination and enhanced intensification",
+  "year": 2021,
+  "venue": "Knowledge-Based Systems",
+  "cites": 17,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2025.110063",
+  "title": "Efficient motion planning for chili flower pollination mechanism based on BI-RRT",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 15,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/access.2024.3434621",
+  "title": "Improved Q-Learning Algorithm Based on Flower Pollination Algorithm and Tabulation Method for Unmanned Aerial Vehicle Path Planning",
+  "year": 2024,
+  "venue": "IEEE Access",
+  "cites": 15,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1109/access.2024.3434621",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1117/1.jrs.13.034514",
+  "title": "Analysis of true-color images from unmanned aerial vehicle to assess salinity stress on date palm",
+  "year": 2019,
+  "venue": "Journal of Applied Remote Sensing",
+  "cites": 7,
+  "abstract": " &lt;p&gt;Soils in arid countries predominantly suffer from salinity and drought related to environmental problems that can lead to crop stress and low productivity. In this study, true-color aerial images from an unmanned aerial vehicle were used to assess the effect of soil and water salinity on date palm growth. Random soil samples (&lt;italic&gt;n&lt;/italic&gt;  =  75) and irrigation water samples were collected from five sites and chemically analyzed. The custom algorithms were developed in ENVI&lt;sup&gt;®&lt;/sup&gt; and MATLAB.&lt;sup&gt;®&lt;/sup&gt; Green leaf index (GLI) was implemented to determine crop canopy attributes. Two segmentation methods namely between-class variance and foreground pixels were used to recognize the vegetation cover from other image pixels. The image analysis demonstrated that the mean value of GLI increased as the salinity levels decreased, &lt;italic&gt;R&lt;/italic&gt;  =  0.96 and 0.92 for soil electrical conductivity (EC) and water EC, respectively. The percentage of area covered with vegetation was correlated to soil EC and water EC with about 70% accuracy. On the other hand, the percentage of area covered with palm trees only was used accurately to evaluate the soil EC by &lt;italic&gt;R&lt;/italic&gt;&lt;sup&gt;2&lt;/sup&gt;  =  0.89 and the water EC by &lt;italic&gt;R&lt;/italic&gt;&lt;sup&gt;2&lt;/sup&gt;  =  0.86. The findings of this research can set foundations for the development of aerial color imaging on salinity stressed ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.4113879",
+  "title": "Armed Unmanned Aerial Vehicle Selection",
+  "year": 2022,
+  "venue": "SSRN Electronic Journal",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.4113879",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101150",
+  "title": "Optimized Yolov5s-Im for real-time apple flower detection in drone-based pollination",
+  "year": 2025,
+  "venue": "Smart Agricultural Technology",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101150",
+  "pdfs": []
+ },
+ {
+  "doi": "10.26786/1920-7603(2015)1",
+  "title": "The role of artificial pollination and pollen effect on ear development and kernel structure of different maize genotypes",
+  "year": 2015,
+  "venue": "Journal of Pollination Ecology",
+  "cites": 5,
+  "abstract": " Pollen effect is important on several kernel traits in maize breeding and may vary under different pollination treatments. Our objectives in this study were i) to evaluate the effects of pollination treatments that are commonly used in maize breeding, on several ear and kernel traits, ii) to investigate if the genotypes so called “specialty corn” do have any different reaction to the pollen effect. A field trial was carried out at Dardanos Research and Application Center of Çanakkale Onsekiz Mart University, Turkey, in 2013. The experiment used a split plot design with three replicates. Four parents (three inbreds and one open pollinated landrace) were used as plant material. Three pollination treatments (open pollination, self-pollination and bulk pollination) were applied, and individual pollen effect of each parent on other parents was investigated. For this purpose, several ear and kernel traits (ear weight, kernel weight, kernel number, mean kernel weight) and biochemical features (protein, oil, carbohydrate and carotenoid content) were measured on harvested samples.The results showed that pollination treatment affected the variation on all traits except for oil content (P &lt; 0.05). Self-pollination caused a significant reduction in kernel development. Pollen effect was found significant for most traits and this effect was evident on the related genotypes with open pollinated landrace. Results indicate that pollen effect is an important factor on kernel and ear develo",
+  "oa": true,
+  "oa_url": "https://doi.org/10.26786/1920-7603(2015)1",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/dsa-2023-0105",
+  "title": "Three-dimensional path planning and collision-free flight control for drone-assisted autonomous pollination systems",
+  "year": 2024,
+  "venue": "Drone Systems and Applications",
+  "cites": 5,
+  "abstract": "  In this paper, the authors’ previous work regarding a conceptual drone-assisted autonomous pollination system (APS) is extended with regards to path planning and flight control. The APS Path Planning module is extended to optimize the path for missions requiring three-dimensional (3D) path planning, such as the pollination of almond trees. A new method of simplifying the 3D path planning problem by selecting cells or groups of flowers to visit is shown in this paper. This method is numerically demonstrated based on a simulated almond tree. The Flight Control module is extended to incorporate drag into a novel convex-optimization-based flight controller and a new method of collision avoidance called control sequence stitching (CSS). A linear drag model is integrated into the flight control formulation, which is validated through a simulated test flight. The concept of CSS is developed and explained as a method to generate seamless flight trajectories, while still reaping the benefits of convex optimization. This method can be used to generate collision-free trajectories and control commands rapidly for potential real-world APS missions.  ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1139/dsa-2023-0105",
+  "pdfs": []
+ },
+ {
+  "doi": "10.17660/actahortic.2022.1342.42",
+  "title": "Artificial pollination of date palm (<i>Phoenix dactylifera</i> L.) using a platform mounted robotic pollination system (drone)",
+  "year": 2022,
+  "venue": "Acta Horticulturae",
+  "cites": 4,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1111/plb.12699",
+  "title": "Breeding system and bumblebee drone pollination of an explosively pollen‐releasing plant,<i>Meliosma tenuis</i>(Sabiaceae)",
+  "year": 2018,
+  "venue": "Plant Biology",
+  "cites": 4,
+  "abstract": " Abstract     Explosive pollen release is a mechanism used by some angiosperms that serves to attach pollen to a pollinator's body. It is usually adopted by species with zygomorphic tubular flowers and pollinated by birds and bees. The tree genus Meliosma (Sabiaceae, Proteales) has unique disc‐like flowers that are externally actinomorphic, but internally zygomorphic, and release pollen explosively.    To elucidate the adaptive significance of explosive pollen release, we observed flowering behaviour, the breeding system and pollinator visits to flowers of the Japanese species Meliosma tenuis in a temperate forest. Flowers bloomed in June and were nectariferous and protandrous. Explosive pollen release was triggered by slight tactile stimuli to anther filaments or staminodes in male‐stage flowers.    Because pollen cannot come into contact with the pistils enclosed by staminodes, M. tenuis is functionally protandrous. Artificial pollination treatments revealed that M. tenuis is allogamous. The dominant flower visitors were nectar‐seeking drones of the bumblebee species Bombus ardens (Apidae). The drones’ behaviour, pollen attachment on their bodies and fruit set of visit‐restricted flowers suggest that they are the only agent triggering the explosive pollen release mechanism, and are the main pollinator of M. tenuis .    The finding that bumblebee workers rarely visit these flowers suggests that the explosive pollen release has another function, namely to discourage pollen‐ha",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1186/s43170-024-00290-7",
+  "title": "Unmanned aerial vehicle-based evaluation of pollination performance employing clustering image processing technique",
+  "year": 2024,
+  "venue": "CABI Agriculture and Bioscience",
+  "cites": 4,
+  "abstract": " Abstract \n                   \n                    The global decline of pollinator populations is posing a threat to agricultural productivity, increasingly forcing farmers to introduce pollinators to their fields. Selecting suitable pollinator species is critical for effective crop pollination. This study presents an efficient method for early pollination assessment, utilizing unmanned aerial vehicle (UAV) footage for reliable estimation and timely reactions. Twelve oilseed rape (\n                     Brassica napus var. oleracea \n                    ) isolation cages with three pollinator treatments were set up, including the control with no pollinators. The trial employed UAV image acquisition, generating high-resolution RGB orthomosaics. A K-means clustering algorithm was implemented to identify oilseed rape flowers, a direct indicator of pollination performance. The percentage of detected oilseed rape flower coverage within each cage was the primary metric for performance assessment. These initial results demonstrated a negative correlation of 0.92 between estimated flower coverage and expert observations, affirming the efficacy of the proposed methodology. By integrating UAVs and clustering image processing, this research contributes to precision agriculture, offering a robust approach for evaluating pollination performance. The findings underscore the potential of advanced technology to support informed decision-making in agricultural practices, addressing the urgent ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1186/s43170-024-00290-7",
+  "pdfs": []
+ },
+ {
+  "doi": "10.15832/ankutbd.1163150",
+  "title": "An Unmanned Aerial Vehicle Based Artificial Pollination in Frost-Affected Walnut (Juglans regia) Orchard",
+  "year": 2023,
+  "venue": "Tarım Bilimleri Dergisi",
+  "cites": 4,
+  "abstract": " The winter and spring frosts are an important problem in some walnut cultivation areas. The frost damage of male and female flowers results in low fruit set and yield. The temperature dropped -17.2 °C in January 2021 in the Yenişehir, Bursa, an important walnut production area in North-Western Turkey. The present study was carried out to determine the natural frost damage on male flowers of some walnut cultivars and the effectiveness of an unmanned aerial vehicle (UAV) pollination, which has been developed and used in artificial pollination studies recently, on fruit set and fruit characteristics. In the experiment, two pollen concentrations (T1: 5% pollen two times; T2: 5% pollen in the first, 20% pollen in the second time) and the open pollination (control) were tested. Observations showed that frost damage on male flowers varied from 57.31% (Ronde de Montignac) to 99.33% (Franquette). The initial fruit set was significantly higher in the T1 (87.74%) followed by T2 (83.89%). The final fruit set in T2 (75.16%) was higher than the T1 (74.11%), but the difference was insignificant. The box and whisker plot shows that UAV pollination treatments (T1, T2) increased the fruit set, but it was not uniform on the tree compared to open pollination. The highest nut weight, thickness, and length were obtained from control, followed by T1. The results showed that the fruit set was higher in pollination with UAV, and using less pollen (T1) was sufficient. The research results provide sup",
+  "oa": true,
+  "oa_url": "https://doi.org/10.15832/ankutbd.1163150",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18178/ijmerr.11.8.622-630",
+  "title": "Optimal Flower Pollination Based Nonlinear PID Controller for Pantograph Robot Mechanism",
+  "year": 2022,
+  "venue": "International Journal of Mechanical Engineering and Robotics Research",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.18178/ijmerr.11.8.622-630",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.4139033",
+  "title": "A Unmanned Aerial Vehicle (Uav) Based Artificial Pollination in Frost-Affected Walnut (J. Regia) Orchard",
+  "year": 2022,
+  "venue": "SSRN Electronic Journal",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18535/ijecs/v5i6.05",
+  "title": "Unmanned Aerial Vehicle (DRONE)",
+  "year": 2016,
+  "venue": "International Journal Of Engineering And Computer Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.17660/actahortic.2015.1096.33",
+  "title": "KIWIFRUIT POLLINATION: THE INTERACTION BETWEEN POLLEN QUALITY, POLLINATION SYSTEMS AND FLOWERING STAGE",
+  "year": 2015,
+  "venue": "Acta Horticulturae",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5954/icarob.2017.os7-3",
+  "title": "Experiments of Floatable UAV Drone for Wave Dissipating Block Inspection",
+  "year": 2017,
+  "venue": "Proceedings of International Conference on Artificial Life and Robotics",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.5954/icarob.2017.os7-3",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5846/stxb202006291676",
+  "title": "Efficacy of artificial pollination in <i>Sagittaria trifolia</i>: pollination tools and pollen preservation",
+  "year": 2021,
+  "venue": "Acta Ecologica Sinica",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.21884/ijmter.2017.4120.y54mr",
+  "title": "An Overview On Unmanned Aerial Vehicle",
+  "year": 2017,
+  "venue": "International Journal of Modern Trends in Engineering &amp; Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21884/ijmter.2017.4120.y54mr",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/automation7020051",
+  "title": "Innovative Real-Time Palm Tree Detection, Geo-Localization and Counting from Unmanned Aerial Vehicle (UAV) Aerial Images Using Deep Learning",
+  "year": 2026,
+  "venue": "Automation",
+  "cites": 0,
+  "abstract": " Accurate real-time detection, geolocation, and counting of palm trees are essential for plantation management, yield estimation, and resource allocation in precision agriculture. Traditional approaches such as manual surveys or offline image processing are labor-intensive and unsuitable for large-scale applications. This study introduces a fully onboard real-time framework that integrates Unmanned Aerial Vehivle (UAV) imagery, the YOLOv12 deep learning model, and a camera projection technique to detect, geolocate, and count palm trees directly during flight. The lightweight YOLOv12n variant, deployed on an NVIDIA Jetson Nano edge device, achieved a detection precision of 92.4%, an average geolocation error of 2.14 m, and a counting error of only 0.2% across 915 trees. Unlike many existing methods that rely on offline processing or offboard computation, the proposed system performs all computations in real time, enabling immediate decision-making for tasks such as plantation density analysis, replanting planning, and yield forecasting. Experimental results demonstrate that the proposed approach provides a scalable, cost-effective, and autonomous solution for modern precision agriculture. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/automation7020051",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1299/jsmetokai.2017.66.322",
+  "title": "Application of Battery Information to Effective Unmanned Aerial Vehicle Control",
+  "year": 2017,
+  "venue": "The Proceedings of Conference of Tokai Branch",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1299/jsmetokai.2017.66.322",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5373/jardcs/v12i7/20202025",
+  "title": "Decentralized 3D Collision Avoidance System for Unmanned Aerial Vehicle (UAV)",
+  "year": 2020,
+  "venue": "Journal of Advanced Research in Dynamical and Control Systems",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/su18168035",
+  "title": "Electrostatic Precision Pollination: A Sustainable Approach to Date Palm Production",
+  "year": 2026,
+  "venue": "Sustainability",
+  "cites": 0,
+  "abstract": " Sustainable orchard production requires precision pollination technologies that improve pollen deposition while minimizing application losses and supporting efficient biological input management. This study developed and evaluated a portable electrostatic pneumatic pollination system for date palm by integrating pneumatic conveying with corona electrostatic charging through sequential laboratory optimization and field validation. Laboratory experiments investigated the effects of airflow velocity, pollen-to-carrier mixing ratio, and electrostatic charging on material delivery rate, feeding stability, deposition efficiency, and electrostatic improvement. Airflow velocity and pollen-to-carrier mixing ratio significantly affected the material delivery rate (p &lt; 0.001), whereas electrostatic charging did not influence pneumatic conveying performance. In contrast, deposition efficiency was significantly affected by all investigated factors and their interactions (p &lt; 0.001), demonstrating enhanced pollen deposition while maintaining stable particle transport. The optimum operating condition consisted of an airflow velocity of 11.0 m s−1, a pollen-to-carrier mixing ratio of 1:8 (w/w), and electrostatic charging enabled, achieving a deposition efficiency of 86.4% with an electrostatic improvement of 46.94%. Field validation confirmed significantly higher fruit set than conventional pneumatic and manual pollination. The novelty of this work is the integration and experimental ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/su18168035",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(16)31855-3",
+  "title": "Aerial drone",
+  "year": 2016,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/s0262-4079(15)31677-8",
+  "title": "Aerial drone",
+  "year": 2015,
+  "venue": "New Scientist",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1299/jsmermd.2023.2a2-a26",
+  "title": "Flower Detection in Automatic Pollination System Using Drone",
+  "year": 2023,
+  "venue": "The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "title": "Mapeamento aéreo com drone para planejamento urbano",
+  "year": 2020,
+  "venue": "Revista Políticas Públicas &amp; Cidades",
+  "cites": 0,
+  "abstract": " O desenvolvimento urbano está atrelado a produção capitalista, as relações entre os indivíduos e formas de ocupação do espaço. Esta pesquisa tem por objetivo determinar as características legais, estruturais e ambientais da expansão urbana por loteamento em Pau dos Ferros-RN. Realizou-se uma análise em 23 loteamentos no município, por meio de investigação documental e mapeamento com um drone em conjunto com softwares para processamento e análises das imagens. Evidenciou-se viabilidade econômica e benefícios ambientais no uso de Drone para planejamento urbano. Para tanto, recomenda-se adequações destes empreendimentos na regularidade dos tributos, posse da Licença Ambiental e padronização da estrutura.   ",
+  "oa": true,
+  "oa_url": "http://doi.org/10.23900/2359-1552v9-n4-2-2020-2-1-1",
+  "pdfs": []
+ }
+]

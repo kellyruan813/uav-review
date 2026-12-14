@@ -1,0 +1,914 @@
+[
+ {
+  "doi": "10.3390/f8090340",
+  "title": "Individual Tree Detection from Unmanned Aerial Vehicle (UAV) Derived Canopy Height Model in an Open Canopy Mixed Conifer Forest",
+  "year": 2017,
+  "venue": "Forests",
+  "cites": 344,
+  "abstract": " Advances in Unmanned Aerial Vehicle (UAV) technology and data processing capabilities have made it feasible to obtain high-resolution imagery and three dimensional (3D) data which can be used for forest monitoring and assessing tree attributes. This study evaluates the applicability of low consumer grade cameras attached to UAVs and structure-from-motion (SfM) algorithm for automatic individual tree detection (ITD) using a local-maxima based algorithm on UAV-derived Canopy Height Models (CHMs). This study was conducted in a private forest at Cache Creek located east of Jackson city, Wyoming. Based on the UAV-imagery, we allocated 30 field plots of 20 m × 20 m. For each plot, the number of trees was counted manually using the UAV-derived orthomosaic for reference. A total of 367 reference trees were counted as part of this study and the algorithm detected 312 trees resulting in an accuracy higher than 85% (F-score of 0.86). Overall, the algorithm missed 55 trees (omission errors), and falsely detected 46 trees (commission errors) resulting in a total count of 358 trees. We further determined the impact of fixed tree window sizes (FWS) and fixed smoothing window sizes (SWS) on the ITD accuracy, and detected an inverse relationship between tree density and FWS. From our results, it can be concluded that ITD can be performed with an acceptable accuracy (F &gt; 0.80) from UAV-derived CHMs in an open canopy forest, and has the potential to supplement future research directed towar",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1999-4907/8/9/340/pdf?version=1505137433",
+  "pdfs": [
+   "https://www.mdpi.com/1999-4907/8/9/340/pdf?version=1505137433"
+  ]
+ },
+ {
+  "doi": "10.3390/s20195670",
+  "title": "Real-Time Fruit Recognition and Grasping Estimation for Robotic Apple Harvesting",
+  "year": 2020,
+  "venue": "Sensors",
+  "cites": 189,
+  "abstract": " Robotic harvesting shows a promising aspect in future development of agricultural industry. However, there are many challenges which are still presented in the development of a fully functional robotic harvesting system. Vision is one of the most important keys among these challenges. Traditional vision methods always suffer from defects in accuracy, robustness, and efficiency in real implementation environments. In this work, a fully deep learning-based vision method for autonomous apple harvesting is developed and evaluated. The developed method includes a light-weight one-stage detection and segmentation network for fruit recognition and a PointNet to process the point clouds and estimate a proper approach pose for each fruit before grasping. Fruit recognition network takes raw inputs from RGB-D camera and performs fruit detection and instance segmentation on RGB images. The PointNet grasping network combines depth information and results from the fruit recognition as input and outputs the approach pose of each fruit for robotic arm execution. The developed vision method is evaluated on RGB-D image data which are collected from both laboratory and orchard environments. Robotic harvesting experiments in both indoor and outdoor conditions are also included to validate the performance of the developed harvesting system. Experimental results show that the developed vision method can perform highly efficient and accurate to guide robotic harvesting. Overall, the developed robo",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/s20195670",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583839/pdf/"
+  ]
+ },
+ {
+  "doi": "10.1016/j.compag.2022.106716",
+  "title": "Geometry-aware fruit grasping estimation for robotic harvesting in apple orchards",
+  "year": 2022,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 128,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2112.04363",
+  "pdfs": [
+   "https://arxiv.org/pdf/2112.04363"
+  ]
+ },
+ {
+  "doi": "10.3390/rs10081266",
+  "title": "Evaluating Unmanned Aerial Vehicle Images for Estimating Forest Canopy Fuels in a Ponderosa Pine Stand",
+  "year": 2018,
+  "venue": "Remote Sensing",
+  "cites": 91,
+  "abstract": " Forests in the Southwestern United States are becoming increasingly susceptible to large wildfires. As a result, forest managers are conducting forest fuel reduction treatments for which spatial fuels and structure information are necessary. However, this information currently has coarse spatial resolution and variable accuracy. This study tested the feasibility of using unmanned aerial vehicle (UAV) imagery to estimate forest canopy fuels and structure in a southwestern ponderosa pine stand. UAV-based multispectral images and Structure-from-Motion point clouds were used to estimate canopy cover, canopy height, tree density, canopy base height, and canopy bulk density. Estimates were validated with field data from 57 plots and aerial photography from the U.S. Department of Agriculture National Agriculture Imaging Program. Results indicate that UAV imagery can be used to accurately estimate forest canopy cover (correlation coefficient (R2) = 0.82, root mean square error (RMSE) = 8.9%). Tree density estimates correctly detected 74% of field-mapped trees with a 16% commission error rate. Individual tree height estimates were strongly correlated with field measurements (R2 = 0.71, RMSE = 1.83 m), whereas canopy base height estimates had a weaker correlation (R2 = 0.34, RMSE = 2.52 m). Estimates of canopy bulk density were not correlated to field measurements. UAV-derived inputs resulted in drastically different estimates of potential crown fire behavior when compared with coarse",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/10/8/1266/pdf?version=1533974582",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/10/8/1266/pdf?version=1533974582"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14010102",
+  "title": "A New Picking Pattern of a Flexible Three-Fingered End-Effector for Apple Harvesting Robot",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 68,
+  "abstract": " During the picking process of the apple harvesting robot, the attitude of the end effector holding the apple and the movement method of separating the apple directly affect the success rate of picking. In order to improve the stability of the picking process, reduce the gripping force, and avoid apple dislodgement and damage, this work studies the new apple-picking pattern of the flexible three-fingered end-effector based on the analysis of the existing apple-picking pattern. First, two new three-finger grasping postures for wrapping the apple horizontally and vertically on the inside of the fingers are proposed, and a new method of separating the stem with a circular-pull-down motion of the end-effector picking the apple is designed. Then, the pressure on the apple under different picking patterns was analyzed, and a branch–stem–apple simulation model was established. Combining the constraint conditions such as the angle between the apple stem and the vertical direction, the movement speed, the root impulse, and so on, the optimal angle of apple circular movement and the force required to realize the movement are obtained through dynamic simulation experiments. Finally, the experiments of apple picking patterns were carried out with the flexible three-fingered end-effector. The experiment shows that the best angle for apple picking is 15°~20° using the circular-pull-down movement separation method. In terms of average grasping force peaks and pressures, the combination of t",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/1/102/pdf?version=1704693775",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/1/102/pdf?version=1704693775"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14070996",
+  "title": "Optimizing Contact Force on an Apple Picking Robot End-Effector",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 53,
+  "abstract": " The quality of apple picking affects the sales of apples, and the grasping force of the end effector of an apple picking robot is very important for apple picking. It is easy to cause apple damage due to excessive contact force, or when the contact force is too small to grasp the apple. However, the current research lacks an analysis of the minimum stable grasping force of apples. Therefore, in order to realize the stable grasping of apples by the end-effector of a picking robot and reduce fruit damage, this study first analyzes the grasping stability of the end-effector based on the force closure theory, and comprehensively considers the force closure constraints, nonlinear friction cone constraints and the introduction of torque constraints. Next, the constraint conditions are processed using an obstacle function, and a penalty factor is introduced to construct an optimization model of the contact force distribution of the end-effector. Then, the improved Newton method is used to grasp and solve the contact force distribution model. Under the premise of selecting the penalty factor, the optimal contact force of grasping an apple is determined using a method of numerical example simulation analysis, and the validity of the solution is verified. In order to verify the reliability of the contact force distribution optimization model, the practical significance of the method for apple grasping is verified in an actual grasping experiment. The actual experiment shows that the m",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/7/996/pdf?version=1721032476",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/7/996/pdf?version=1721032476"
+  ]
+ },
+ {
+  "doi": "10.3390/rs9050417",
+  "title": "Mapping Reflectance Anisotropy of a Potato Canopy Using Aerial Images Acquired with an Unmanned Aerial Vehicle",
+  "year": 2017,
+  "venue": "Remote Sensing",
+  "cites": 49,
+  "abstract": " Viewing and illumination geometry has a strong influence on optical measurements of natural surfaces due to their anisotropic reflectance properties. Typically, cameras on-board unmanned aerial vehicles (UAVs) are affected by this because of their relatively large field of view (FOV) and thus large range of viewing angles. In this study, we investigated the magnitude of reflectance anisotropy effects in the 500–900 nm range, captured by a frame camera mounted on a UAV during a standard mapping flight. After orthorectification and georeferencing of the images collected by the camera, we calculated the viewing geometry of all observations of each georeferenced ground pixel, forming a dataset with multi-angular observations. We performed UAV flights on two days during the summer of 2016 over an experimental potato field where different zones in the field received different nitrogen fertilization treatments. These fertilization levels caused variation in potato plant growth and thereby differences in structural properties such as leaf area index (LAI) and canopy cover. We fitted the Rahman–Pinty–Verstraete (RPV) model through the multi-angular observations of each ground pixel to quantify, interpret, and visualize the anisotropy patterns in our study area. The    Θ    parameter of the RPV model, which controls the proportion of forward and backward scattering, showed strong correlation with canopy cover, where in general an increase in canopy cover resulted in a reduction of bac",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/9/5/417/pdf?version=1493955576",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/9/5/417/pdf?version=1493955576"
+  ]
+ },
+ {
+  "doi": "10.3390/s19194253",
+  "title": "Aerial Grasping with a Lightweight Manipulator Based on Multi-Objective Optimization and Visual Compensation",
+  "year": 2019,
+  "venue": "Sensors",
+  "cites": 41,
+  "abstract": " Autonomous grasping with an aerial manipulator in the applications of aerial transportation and manipulation is still a challenging problem because of the complex kinematics/dynamics and motion constraints of the coupled rotors-manipulator system. The paper develops a novel aerial manipulation system with a lightweight manipulator, an X8 coaxial octocopter and onboard visual tracking system. To implement autonomous grasping control, we develop a novel and efficient approach that includes trajectory planning, visual trajectory tracking and kinematic compensation. Trajectory planning for aerial grasping control is formulated as a multi-objective optimization problem, while motion constraints and collision avoidance are considered in the optimization. A genetic method is applied to obtain the optimal solution. A kinematic compensation-based visual trajectory tracking is introduced to address the coupled affection between the manipulator and octocopter, with the advantage of discarding the complex dynamic parameter calibration. Finally, several experiments are performed to verify the effectiveness of the proposed approach. ",
+  "oa": true,
+  "oa_url": "http://dx.doi.org/10.3390/s19194253",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6806222/pdf/"
+  ]
+ },
+ {
+  "doi": "10.3390/app9112230",
+  "title": "Aerial Grasping of an Object in the Strong Wind: Robust Control of an Aerial Manipulator",
+  "year": 2019,
+  "venue": "Applied Sciences",
+  "cites": 37,
+  "abstract": " An aerial manipulator is a new kind of flying robot system composed of a rotorcraft unmanned aerial vehicle (UAV) and a multi-link robotic arm. It gives the flying robot the capacity to complete manipulation tasks. Steady flight is essential for an aerial manipulator to complete manipulation tasks. This paper focuses on the steady flight control performance of the aerial manipulator. A separate control strategy is used in the aerial manipulator system, in which the UAV and the manipulator are controlled separately. In order to complete tasks in environments with strong wind disturbance, an acceleration feedback enhanced robust H∞ controller was designed for the UAV in the aerial manipulator. The controller is based on the hierarchical inner-outer loop control structure of the UAV and composed of a robust H∞ controller and acceleration feedback enhanced term, which is used to compensate for the wind disturbance. Experimental results of aerial grasping of a target object show that the controller can suppress the wind disturbance effectively, and make the aerial manipulator hover steadily with sufficient accuracy to complete aerial manipulation tasks in strong wind. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/9/11/2230/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/9/11/2230/pdf"
+  ]
+ },
+ {
+  "doi": "10.1186/s13007-022-00966-z",
+  "title": "Estimation of cotton canopy parameters based on unmanned aerial vehicle (UAV) oblique photography",
+  "year": 2022,
+  "venue": "Plant Methods",
+  "cites": 36,
+  "abstract": " Abstract  \n                 Background \n                 The technology of cotton defoliation is essential for mechanical cotton harvesting. Agricultural unmanned aerial vehicle (UAV) spraying has the advantages of low cost, high efficiency and no mechanical damage to cotton and has been favored and widely used by cotton planters in China. However, there are also some problems of low cotton defoliation rates and high impurity rates caused by unclear spraying amounts of cotton defoliants. The chemical rate recommendation and application should be based upon crop canopy volume rather than on land area. Plant height and leaf area index (LAI) is directly connected to plant canopy structure. Accurate dynamic monitoring of plant height and LAI provides important information for evaluating cotton growth and production. The traditional method to obtain plant height and LAI was s a time-consuming and labor-intensive task. It is very difficult and unrealistic to use the traditional measurement method to make the temporal and spatial variation map of plant height and LAI of large cotton fields. With the application of UAV in agriculture, remote sensing by UAV is currently regarded as an effective technology for monitoring and estimating plant height and LAI. \n                \n                 Results \n                 In this paper, we used UAV RGB photos to build dense point clouds to estimate cotton plant height and LAI following cotton defoliant spraying. The results indicate that t",
+  "oa": true,
+  "oa_url": "https://plantmethods.biomedcentral.com/counter/pdf/10.1186/s13007-022-00966-z",
+  "pdfs": [
+   "https://plantmethods.biomedcentral.com/counter/pdf/10.1186/s13007-022-00966-z"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy9110774",
+  "title": "Remote Measurement of Apple Orchard Canopy Information Using Unmanned Aerial Vehicle Photogrammetry",
+  "year": 2019,
+  "venue": "Agronomy",
+  "cites": 35,
+  "abstract": " Information on fruit tree canopies is important for decision making in orchard management, including irrigation, fertilization, spraying, and pruning. An unmanned aerial vehicle (UAV) imaging system was used to establish an orchard three-dimensional (3D) point-cloud model. A row-column detection method was developed based on the probability density estimation and rapid segmentation of the point-cloud data for each apple tree, through which the tree canopy height, H, width, W, and volume, V, were determined for remote orchard canopy evaluation. When the ground sampling distance (GSD) was in the range of 2.13 to 6.69 cm/px, the orchard point-cloud model had a measurement accuracy of 100.00% for the rows and 90.86% to 98.20% for the columns. The coefficient of determination, R2, was in the range of 0.8497 to 0.9376, 0.8103 to 0.9492, and 0.8032 to 0.9148, respectively, and the average relative error was in the range of 1.72% to 3.42%, 2.18% to 4.92%, and 7.90% to 13.69%, respectively, among the H, W, and V values measured manually and by UAV photogrammetry. The results showed that UAV visual imaging is suitable for 3D morphological remote canopy evaluations, facilitates orchard canopy informatization, and contributes substantially to efficient management and control of modern standard orchards. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/9/11/774/pdf?version=1574330565",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/9/11/774/pdf?version=1574330565"
+  ]
+ },
+ {
+  "doi": "10.3390/s22124532",
+  "title": "Model Analysis and Experimental Investigation of Soft Pneumatic Manipulator for Fruit Grasping",
+  "year": 2022,
+  "venue": "Sensors",
+  "cites": 32,
+  "abstract": " With the superior ductility and flexibility brought by compliant bodies, soft manipulators provide a nondestructive manner to grasp delicate objects, which has been developing gradually as a rising focus of soft robots. However, the unexpected phenomenon caused by environmental effects, leading to high internal nonlinearity and unpredictable deformation, makes it challenging to design, model, and control soft manipulators. In this paper, we designed a soft pneumatically actuated manipulator consisting of four soft actuators, as well as a flange, and investigated the influence of structural parameters on the output characteristics of the manipulator through finite element analysis (FEA). To enhance the bending deformation of the soft actuator, annular rings were employed on the soft actuator. A mathematical model for the bending deformation of air cavities was established to explore the relationship between the driving pressure and the bending angle based on the Yeoh strain energy function. Moreover, an end-output force model was established to depict the variation of the force output with the bending angle of the soft actuator, which was then experimentally validated by adopting the manufactured manipulator. The soft actuator studied in this paper can bend from 0° to 110° under an applied pressure of 0–60 kPa, and the maximum grasping load of the soft manipulator is 5.8 N. Finally, practical tests were conducted to assess the adaptability of the soft manipulator when graspin",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/22/12/4532/pdf?version=1655300507",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/22/12/4532/pdf?version=1655300507"
+  ]
+ },
+ {
+  "doi": "10.1007/s42235-020-0017-4",
+  "title": "Natural Feature-based Visual Servoing for Grasping Target with an Aerial Manipulator",
+  "year": 2020,
+  "venue": "Journal of Bionic Engineering",
+  "cites": 30,
+  "abstract": " Abstract  Aerial transportation and manipulation have attracted increasing attention in the unmanned aerial vehicle field, and visual servoing methodology is widely used to achieve the autonomous aerial grasping of a target object. However, the existing marker-based solutions pose a challenge to the practical application of target grasping owing to the difficulty in attaching markers on targets. To address this problem, this study proposes a novel image-based visual servoing controller based on natural features instead of artificial markers. The natural features are extracted from the target images and further processed to provide servoing feature points. A six degree-of-freedom (6-DoF) aerial manipulator system is proposed with differential kinematics deduced to achieve aerial grasping. Furthermore, a controller is designed when the target object is outside a manipulator’s workspace by utilizing both the degrees-of-freedom of unmanned aerial vehicle and manipulator joints. Thereafter, a weight matrix is used as basis to develop a multi-tasking visual servoing framework to integrate the controllers inside and outside the manipulator’s workspace. Lastly, experimental results are provided to verify the effectiveness of the proposed approach. ",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s42235-020-0017-4.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s42235-020-0017-4.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14081310",
+  "title": "Classification, Advanced Technologies, and Typical Applications of End-Effector for Fruit and Vegetable Picking Robots",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 30,
+  "abstract": " Fruit- and vegetable-harvesting robots are a great addition to Agriculture 4.0 since they are gradually replacing human labor in challenging activities. In order to achieve the harvesting process accurately and efficiently, the picking robot’s end-effector should be the first part to come into close contact with the crops. The design and performance requirements of the end-effectors are affected by the fruit and vegetable variety as well as the complexity of unstructured surroundings. This paper summarizes the latest research status of end-effectors for fruit- and vegetable-picking robots. It analyzes the characteristics and functions of end-effectors according to their structural principles and usage, which are classified into clamp, air suction, suction holding, and envelope types. The development and application of advanced technologies, such as the structural design of end-effectors, additional sensors, new materials, and artificial intelligence, were discussed. The typical applications of end-effectors for the picking of different kinds of fruit and vegetables were described, and the advantages, disadvantages, and performance indexes of different end-effectors were given and comparatively analyzed. Finally, challenges and potential future trends of end-effectors for picking robots were reported. This work can be considered a valuable guide to the latest end-effector technology for the design and selection of suitable end-effectors for harvesting different categories of ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/8/1310/pdf?version=1723102751",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/8/1310/pdf?version=1723102751"
+  ]
+ },
+ {
+  "doi": "10.3390/s22114187",
+  "title": "Pear Recognition in an Orchard from 3D Stereo Camera Datasets to Develop a Fruit Picking Mechanism Using Mask R-CNN",
+  "year": 2022,
+  "venue": "Sensors",
+  "cites": 26,
+  "abstract": " In orchard fruit picking systems for pears, the challenge is to identify the full shape of the soft fruit to avoid injuries while using robotic or automatic picking systems. Advancements in computer vision have brought the potential to train for different shapes and sizes of fruit using deep learning algorithms. In this research, a fruit recognition method for robotic systems was developed to identify pears in a complex orchard environment using a 3D stereo camera combined with Mask Region-Convolutional Neural Networks (Mask R-CNN) deep learning technology to obtain targets. This experiment used 9054 RGBA original images (3018 original images and 6036 augmented images) to create a dataset divided into a training, validation, and testing sets. Furthermore, we collected the dataset under different lighting conditions at different times which were high-light (9–10 am) and low-light (6–7 pm) conditions at JST, Tokyo Time, August 2021 (summertime) to prepare training, validation, and test datasets at a ratio of 6:3:1. All the images were taken by a 3D stereo camera which included PERFORMANCE, QUALITY, and ULTRA models. We used the PERFORMANCE model to capture images to make the datasets; the camera on the left generated depth images and the camera on the right generated the original images. In this research, we also compared the performance of different types with the R-CNN model (Mask R-CNN and Faster R-CNN); the mean Average Precisions (mAP) of Mask R-CNN and Faster R-CNN were ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/22/11/4187/pdf?version=1654150049",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/22/11/4187/pdf?version=1654150049"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy13030947",
+  "title": "Design and Testing of an End-Effector for Tomato Picking",
+  "year": 2023,
+  "venue": "Agronomy",
+  "cites": 26,
+  "abstract": " Based on the structural shortage of an agricultural labor force and the continuous increase in tomato planting scale in China, as well as the limitation of a greenhouse working environment on the development of tomato picking productivity, a motor-driven end-effector for a tomato picking robot based on a hybrid force/position control strategy was designed. First, a hybrid force/position control strategy was applied to control the picking process. Consistent with this strategy, the mechanical structure design of the end-effector was determined. The maximum torque of the finger joint motor was verified by applying a load to the end-effector fingertip under a parabolic linear angular velocity. Second, the D-H method was used to establish the end-effector single-finger and whole-hand coordinate systems and to perform forward and inverse kinematic analysis. The Monte Carlo method was used to analyze the workspace of the end-effector, and an isochronous interpolation algorithm was used to analyze the angular displacement of the motor. A basic algorithm for starting, stopping and accelerating the finger joints was designed to achieve the smooth movement of the end-effector. The control system for the end-effector was designed based on STM32F103ZET6, and the end-effector remote wireless debugging system was designed based on Tiny6410. Finally, a test prototype of the tomato picking end-effector was manufactured and picking tests were conducted, which showed that our tomato picking e",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/13/3/947/pdf?version=1679539332",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/3/947/pdf?version=1679539332"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2018-0022",
+  "title": "Wildfire early warning system based on wireless sensors and unmanned aerial vehicle",
+  "year": 2019,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 17,
+  "abstract": "  Wildfires erupt annually around the world causing serious loss of life and property damage. Despite the rapid progress of science and technology, there are no effective means to forecast wildfires. Various wildfire monitoring systems are deployed in different countries, most depend on photos or videos to identify features of wildfire after the first outbreak, while the delay of confirmation varies with technology. An autonomous forest wildfire early warning system is presented in this paper, which employs a state-of-the-art unmanned aerial vehicle (UAV) to fly around a forest regularly according to established routes and strict procedures, to collect environmental data from sensors installed on trees, to monitor and predict wildfire, then provide early warning before eruption if a danger emerges. Bluetooth Low Energy (BLE) is employed to exchange data between UAV and the host of sensors. The collected monitoring data, such as temperature and humidity, is effective to reflect the real condition of the forest, which could result in early warning of wildfires. The application of this system in the environment will enhance the ability of wildfire prediction for the community.  ",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download"
+  ]
+ },
+ {
+  "doi": "10.1109/lra.2024.3366015",
+  "title": "Design, Localization, Perception, and Control for GPS-Denied Autonomous Aerial Grasping and Harvesting",
+  "year": 2024,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 15,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2410.05738",
+  "pdfs": [
+   "https://arxiv.org/pdf/2410.05738"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2022.1041791",
+  "title": "Automatic instance segmentation of orchard canopy in unmanned aerial vehicle imagery using deep learning",
+  "year": 2022,
+  "venue": "Frontiers in Plant Science",
+  "cites": 15,
+  "abstract": " The widespread use of unmanned aerial vehicles (UAV) is significant for the effective management of orchards in the context of precision agriculture. To reduce the traditional mode of continuous spraying, variable target spraying machines require detailed information about tree canopy. Although deep learning methods have been widely used in the fields of identifying individual trees, there are still phenomena of branches extending and shadows preventing segmenting edges of tree canopy precisely. Hence, a methodology (MPAPR R-CNN) for the high-precision segment method of apple trees in high-density cultivation orchards by low-altitude visible light images captured is proposed. Mask R-CNN with a path augmentation feature pyramid network (PAFPN) and PointRend algorithm was used as the base segmentation algorithm to output the precise boundaries of the apple tree canopy, which addresses the over- and under-sampling issues encountered in the pixel labeling tasks. The proposed method was tested on another miniature map of the orchard. The average precision (AP) was selected to evaluate the metric of the proposed model. The results showed that with the help of training with the PAFPN and PointRend backbone head that AP_seg and AP_box score improved by 8.96% and 8.37%, respectively. It can be concluded that our algorithm could better capture features of the canopy edges, it could improve the accuracy of the edges of canopy segmentation results. ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.1041791/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/fpls.2022.1041791/pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9752849/pdf/"
+  ]
+ },
+ {
+  "doi": "10.1088/1742-6596/2246/1/012060",
+  "title": "Design of Flexible Spherical Fruit and Vegetable Picking End-effector Based on Vision Recognition",
+  "year": 2022,
+  "venue": "Journal of Physics: Conference Series",
+  "cites": 13,
+  "abstract": " Abstract \n                In order to solve the problems of poor versatility and high clamping damage rate faced by the end-effector of picking robots in today’s picking operation, a universal spherical fruit and vegetable picking die end-effector based on vision recognition with adaptive flexible force clamping is designed. This end-effector is a pneumatic three structure, while integrating a small air source device, in the control of a variety of sensors, through the fusion of multiple sensing and algorithm improvement and other ways, so that the mold end-effector in the picking operation, through visual recognition to determine the type of fruit and vegetables, and then provide the optimal gripping force. At the same time, the fingertip is equipped with a pressure sensor to adjust the pressure output in real time to achieve the overall picking process, the pressure is kept constant, and in the judgment of the completion of fruit and vegetable picking, a torque sensor is equipped to presume the completion of the picking operation by twisting the fruit strength. Finally, the actual product was made and several fruit and vegetable simulation experiments were carried out. The experimental structure is good, which verifies that the end-effector has good versatility and flexibility. ",
+  "oa": true,
+  "oa_url": "https://iopscience.iop.org/article/10.1088/1742-6596/2246/1/012060/pdf",
+  "pdfs": [
+   "https://iopscience.iop.org/article/10.1088/1742-6596/2246/1/012060/pdf"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151540",
+  "title": "Multi-Rotors: A Revolution In Unmanned Aerial Vehicle",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 13,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151540",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151540"
+  ]
+ },
+ {
+  "doi": "10.3389/frobt.2024.1123762",
+  "title": "Building causal models for finding actual causes of unmanned aerial vehicle failures",
+  "year": 2024,
+  "venue": "Frontiers in Robotics and AI",
+  "cites": 13,
+  "abstract": " Finding actual causes of unmanned aerial vehicle (UAV) failures can be split into two main tasks: building causal models and performing actual causality analysis (ACA) over them. While there are available solutions in the literature to perform ACA, building comprehensive causal models is still an open problem. The expensive and time-consuming process of building such models, typically performed manually by domain experts, has hindered the widespread application of causality-based diagnosis solutions in practice. This study proposes a methodology based on natural language processing for automating causal model generation for UAVs. After collecting textual data from online resources, causal keywords are identified in sentences. Next, cause–effect phrases are extracted from sentences based on predefined dependency rules between tokens. Finally, the extracted cause–effect pairs are merged to form a causal graph, which we then use for ACA. To demonstrate the applicability of our framework, we scrape online text resources of Ardupilot, an open-source UAV controller software. Our evaluations using real flight logs show that the generated graphs can successfully be used to find the actual causes of unwanted events. Moreover, our hybrid cause–effect extraction module performs better than a purely deep-learning based tool (i.e., CiRA) by 32% in precision and 25% in recall in our Ardupilot use case. ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2024.1123762/pdf?isPublishedV2=False",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/frobt.2024.1123762/pdf?isPublishedV2=False",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10880731/pdf/frobt-11-1123762.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/rs16142679",
+  "title": "Detection of Individual Corn Crop and Canopy Delineation from Unmanned Aerial Vehicle Imagery",
+  "year": 2024,
+  "venue": "Remote Sensing",
+  "cites": 12,
+  "abstract": " Precise monitoring of individual crop growth and health status is crucial for precision agriculture practices. However, traditional inspection methods are time-consuming, labor-intensive, prone to human error, and may not provide the comprehensive coverage required for the detailed analysis of crop variability across an entire field. This research addresses the need for efficient and high-resolution crop monitoring by leveraging Unmanned Aerial Vehicle (UAV) imagery and advanced computational techniques. The primary goal was to develop a methodology for the precise identification, extraction, and monitoring of individual corn crops throughout their growth cycle. This involved integrating UAV-derived data with image processing, computational geometry, and machine learning techniques. Bi-weekly UAV imagery was captured at altitudes of 40 m and 70 m from 30 April to 11 August, covering the entire growth cycle of the corn crop from planting to harvest. A time-series Canopy Height Model (CHM) was generated by analyzing the differences between the Digital Terrain Model (DTM) and the Digital Surface Model (DSM) derived from the UAV data. To ensure the accuracy of the elevation data, the DSM was validated against Ground Control Points (GCPs), adhering to standard practices in remote sensing data verification. Local spatial analysis and image processing techniques were employed to determine the local maximum height of each crop. Subsequently, a Voronoi data model was developed to del",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/rs16142679",
+  "pdfs": [
+   "https://www.preprints.org/manuscript/202404.1076/v1/download"
+  ]
+ },
+ {
+  "doi": "10.3389/frobt.2019.00042",
+  "title": "Visual Pose Estimation of Rescue Unmanned Surface Vehicle From Unmanned Aerial System",
+  "year": 2019,
+  "venue": "Frontiers in Robotics and AI",
+  "cites": 11,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2019.00042/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/frobt.2019.00042/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/rs17030406",
+  "title": "Estimating Winter Wheat Canopy Chlorophyll Content Through the Integration of Unmanned Aerial Vehicle Spectral and Textural Insights",
+  "year": 2025,
+  "venue": "Remote Sensing",
+  "cites": 11,
+  "abstract": " Chlorophyll content is an essential parameter for evaluating the growth condition of winter wheat, and its accurate monitoring through remote sensing is of great significance for early warnings about winter wheat growth. In order to investigate unmanned aerial vehicle (UAV) multispectral technology’s capability to estimate the chlorophyll content of winter wheat, this study proposes a method for estimating the relative canopy chlorophyll content (RCCC) of winter wheat based on UAV multispectral images. Concretely, an M350RTK UAV with an MS600 Pro multispectral camera was utilized to collect data, immediately followed by ground chlorophyll measurements with a Dualex handheld instrument. Then, the band information and texture features were extracted by image preprocessing to calculate the vegetation indices (VIs) and the texture indices (TIs). Univariate and multivariate regression models were constructed using random forest (RF), backpropagation neural network (BPNN), kernel extremum learning machine (KELM), and convolutional neural network (CNN), respectively. Finally, the optimal model was utilized for spatial mapping. The results provided the following indications: (1) Red-edge vegetation indices (RIs) and TIs were key to estimating RCCC. Univariate regression models were tolerable during the flowering and filling stages, while the superior multivariate models, incorporating multiple features, revealed more complex relationships, improving R² by 0.35% to 69.55% over the op",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/17/3/406/pdf?version=1737736939",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/17/3/406/pdf?version=1737736939"
+  ]
+ },
+ {
+  "doi": "10.3390/app11199157",
+  "title": "A Versatile Aerial Manipulator Design and Realization of UAV Take-Off from a Rocking Unstable Surface",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "cites": 9,
+  "abstract": " UAVs are one of the fastest types of robots that can be deployed in a remote environment. Unfortunately, they have a limited flight time and therefore may need to stop occasionally in an unknown, uncontrolled area. However, conventional UAVs require flat and stationary surfaces for a safe landing and take-off. Some studies on adaptive landing approach for UAVs can be found in the past, but adaptive take-off from non-flat surfaces has not been discussed for the most part, yet. In this work, we discuss the problems associated with a conventional UAV take-off from non-flat surfaces and provide a novel approach for UAV take-off from a sloped or rocking surface. We also discuss the design of a novel multitasking three-arm aerial manipulator system with parallel link mechanism and achieve the above-mentioned task. With experiments, we show that the system can provide stability for a UAV landing on a rocking surface that allows for a safe take-off. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/11/19/9157/pdf?version=1633754663",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/11/19/9157/pdf?version=1633754663"
+  ]
+ },
+ {
+  "doi": "10.3390/rs17091557",
+  "title": "Enhancing Multi-Flight Unmanned-Aerial-Vehicle-Based Detection of Wheat Canopy Chlorophyll Content Using Relative Radiometric Correction",
+  "year": 2025,
+  "venue": "Remote Sensing",
+  "cites": 7,
+  "abstract": " Unmanned aerial vehicle (UAV) remote sensing has emerged as a powerful tool for precision agriculture, offering high-resolution crop monitoring capabilities. However, multi-flight UAV missions introduce radiometric inconsistencies that hinder the accuracy of vegetation indices and physiological trait estimation. This study investigates the efficacy of relative radiometric correction in enhancing canopy chlorophyll content (CCC) estimation for winter wheat. Dual UAV sensor configurations captured multi-flight imagery across three experimental sites and key wheat phenological stages (the green-up, heading, and grain filling stages). Sentinel-2 data served as an external radiometric reference. The results indicate that relative radiometric correction significantly improved spectral consistency, reducing RMSE values (in spectral bands by &gt;86% and in vegetation indices by 38–96%) and enhancing correlations with Sentinel-2 reflectance. The predictive accuracy of CCC models improved after the relative radiometric correction, with validation errors decreasing by 17.1–45.6% across different growth stages and with full-season integration yielding a 44.3% reduction. These findings confirm the critical role of relative radiometric correction in optimizing multi-flight UAV-based chlorophyll estimation, reinforcing its applicability for dynamic agricultural monitoring. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2072-4292/17/9/1557/pdf?version=1745759872",
+  "pdfs": [
+   "https://www.mdpi.com/2072-4292/17/9/1557/pdf?version=1745759872"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy15122813",
+  "title": "Simulation and Experiment for Retractable Four-Point Flexible Gripper for Grape Picking End-Effector",
+  "year": 2025,
+  "venue": "Agronomy",
+  "cites": 5,
+  "abstract": " To address the automation of table grape harvesting, a clamping and cutting integrated, four-point flexible end-effector is designed, based on the biological and mechanical characteristics of grapes. The clamping device is validated in regard to force closure requirements using a force spiral. On this basis, a finite element model of the grape pedicel–blade system is established, and dynamic simulations of pedicel cutting are conducted using ANSYS 2021/LS-DYNA. The simulation results indicate that when the pedicel diameter is 10 mm, the maximum shear stress is 1.515 MPa. A kinematic simulation of the clamping device is performed using ADAMS, producing a contact force curve between the end effector’s finger joints and the grape during the clamping process. The simulation results show that the peak contact force of 11 N is lower than the critical rupture force of the grape (24.79 N), satisfying the requirements for flexible, low-damage harvesting. Furthermore, to address the vulnerability of grapes, a contact-force control system is designed, employing a position–speed–torque three-loop control strategy. Pressure sensors integrated into the four clamping fingers provide real-time feedback to adjust the contact force, ensuring precise clamping control. Finally, a physical prototype of the end effector and controller is developed, and harvesting trials are conducted in a vineyard. The harvesting success rate reaches 96.7%, with an average harvesting time of 13.7 s per trial. The",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/15/12/2813/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/15/12/2813/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/drones9110741",
+  "title": "A Novel Telescopic Aerial Manipulator for Installing and Grasping the Insulator Inspection Robot on Power Lines: Design, Control, and Experiment",
+  "year": 2025,
+  "venue": "Drones",
+  "cites": 4,
+  "abstract": " Insulators on power lines require regular maintenance by operators in high-altitude hazardous environments, and the emergence of aerial manipulators provides an efficient and safe support for this scenario. In this study, a lightweight telescopic aerial manipulator system is developed, which can realize the installation and retrieval of insulator inspection robots on power lines. The aerial manipulator has three degrees of freedom, including two telescopic scissor mechanisms and one pitch rotation mechanism. Multiple types of cameras and sensors are specifically configured in the structure, and the total mass of the structure is 2.2 kg. Next, the kinematic model, dynamic model, and instantaneous contact force model of the designed aerial manipulator are derived. Then, the hybrid position/force control strategy of the aerial manipulator and the visual detection and estimation algorithm are designed to complete the operation or complete the task. Finally, the lifting external load test, grasp and installation operation test, as well as outdoor flight operation test are carried out. The test results not only quantitatively evaluate the effectiveness of the structural design and control design of the system but also verify that the aerial manipulator can complete the accurate automatic grasp and installation operation of the 3.6 kg target device in outdoor flight. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/9/11/741/pdf?version=1761309666",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/9/11/741/pdf?version=1761309666"
+  ]
+ },
+ {
+  "doi": "10.3390/electronics12163438",
+  "title": "Joint Unmanned Aerial Vehicle Location and Beamforming and Caching Optimization for Cache-Enabled Multi-Unmanned-Aerial-Vehicle Networks",
+  "year": 2023,
+  "venue": "Electronics",
+  "cites": 4,
+  "abstract": " Due to the advantages such as high flexibility, low cost and easy implementation offered by unmanned aerial vehicles (UAVs), a UAV-assisted network is regard as an appealing solution to a seamless coverage, high disaster-tolerant and on-demand wireless system. In this paper, we focus on the downlink transmission in a cache-enabled UAV-assisted wireless communication network, where UAVs cache popular content from a macro base station in advance and cooperatively transfer the content to users. We aim to minimize the average transmission latency of the system and to formulate an optimization problem that jointly optimizes the UAV location, beamforming and caching strategy. However, the formulated problem is very challenging because of its non-convexity and the highly coupled optimization variables. To solve this resulting problem efficiently, we decompose it into two subproblems, namely UAV location and beamforming optimization, and UAV caching strategy optimization. The first subproblem is an NP-hard joint optimization problem, while the second one is a linear programing problem. By adopting the first-order Taylor expansion, we propose a convex optimization algorithm based on the difference-of-convex (DC) method. Specifically, we bring out a method to apply linear approximation in the DC-based algorithm, which is particularly suitable to the problems involving complicated summations. The numerical results demonstrate that the proposed DC-based iterative optimization algorithm ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034",
+  "pdfs": [
+   "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034"
+  ]
+ },
+ {
+  "doi": "10.3923/jse.2015.392.400",
+  "title": "Dimensional Synthesis and Design of a Shoulder Joint for Fruit and Vegetable Harvesting Manipulator",
+  "year": 2015,
+  "venue": "Journal of Software Engineering",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://scialert.net/qredirect.php?doi=jse.2015.392.400&linkid=pdf",
+  "pdfs": [
+   "https://scialert.net/qredirect.php?doi=jse.2015.392.400&linkid=pdf"
+  ]
+ },
+ {
+  "doi": "10.4236/jectc.2024.133003",
+  "title": "Tea Image Recognition and Research on Structure of Tea Picking End-Effector",
+  "year": 2024,
+  "venue": "Journal of Electronics Cooling and Thermal Control",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.scirp.org/pdf/jectc2024133_11520130.pdf",
+  "pdfs": [
+   "https://www.scirp.org/pdf/jectc2024133_11520130.pdf"
+  ]
+ },
+ {
+  "doi": "10.54097/mysdej46",
+  "title": "Advancing Robotic Fruit Picking: Adaptive End-Effector Approach",
+  "year": 2024,
+  "venue": "Highlights in Science, Engineering and Technology",
+  "cites": 2,
+  "abstract": " In modern agriculture, the demand for efficient fruit picking methods is constantly increasing due to labor shortages and the need to improve productivity. Traditional fruit picking methods often rely on manual labor, which is labor-intensive, time-consuming, and prone to inconsistency. This study aims to develop a novel end effector for agricultural fruit picking robots, which improves the efficiency and accuracy of fruit picking through highly flexible and adaptive design. It can effectively handle fruits of diverse types, shapes, and hardness. By adopting a three-finger scheme and independent servo motor control, the simulated movements of human hands are realized. Shape memory alloy (SMA) and electroactive polymer (EAP) as intelligent driving materials, as well as flexible materials such as silicone, are explored to optimize the grip performance and fruit protection of the actuator. High-precision visual and tactile sensors are also integrated to support the accurate identification of fruits of different maturity. The performance of the actuator is evaluated through advanced data analysis techniques, including descriptive statistics, hypothesis testing and regression analysis. The findings suggest that the proposed design optimization measures based on data analysis results can further enhance the adaptability and efficiency of the robot in future applications, thereby addressing the challenges faced in modern agricultural practices and contributing to increased producti",
+  "oa": true,
+  "oa_url": "https://drpress.org/ojs/index.php/HSET/article/download/21765/21291",
+  "pdfs": [
+   "https://drpress.org/ojs/index.php/HSET/article/download/21765/21291"
+  ]
+ },
+ {
+  "doi": "10.33440/j.ijpaa.20200304.136",
+  "title": "Droplet distribution of Unmanned Aerial Vehicle under several spray volumes and canopy heights in the cotton canopy",
+  "year": 2018,
+  "venue": "International Journal of Precision Agricultural Aviation",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33440/j.ijpaa.20200304.136",
+  "pdfs": [
+   "https://hal.inrae.fr/hal-03524729v1/document"
+  ]
+ },
+ {
+  "doi": "10.5545/sv-jme.2017.5084",
+  "title": "Design of an Apple-Picking End Effector",
+  "year": 2018,
+  "venue": "Strojniški vestnik - Journal of Mechanical Engineering",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sv-jme.eu?ns_articles_pdf=/ns_articles/files/ojs/5084/public/5084-27724-1-PB.pdf&id=6101",
+  "pdfs": [
+   "https://www.sv-jme.eu?ns_articles_pdf=/ns_articles/files/ojs/5084/public/5084-27724-1-PB.pdf&id=6101"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151216",
+  "title": "Design and Fluid Flow Analysis of Unmanned Aerial Vehicle (UAV)",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151216",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151216"
+  ]
+ },
+ {
+  "doi": "10.1299/jsmermd.2019.1p2-n10",
+  "title": "Development of the aerial manipulator based on the multi-rotor UAV with tilt propeller mechanism",
+  "year": 2019,
+  "venue": "The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/jsmermd/2019/0/2019_1P2-N10/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/jsmermd/2019/0/2019_1P2-N10/_pdf"
+  ]
+ },
+ {
+  "doi": "10.19026/ajfst.7.1360",
+  "title": "Research on Grey Sliding Mode Control of Motor System of Fruit Harvesting Manipulator Joint",
+  "year": 2015,
+  "venue": "Advance Journal of Food Science and Technology",
+  "cites": 0,
+  "abstract": " The sliding mode control algorithm based on grey prediction theory is proposed in this study, aiming at the uncertainties in the servo system of fruit harvesting robot and the external disturbances that may affect the control quality of conventional sliding mode control algorithm. The proposed algorithm uses the grey theory ability to unknown information data to establish the grey model to the uncertainty and real-time compensate the unmodeled dynamics and the interference signal of system. Meanwhile, an improved reaching law direction is proposed to resist chattering and improve control accuracy. The simulation results show that the proposed sliding mode control algorithm effectively predicts and compensates the unmodeled dynamics and disturbances signal in the DC motor servo system of the fruit harvesting robot and improves the control precision of controller which provides the theoretical basis for the industrial application based on the grey prediction theory of sliding mode control algorithm. ",
+  "oa": true,
+  "oa_url": "https://www.maxwellsci.com/announce/AJFST/7-566-572.pdf",
+  "pdfs": [
+   "https://www.maxwellsci.com/announce/AJFST/7-566-572.pdf"
+  ]
+ },
+ {
+  "doi": "10.14416/j.appsci.2022.01.013",
+  "title": "Rice canopy height model assessment using unmanned aerial vehicle (UAV) images",
+  "year": 2022,
+  "venue": "The Journal of Applied Science",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://ph01.tci-thaijo.org/index.php/JASCI/article/download/244575/168760/892557",
+  "pdfs": [
+   "https://ph01.tci-thaijo.org/index.php/JASCI/article/download/244575/168760/892557",
+   "https://ph01.tci-thaijo.org/index.php/JASCI/article/download/244575/168760"
+  ]
+ },
+ {
+  "doi": "10.47278/journal.ijab/2026.173",
+  "title": "Unmanned Aerial Vehicle-Based Estimation of Canopy Height and Density for FirstStage Family Selection in Sugarcane Breeding",
+  "year": 2026,
+  "venue": "International Journal of Agriculture and Biosciences",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.47278/journal.ijab/2026.173",
+  "pdfs": [
+   "https://doi.org/10.47278/journal.ijab/2026.173"
+  ]
+ },
+ {
+  "doi": "10.33140/amlai.03.02.05",
+  "title": "Unmanned Aerial Vehicle Application in Mining User case in Rwanda",
+  "year": 2022,
+  "venue": "Advances in Machine Learning &amp; Artificial Intelligence",
+  "cites": 0,
+  "abstract": " Drones have piqued the interest of the mining industry, which has expressed a strong interest in the usage of UAVs/drones for regular tasks Unmanned Aerial Vehicles(UAVs)/drones, sometimes known as Micro Air Vehicles (MAVs), are mostly drones that are used for a number of commercial and military applications, including surveillance and reconnaissance. These unmanned aerial vehicles (UAVs)/drones are capable of transporting of a wide range sensors depending on the nature of their missions, including acoustic, optical, biochemical, and bio sensors. In order to improve the performance and efficiency of drones/UAV, researchers have concentrated on the design optimization of drones, which has resulted in the creation and construction of a variety of Aerial Vehicles/drones with diverse abilities and capabilities. As a consequence, previous research as well as information from firms that supply drones for the mining industry are being explored further. An investigation of the application of drone/UAVs in surface and subsurface mines is presented in this research. The usage of drones/UAVs in abandoned mines, both on the surface and below, is also discussed. It also includes a thorough discussion of the instruments or sensors that are frequently used in mining drones. In this paper/article, we address the difficulties linked with the usage of drones technologies in underground mines, as well as potential solutions to these difficulties. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33140/amlai.03.02.05",
+  "pdfs": [
+   "https://doi.org/10.33140/amlai.03.02.05"
+  ]
+ },
+ {
+  "doi": "10.1155/2024/9848450",
+  "title": "Retracted: Safety Monitoring System and Method for Unmanned Operation of Unmanned Aerial Vehicle Distribution Network Based on Learning Control Robot Technology",
+  "year": 2024,
+  "venue": "Journal of Robotics",
+  "cites": 0,
+  "abstract": " ",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2024/9848450",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/2024/9848450"
+  ]
+ },
+ {
+  "doi": "10.1016/j.compag.2022.107430",
+  "title": "Fruit pose recognition and directional orderly grasping strategies for tomato harvesting robots",
+  "year": 2022,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 99,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.biosystemseng.2024.01.009",
+  "title": "Picking patterns evaluation for cherry tomato robotic harvesting end-effector design",
+  "year": 2024,
+  "venue": "Biosystems Engineering",
+  "cites": 52,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.24385/lincoln.25145810",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1177/17298806221104906",
+  "title": "A review on structural development and recognition–localization methods for end-effector of fruit–vegetable picking robots",
+  "year": 2022,
+  "venue": "International Journal of Advanced Robotic Systems",
+  "cites": 43,
+  "abstract": " The excellent performance of fruit and vegetable picking robots is usually contributed by the reasonable structure of end-effector and recognition–localization methods with high accuracy. As a result, efforts are focused on two aspects, and diverse structures of end-effector, target recognition methods as well as their combinations are yielded continuously. A good understanding for the working principle, advantages, limitations, and the adaptability in respective fields is helpful to design picking robots. Therefore, depending on different grasping ways, separating methods, structures, materials, and driving modes, main characteristics existing in traditional schemes will be depicted firstly. According to technical routes, advantages, potential applications, and challenges, underactuated manipulators and soft manipulators representing future development are then summarized systematically. Secondly, partial recognition and localization methods are also demonstrated. Specifically, current recognition manners adopting the single-feature, multi-feature fusion and deep learning are explained in view of their advantages, limitations, and successful instances. In the field of 3D localization, active vision based on the structured light, laser scanning, time of flight, and radar is reflected through the respective applications. Also, another 3D localization method called passive vision is also evaluated by advantages, limitations, the degree of automation, reconstruction effects, an",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1177/17298806221104906",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/aea.32.10701",
+  "title": "Fault-Tolerant Design of a Limited Universal Fruit-Picking End-Effector Basedon Vision-Positioning Error",
+  "year": 2016,
+  "venue": "Applied Engineering in Agriculture",
+  "cites": 34,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2023.108225",
+  "title": "Fruit detachment force of multiple varieties kiwifruit with different fruit-stem angles for designing universal robotic picking end-effector",
+  "year": 2023,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 32,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2025.110349",
+  "title": "Research status of apple picking robotic arm picking strategy and end-effector",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 25,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture15101018",
+  "title": "Grasping Force Optimization and DDPG Impedance Control for Apple Picking Robot End-Effector",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 25,
+  "abstract": " To minimize mechanical damage caused by an apple picking robot end-effector during the apple grasping process, and on the basis of optimizing the minimum stable grasping force of apple, a variable impedance control strategy based on a reinforcement learning deep deterministic policy gradient (DDPG) algorithm is proposed to achieve compliant grasping control for apples. Firstly, according to the apple contact force model, the gradient flow algorithm is adopted to optimize grasping force in terms of the friction cone, force balancing condition, and stability assessment index and to obtain a minimum stable grasping force for apples. Secondly, based on the analysis of the influence of impedance parameters on the control system, a variable impedance control based on the DDPG algorithm is designed, with the reward function adopted so as to improve the control performance. Then, the improved control strategy is used to train the optimized impedance control. Finally, simulation and experimental results indicate that the proposed variable impedance control outperforms the traditional impedance control by reducing the peak grasping force from 4.49 N to 4.18 N while achieving a 0.6 s faster adjustment time and a 0.24 N narrower grasping force fluctuation range. The improved impedance control successfully tracks desired grasping forces for apples of varying sizes and significantly reduces mechanical damage during apple harvesting. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture15101018",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2022.100153",
+  "title": "Unmanned aerial vehicle based tree canopy characteristics measurement for precision spray applications",
+  "year": 2023,
+  "venue": "Smart Agricultural Technology",
+  "cites": 23,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2022.100153",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/juvs-2016-0018",
+  "title": "Aerial and underwater sound of unmanned aerial vehicles (UAV, drones)",
+  "year": 2017,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 19,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.isatra.2021.07.038",
+  "title": "Gliding grasping analysis and hybrid force/position control for unmanned aerial manipulator system",
+  "year": 2022,
+  "venue": "ISA Transactions",
+  "cites": 18,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1177/17298806231213442",
+  "title": "Design, simulation, and experiment for the end effector of a spherical fruit picking robot",
+  "year": 2023,
+  "venue": "International Journal of Advanced Robotic Systems",
+  "cites": 16,
+  "abstract": " The end effector characterizing a flipping–cutting way is designed firstly for picking spherical fruits with a good universality, which is mainly composed of three parts such as a clamping mechanism, a flipping mechanism, and a cutting mechanism. Subsequently, the kinematics simulation for the clamping mechanism, flipping mechanism, and cutting mechanism will be implemented by mathematical models and the ADAMS software, and results reflected through them are consistent with each other, thus presenting the feasibility of the structural scheme and two models. On the basis of scheme and results of models, the sample of the end effector is manufactured. Finally, picking experiments in a lab will be also conducted in view of diverse indexes, such as the successful grabbing action, flipping–cutting action, flipping–breaking action, average fruit picking time, success rate, and damage rate. It is drawn from experimental results that the success rate of grabbing is 100%, and a success rate for picking is over 80%. An average picking time is about 9.6s, and very few fruits are damaged. Therefore, such a scheme is feasible, further presenting a good reference for designing the entire robot in a field of picking diverse spherical fruits. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1177/17298806231213442",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s12555-021-0614-y",
+  "title": "Model-free Controls of Manipulator Quadrotor UAV Under Grasping Operation and Environmental Disturbance",
+  "year": 2022,
+  "venue": "International Journal of Control, Automation and Systems",
+  "cites": 15,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/drones6120380",
+  "title": "Lightweight Multipurpose Three-Arm Aerial Manipulator Systems for UAV Adaptive Leveling after Landing and Overhead Docking",
+  "year": 2022,
+  "venue": "Drones",
+  "cites": 14,
+  "abstract": " In aerial manipulation, the position and size of a manipulator attached to an aerial robot defines its workspace relative to the robot. However, the working region of a multipurpose robot is determined by its task and is not always predictable prior to deployment. In this paper, the development of a multipurpose manipulator design for a three-armed UAV with a large workspace around its airframe is proposed. The manipulator is designed to be lightweight and slim in order to not disrupt the UAV during in-flight manipulator movements. In the experiments, we demonstrate various advanced and critical tasks required of an aerial robot when deployed in a remote environment, focusing on the landing and docking tasks, which is accomplished using a single manipulator system. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/drones6120380",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/aea.13405",
+  "title": "Design and Test of a Pineapple Picking End-effector",
+  "year": 2019,
+  "venue": "Applied Engineering in Agriculture",
+  "cites": 13,
+  "abstract": " Abstract.   In eastern China, pineapple harvesting is a complicated and sometimes dangerous task, and an effective method to harvest pineapples instead of picking them manually has not been developed. In this article, a pineapple picking end-effector based on the physical properties of pineapples (static friction characteristics and compressive properties) was designed. The fingers of the end-effector were used to capture a pineapple in the form of step-by-step movement to help reduce fruit damage and plant damage during picking. The indexes of the evaluation of the pineapple picking performance (fruit damage rate, plant damage rate, fruit fall rate and average picking time) were established, and the picking test was conducted at a pineapple plantation. The temperature effect was analyzed in the morning (19°C) and at noon (35°C). The temperature had no significant effect on the picking performance. The picking performance test showed that the size of the fruit might be the main cause of fruit damage. Throughout the picking test, the fruit damage rate was 5%, the plant damage rate was 0%, the fruit fall rate was 1.7%, and the average picking time of each fruit was 14.9 s. Keywords: Pineapple, Physical properties, End-effector, Low damage picking. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2023.3245399",
+  "title": "Aerial Shooting Manipulator for Distant Grasping",
+  "year": 2023,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 10,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/ja.14974",
+  "title": "Green Fruit Removal Dynamics for Development of Robotic Green Fruit Thinning End-Effector",
+  "year": 2022,
+  "venue": "Journal of the ASABE",
+  "cites": 10,
+  "abstract": "  Highlights      Pulling and stem-cutting methods were used for measuring the green fruit removal dynamics.    A stem-cutting end-effector prototype was designed, developed, and tested for green fruit removal.    No significant correlation was found between the fruit or stem size and the force required for fruit removal.    The success rate of the stem-cutting end-effector prototype for all experiments was over 90%.      Abstract.  Green fruit thinning is one of the most important operations in apple production for obtaining high-quality fruit. Manual thinning is time-intensive, making it impractical for large orchards. Some alternative methods, such as chemical and mechanical thinning, have greatly improved work efficiency, but both methods have drawbacks due to non-selective targeting. Robotic green fruit thinning can potentially be as selective as manual thinning. This study developed an effective end-effector for robotic green fruit thinning. Prior to designing the end-effector, a series of fruit removal dynamics tests were conducted to determine the forces required for robotic thinning using pulling or stem-cutting methods on three different apple cultivars. The overall mean forces for pulling detachment were 24.78 ±0.48 N and 19.91 ±0.55 N when detaching stem from the fruit-end and the spur-end, respectively. The average force required for stem-cutting was 33.6 ±8.0 N among the three cultivars. No significant differences were found between the fruit or stem dimensions ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s12204-019-2081-7",
+  "title": "Hierarchy-Based Adaptive Generalized Predictive Control for Aerial Grasping of a Quadrotor Manipulator",
+  "year": 2019,
+  "venue": "Journal of Shanghai Jiaotong University (Science)",
+  "cites": 9,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2023.108344",
+  "title": "Eagle-inspired manipulator with adaptive grasping and collapsible mechanism and modular DOF for UAV operations",
+  "year": 2023,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 8,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.4463419",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1002/rob.22184",
+  "title": "Robotic date fruit harvesting using machine vision and a 5‐DOF manipulator",
+  "year": 2023,
+  "venue": "Journal of Field Robotics",
+  "cites": 7,
+  "abstract": " Abstract \n                   Date fruits can be found at the highest point of the palm tree, so harvesting can be a dangerous task for humans. In this study, a robotic arm is presented to harvest date fruits. A manipulator, traveling on a U‐shaped rail with four prismatic joints and one revolute joint, was designed and constructed to approach the fruits efficiently. The end‐effector of the manipulator was an electric chainsaw capable of cutting the date bunch. Two cameras were located on the manipulator in perpendicular directions to capture images, which were then transmitted to a decision‐making unit to control the speed of the manipulator links. The decision‐making unit included three fuzzy inference systems that used the location data of the fruit bunch stems and the area of tree leaves in the images to determine the speed of electromotors of the trolley, horizontal link, and vertical link. An artificial palm tree with dimensions similar to a real palm tree was constructed to evaluate the performance of the robot. The performance of the robot was evaluated in various lighting conditions. The results showed that the introduced image processing algorithm could adequately detect the stems of the date bunches with accuracy, precision, and recall of 0.88, 0.92, and 0.96, respectively, in suitable lighting, that is, when there was sufficient natural lighting. Moreover, the experimental results revealed that the accuracy of the control system in cutting the stems was 87%, with ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture15030295",
+  "title": "Canopy Segmentation of Overlapping Fruit Trees Based on Unmanned Aerial Vehicle LiDAR",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 6,
+  "abstract": " Utilizing LiDAR sensors mounted on unmanned aerial vehicles (UAVs) to acquire three-dimensional data of fruit orchards and extract precise information about individual trees can greatly facilitate unmanned management. To address the issue of low accuracy in traditional watershed segmentation methods based on canopy height models, this paper proposes an enhanced method to extract individual tree crowns in fruit orchards, enabling the improved detection of overlapping crown features. Firstly, a distribution curve of single-row or single-column treetops is fitted based on the detected treetops using variable window size. Subsequently, a cubic spatial region extending infinitely along the Z-axis is generated with equal width around this curve, and all crown points falling within this region are extracted and then projected onto the central plane. The projecting contour of the crowns on the plane is then fitted using Gaussian functions. Treetops are detected by identifying peak points on the curve fitted by Gaussian functions. Finally, the watershed algorithm is applied to segment fruit tree crowns. The results demonstrate that in citrus orchards with pronounced crown overlap, this novel method significantly reduces the number of undetected trees with a recall of 97.04%, and the F1 score representing the detection accuracy for fruit trees reaches 98.01%. Comparisons between the traditional method and the Gaussian fitting–watershed fusion algorithm across orchards exhibiting varyi",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture15030295",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101007",
+  "title": "Fruit grasping evaluation based on a humanoid underactuated manipulator and an adaptive grasping algorithm",
+  "year": 2025,
+  "venue": "Smart Agricultural Technology",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101007",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s42401-023-00264-z",
+  "title": "Finite state machine and ultrasonic ranging-based approach for automatic grasping by aerial manipulator",
+  "year": 2024,
+  "venue": "Aerospace Systems",
+  "cites": 2,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2174/1872212118666230519105338",
+  "title": "Current Status of Patent Research on Picking End Effector",
+  "year": 2024,
+  "venue": "Recent Patents on Engineering",
+  "cites": 2,
+  "abstract": " \n Background: \n Fruit and vegetable picking, as the most important part of fruit and vegetable\nproduction, is a labor-intensive industry. Fruit and vegetable picking robots can effectively improve\nthe efficiency of picking and reduce labor requirements. As the most important part of the\npicking robot, the picking end-effector effectively plays a key role in improving the picking efficiency\nand ensuring the wholeness of the fruit. Therefore, the development trend of picking end effectors\nhas received more and more attention. \n \n \n Objective: \n The study aimed to solve the problems of high labor consumption and low picking efficiency\nof manual picking; thus, the grasping method of the picking end effector has been continuously\nimproved. \n \n \n Methods: \n This article has presented various representative patents related to the picking end effector,\nsuch as the suction end effector, multi-finger end effector, and bionic end effector. \n \n \n Results: \n Through the investigation of a large number of picking end effector patents, the current\nproblems, such as low accuracy and large clamping damage, are summarized and analyzed. In addition,\nthe future trends of fruit and vegetable picking end effectors are discussed. \n \n \n Conclusion: \n The optimization of the picking end effector is conducive to reducing manual labor and\nimproving the picking rate of fruits and vegetables. More relevant patents will be invented in the\nfuture. \n ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3901/jme.2023.23.076",
+  "title": "Nonsingular Terminal Sliding Mode Adaptive Control for Unmanned Aerial Manipulator in Gliding Grasping",
+  "year": 2023,
+  "venue": "Journal of Mechanical Engineering",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "http://dx.doi.org/10.3901/jme.2023.23.076",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/tro.2026.3677011",
+  "title": "From Hitch to Lift: Autonomous Cable Interlacing by Multi-UAV Teams for Aerial Grasping and Transportation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Robotics",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2026.102343",
+  "title": "Development and performance evaluation of orchard tethered flexible pear fruit picking UAV system",
+  "year": 2026,
+  "venue": "Smart Agricultural Technology",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2026.102343",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18535/ijecs/v5i6.05",
+  "title": "Unmanned Aerial Vehicle (DRONE)",
+  "year": 2016,
+  "venue": "International Journal Of Engineering And Computer Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.ast.2026.113707",
+  "title": "Flight control of aerial manipulator for target grasping with unknown mass via amRBF-asLPV",
+  "year": 2027,
+  "venue": "Aerospace Science and Technology",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2174/187221211808240522124234",
+  "title": "Corrigendum to: Current Status of Patent Research on Picking End Effector",
+  "year": 2024,
+  "venue": "Recent Patents on Engineering",
+  "cites": 0,
+  "abstract": " \n \n An error appeared in the citation of Tables 2 and 3 in the manuscript titled “Current Status of Patent Research on Picking\nEnd Effector”, 2024; 18(6): e190523217074 [1].\n&lt;p&gt;\nOriginal:\n&lt;p&gt;\nLi [69] developed a self-triggering apple picking and collecting machine, which consists of five parts: a selftriggering gripper, a\ntelescopic adjustment device, a rotary turntable, a collecting device, and a floor car. The gripper part innovatively adopts a selftriggering\ngripper design. The invention solves the problem of low apple-picking efficiency and causes less damage to apples.\n&lt;p&gt;\nWang et al. [78] invented an end effector suitable for gripping spherical fruits. The fingers of the bionic human form an effective\ngripping space through the upper gripping finger, the lower gripping finger, and the auxiliary gripping finger, providing\nreliable gripping performance. This leads to the avoidance of mechanical damage to the fruit. This device has been found to\nimprove fruit sorting efficiency and reduce labor, but its applicability is not wide enough.\n&lt;p&gt;\nCorrected:\n&lt;p&gt;\nLi [69] developed a self-triggering apple picking and collecting machine, which consists of five parts: a selftriggering gripper, a\ntelescopic adjustment device, a rotary turntable, a collecting device, and a floor car. The gripper part innovatively adopts a selftriggering\ngripper design. The invention solves the problem of low apple-picking efficiency and causes less damage to apples\n(Table",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3901/jme.260090",
+  "title": "Optimal Design and Experiment of Picking End-effector for Spheroid Fruits Based on Stable Grasping",
+  "year": 2026,
+  "venue": "Journal of Mechanical Engineering",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3901/jme.260090",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2026.102381",
+  "title": "Telescopic humanoid twist-pull apple picking end-effector",
+  "year": 2026,
+  "venue": "Smart Agricultural Technology",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2026.102381",
+  "pdfs": []
+ },
+ {
+  "doi": "10.15302/j-fase-2025643",
+  "title": "Design and performance evaluation of a rigid-flexible coupling end-effector for tomato picking robots",
+  "year": 2025,
+  "venue": "Frontiers of Agricultural Science and Engineering",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.15302/j-fase-2025643",
+  "pdfs": []
+ },
+ {
+  "doi": "10.21884/ijmter.2017.4120.y54mr",
+  "title": "An Overview On Unmanned Aerial Vehicle",
+  "year": 2017,
+  "venue": "International Journal of Modern Trends in Engineering &amp; Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21884/ijmter.2017.4120.y54mr",
+  "pdfs": []
+ }
+]

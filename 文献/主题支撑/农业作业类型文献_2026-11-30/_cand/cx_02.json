@@ -1,0 +1,919 @@
+[
+ {
+  "doi": "10.1109/twc.2016.2531652",
+  "title": "Unmanned Aerial Vehicle With Underlaid Device-to-Device Communications: Performance and Tradeoffs",
+  "year": 2016,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "cites": 1124,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/1509.01187",
+  "pdfs": [
+   "https://arxiv.org/pdf/1509.01187"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2018-0022",
+  "title": "Wildfire early warning system based on wireless sensors and unmanned aerial vehicle",
+  "year": 2019,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 17,
+  "abstract": "  Wildfires erupt annually around the world causing serious loss of life and property damage. Despite the rapid progress of science and technology, there are no effective means to forecast wildfires. Various wildfire monitoring systems are deployed in different countries, most depend on photos or videos to identify features of wildfire after the first outbreak, while the delay of confirmation varies with technology. An autonomous forest wildfire early warning system is presented in this paper, which employs a state-of-the-art unmanned aerial vehicle (UAV) to fly around a forest regularly according to established routes and strict procedures, to collect environmental data from sensors installed on trees, to monitor and predict wildfire, then provide early warning before eruption if a danger emerges. Bluetooth Low Energy (BLE) is employed to exchange data between UAV and the host of sensors. The collected monitoring data, such as temperature and humidity, is effective to reflect the real condition of the forest, which could result in early warning of wildfires. The application of this system in the environment will enhance the ability of wildfire prediction for the community.  ",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/3560141e-6389-4524-ad0b-6199e61c9164/download"
+  ]
+ },
+ {
+  "doi": "10.1371/journal.pone.0207211",
+  "title": "Controlling fluid flow to improve cell seeding uniformity",
+  "year": 2018,
+  "venue": "PLOS ONE",
+  "cites": 16,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://storage.googleapis.com/plos-corpus-prod/10.1371/journal.pone.0207211/1/pone.0207211.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=wombat-sa%40plos-prod.iam.gserviceaccount.com%2F20210222%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20210222T094215Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&X-Goog-Signature=8df2b283bbe16c586948551fb1c25d66e6c861b8f08e1b278f6d3102b3e5310b33e9b68182f6df550066b542d87c4e27e66b9640e11f52778f40917e6eefef56b633c8edf220f4d8d6624036453e5fcfd4fd3692f3e4a4486a6f93c9f5fe6da2a32d8207e413b17a09a0fb89c00d25bcd1fbee3e04da51be3989a45f195657dd1f14660a35de80ec3ba1178757f7c2d121dd82326d66204266b8080c94bd1f574fd8bfedc2487cabe0d0673e844729133007753ba778dcccf256eab56dcff1591818620fb2a14f66d9ab2d730d687b4421928f74363ec0b1c7dfe7587f4e54e89327096a2f8c6ca51ae79e27e16eef993709bbe9d38ad19a2aafa95df42d1f23",
+  "pdfs": [
+   "https://storage.googleapis.com/plos-corpus-prod/10.1371/journal.pone.0207211/1/pone.0207211.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=wombat-sa%40plos-prod.iam.gserviceaccount.com%2F20210222%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20210222T094215Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&X-Goog-Signature=8df2b283bbe16c586948551fb1c25d66e6c861b8f08e1b278f6d3102b3e5310b33e9b68182f6df550066b542d87c4e27e66b9640e11f52778f40917e6eefef56b633c8edf220f4d8d6624036453e5fcfd4fd3692f3e4a4486a6f93c9f5fe6da2a32d8207e413b17a09a0fb89c00d25bcd1fbee3e04da51be3989a45f195657dd1f14660a35de80ec3ba1178757f7c2d121dd82326d66204266b8080c94bd1f574fd8bfedc2487cabe0d0673e844729133007753ba778dcccf256eab56dcff1591818620fb2a14f66d9ab2d730d687b4421928f74363ec0b1c7dfe7587f4e54e89327096a2f8c6ca51ae79e27e16eef993709bbe9d38ad19a2aafa95df42d1f23",
+   "https://www.biorxiv.org/content/biorxiv/early/2018/04/12/299966.full.pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.rsci.2022.05.001",
+  "title": "Feasibility of Improving Unmanned Aerial Vehicle-Based Seeding Efficiency by Using Rice Varieties with Low Seed Weight",
+  "year": 2022,
+  "venue": "Rice Science",
+  "cites": 13,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1672630822000361/pdf",
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S1672630822000361/pdf"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151540",
+  "title": "Multi-Rotors: A Revolution In Unmanned Aerial Vehicle",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 13,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151540",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151540"
+  ]
+ },
+ {
+  "doi": "10.3390/s22093413",
+  "title": "Unmanned Aerial Vehicle for Laser Based Biomedical Sensor Development and Examination of Device Trajectory",
+  "year": 2022,
+  "venue": "Sensors",
+  "cites": 13,
+  "abstract": " Controller design and signal processing for the control of air-vehicles have gained extreme importance while interacting with humans to form a brain–computer interface. This is because fewer commands need to be mapped into multiple controls. For our anticipated biomedical sensor for breath analysis, it is mandatory to provide medication to the patients on an urgent basis. To address this increasingly tense situation in terms of emergencies, we plan to design an unmanned vehicle that can aid spontaneously to monitor the person’s health, and help the physician spontaneously during the rescue mission. Simultaneously, that must be done in such a computationally efficient algorithm that the minimum amount of energy resources are consumed. For this purpose, we resort to an unmanned logistic air-vehicle which flies from the medical centre to the affected person. After obtaining restricted permission from the regional administration, numerous challenges are identified for this design. The device is able to lift a weight of 2 kg successfully which is required for most emergency medications, while choosing the smallest distance to the destination with the GPS. By recording the movement of the vehicle in numerous directions, the results deviate to a maximum of 2% from theoretical investigations. In this way, our biomedical sensor provides critical information to the physician, who is able to provide medication to the patient urgently. On account of reasonable supply of medicines to the",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/22/9/3413/pdf?version=1651227400",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/22/9/3413/pdf?version=1651227400"
+  ]
+ },
+ {
+  "doi": "10.3390/biomimetics9070403",
+  "title": "Aerodynamic Investigation on a Coaxial-Rotors Unmanned Aerial Vehicle of Bionic Chinese Parasol Seed",
+  "year": 2024,
+  "venue": "Biomimetics",
+  "cites": 7,
+  "abstract": " Aerodynamic investigation of a bionic coaxial-rotors unmanned aerial vehicle (UAV) is performed. According to Chinese parasol seed features and flight requirements, the bionic conceptual design of a coaxial-rotors UAV is described. A solution procedure for the numerical simulation method, based on a multi-reference frame (MRF) model, is expressed, and a verification study is presented using the typical case. The aerodynamic design is conducted for airfoil, blade, and coaxial-rotors interference. The aerodynamic performance of the coaxial rotors is investigated by numerical simulation analysis. The rotor/motor integrated experiment verification is conducted to assess the performance of the coaxial-rotors UAV. The results indicate that the UAV has excellent aerodynamic performance and bionic configuration, allowing it to adapt to task requirements. The bionic UAV has a good cruise power load reach of 8.36 kg/kw, and the cruise flying thrust force is not less than 78 N at coaxial-rotor and rotor-balloon distance ratios of 0.39 and 1.12, respectively. It has the “blocks stability phenomenon” formed by the rotor downwash speed decreases and the balloon’s additional negative pressure. The present method and the bionic configuration provide a feasible design and analysis strategy for coaxial-rotors UAVs. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/biomimetics9070403",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11274944/pdf/"
+  ]
+ },
+ {
+  "doi": "10.3390/drones8040122",
+  "title": "Energy-Efficient Device-to-Device Communications for Green Internet of Things Using Unmanned Aerial Vehicle-Mounted Intelligent Reflecting Surface",
+  "year": 2024,
+  "venue": "Drones",
+  "cites": 7,
+  "abstract": " The Internet of Things (IoT) serves as a crucial element in interconnecting diverse devices within the realm of smart technology. However, the energy consumption of IoT technology has become a notable challenge and an area of interest for researchers. With the aim of achieving an IoT with low power consumption, green IoT has been introduced. The use of unmanned aerial vehicles (UAVs) represents a highly innovative approach for creating a sustainable green IoT network. UAVs offer advantages in terms of flexibility, mobility, and cost. Moreover, device-to-device (D2D) communication is essential in emergency communications, due to its ability to support direct communication between devices. The intelligent reflecting surface (IRS) is also a hopeful technology which reconstructs the radio propagation environment and provides a possible solution to reduce co-channel interference resulting from spectrum sharing for D2D communications. The investigation in this paper hence focuses on energy-efficient UAV-IRS-assisted D2D communications for green IoT. In particular, a problem of optimization aimed at maximizing the system’s average energy efficiency (EE) is formulated, firstly, by simultaneously optimizing the power coefficients of all D2D transmitters, the UAV’s trajectory, and the base station (BS)’s active beamforming, along with the IRS’s phase shifts. Second, to address the problem, we develop a multi-agent twin delayed deep deterministic policy gradient (MATD3)-based scheme to",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/8/4/122/pdf?version=1711462695",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/8/4/122/pdf?version=1711462695"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture12091439",
+  "title": "Adoption of Direct Seeding, Yield and Fertilizer Use in Rice Production: Empirical Evidence from China",
+  "year": 2022,
+  "venue": "Agriculture",
+  "cites": 6,
+  "abstract": " Direct seeding has been widely adopted in rice production due to its advantages of water- and labor-saving characteristics in China and other countries. This study aims to examine the effects of farmers’ adoption of direct seeding on the yield and fertilizer use in rice production in China. Using survey data of 1002 rice farmers in the Yangtze River Basin in China, the endogenous switching regression model is used to address the self-selectivity bias from both observed and unobserved heterogeneity. The results show that about 79% of surveyed farmers adopted direct seeding in rice production. After addressing the self-selectivity bias, the adoption of direct seeding increased rice yield among the adopters by 3.65%, and would have increased rice yield among the non-adopters by 1.54% if direct seeding had been adopted. In addition to its positive effect on rice yield, however, the adoption of direct seeding was also found to increase fertilizer use among the adopters by 19.84%, and would have increased fertilizer use among the non-adopters by 37.75% if direct seeding had been adopted. Moreover, farmers’ adoption of direct seeding exerted heterogeneous effects on rice yield and fertilizer use in terms of farm size and location. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/12/9/1439/pdf?version=1662893399",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/12/9/1439/pdf?version=1662893399"
+  ]
+ },
+ {
+  "doi": "10.1186/s13717-021-00287-4",
+  "title": "Influence of microbial priming and seeding depth on germination and growth of native wildflowers",
+  "year": 2021,
+  "venue": "Ecological Processes",
+  "cites": 6,
+  "abstract": " Abstract   Background  Using native wildflowers for restoring marginal lands has gained considerable popularity. Establishment of wildflowers can be challenging due to several environmental factors. Restoring the microbial community in degraded habitats can potentially result in the native plant performance and habitat restoration. This study was conducted to investigate the impact of native soil microbes and seeding depth on germination of south Texas native wildflowers. Two wildflower species, Ratibida columnifera (Nutt.) (Mexican Hat) and Verbesina encelioides (Cav.) (cowpen daisy), were treated with microbial wash extracted from native soils, and germination rate was recorded for 14-day period. We further analyzed the growth, biomass allocation, and root colonization by mycorrhizal fungi in these two plants growing them in a plant growth chamber for 6 weeks. To determine the impact of seeding depth, we planted the seeds of the two plant species at 2-cm, 6-cm, and 12-cm depth and monitored germination and plant growth.    Results  The two species responded differently to the seeding depth and microbial wash treatments. Microbial wash treatment resulted in higher germination rate in R. columnifera compared to control, while it did not have any impact on V. encelioides seed germination. While microbial treatment did not influence the total biomass, it had a significant impact on the biomass allocation in both the plant species. R. columnifera seeds germinated at both 2-cm a",
+  "oa": true,
+  "oa_url": "https://ecologicalprocesses.springeropen.com/counter/pdf/10.1186/s13717-021-00287-4",
+  "pdfs": [
+   "https://ecologicalprocesses.springeropen.com/counter/pdf/10.1186/s13717-021-00287-4"
+  ]
+ },
+ {
+  "doi": "10.1139/juvs-2017-0029",
+  "title": "Measuring low-altitude wind gusts using the unmanned aerial vehicle GustAV",
+  "year": 2018,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 5,
+  "abstract": "  A small unmanned aerial vehicle (SUAV) was developed with the specific objective to explore atmospheric wind gusts at low altitudes below 500 m. These gusts have significant impact on the flight characteristics and performance of SUAVs. The SUAV carried an advanced air-data system that includes a five-hole probe, which was adapted for this specific application. In several flight tests the entire test system was qualified and gust data were recorded. The subsequent experimentally derived gust data were post-processed and compared with turbulence spectra of the MIL-HDBK-1797 von Kármán turbulence model. On the day of the flight test, the experimental results did not fully match the prediction of the von Kármán model. Meanwhile, the wind measuring apparatus were proven to be able to measure gust during flight. Therefore, a broader sampling will be required to generalize the gust measurements and be compared with the existing models.  ",
+  "oa": true,
+  "oa_url": "https://utoronto.scholaris.ca/bitstreams/5af8ce7a-e0e6-4618-bdaf-728ca50eeef6/download",
+  "pdfs": [
+   "https://utoronto.scholaris.ca/bitstreams/5af8ce7a-e0e6-4618-bdaf-728ca50eeef6/download"
+  ]
+ },
+ {
+  "doi": "10.3390/electronics12163438",
+  "title": "Joint Unmanned Aerial Vehicle Location and Beamforming and Caching Optimization for Cache-Enabled Multi-Unmanned-Aerial-Vehicle Networks",
+  "year": 2023,
+  "venue": "Electronics",
+  "cites": 4,
+  "abstract": " Due to the advantages such as high flexibility, low cost and easy implementation offered by unmanned aerial vehicles (UAVs), a UAV-assisted network is regard as an appealing solution to a seamless coverage, high disaster-tolerant and on-demand wireless system. In this paper, we focus on the downlink transmission in a cache-enabled UAV-assisted wireless communication network, where UAVs cache popular content from a macro base station in advance and cooperatively transfer the content to users. We aim to minimize the average transmission latency of the system and to formulate an optimization problem that jointly optimizes the UAV location, beamforming and caching strategy. However, the formulated problem is very challenging because of its non-convexity and the highly coupled optimization variables. To solve this resulting problem efficiently, we decompose it into two subproblems, namely UAV location and beamforming optimization, and UAV caching strategy optimization. The first subproblem is an NP-hard joint optimization problem, while the second one is a linear programing problem. By adopting the first-order Taylor expansion, we propose a convex optimization algorithm based on the difference-of-convex (DC) method. Specifically, we bring out a method to apply linear approximation in the DC-based algorithm, which is particularly suitable to the problems involving complicated summations. The numerical results demonstrate that the proposed DC-based iterative optimization algorithm ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034",
+  "pdfs": [
+   "https://www.mdpi.com/2079-9292/12/16/3438/pdf?version=1692010034"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture16050584",
+  "title": "An UAV Direct Seeding Device for Rice Based on EDEM",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 3,
+  "abstract": " UAV-based rice direct seeding offers high operational efficiency and reduced labor demand, yet seed distribution uniformity remains a major limitation for centrifugal spreading devices. This study aims to design and optimize a novel centrifugal drone rice direct seeding device to improve seed lateral distribution uniformity. In this study, a centrifugal drone rice direct seeding device was developed with a concave perforated disc and double-arc seed-pushing blades to regulate seed motion and improve lateral distribution uniformity. Discrete element method (DEM) simulations were conducted to examine the effects of disc tilt angle, blade type, and blade number. Single-factor and response-surface simulation results identified an optimal parameter combination of a 29.0° disc tilt angle, double-arc blades with a 110° arc angle, and six blades. Based on these results, the disc structure was further refined, and the simulated lateral coefficient of variation (CV) of seed distribution reached 18.22%. Bench tests yielded a minimum CV of 16.34%, an average CV of 19.36%, and a total discharge coefficient of variation of 0.276%, which agrees with the simulation outcomes and supports the validity of the DEM model. Overall, the proposed device demonstrates improved seeding uniformity and meets agronomic requirements for rice cultivation, offering farmers a high-efficiency planting solution and providing UAV manufacturers with a validated double-arc disc design for equipment optimization. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/16/5/584/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/16/5/584/pdf"
+  ]
+ },
+ {
+  "doi": "10.25103/jestr.165.16",
+  "title": "Design and Experimental Analysis of Drone Rice Direct Seeding Device",
+  "year": 2023,
+  "venue": "Journal of Engineering Science and Technology Review",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.25103/jestr.165.16",
+  "pdfs": [
+   "https://doi.org/10.25103/jestr.165.16"
+  ]
+ },
+ {
+  "doi": "10.9734/ijecc/2023/v13i92444",
+  "title": "Unmanned Aerial Vehicle Direct Seeding Versus Ground Seeding Mechanization Services in Smallholder Farming Systems of North West IGP on Energy Use Efficiency and Quality of Rice Culture: A Review",
+  "year": 2023,
+  "venue": "International Journal of Environment and Climate Change",
+  "cites": 3,
+  "abstract": " Various sectors use AI technologies to increase output and productivity. AI in agriculture also enables farmers to boost productivity while minimizing harmful environmental effects. AI is transforming the food-processing industry, where agricultural emissions have dropped by 20%. Mechanization is once again one of the top development policy targets for changing the smallholder agricultural system in the north west IGP. To support public investment or company development programs, however, previous and ongoing efforts frequently suffer from a lack of scientific data on end-user effective demand for various sorts of mechanical improvements. Rice production involves intricate agronomic procedures. Seeding, fertilizing, and pesticide application are labour- and time-intensive tasks that have low automation efficiency. Currently, a lot of research focuses on the single UAV operation on rice, but there aren't many applications that cover the entire process of sowing, fertilizing, and applying pesticides. Based on the intelligent operating platform, a mUAV was created to oversee the planting of rice. This aircraft accomplished three tasks on the same flight platform: seeding, fertilizer application, and pesticide application. Machine design was carried out using simulations of CFD. The cultivation patterns of mechanical rice direct seeder, mechanical rice transplanter, and mUAV seeding were compared to perform a comparative evaluation of the entire process. With improved rice autom",
+  "oa": true,
+  "oa_url": "https://journalijecc.com/index.php/IJECC/article/view/2444/4825",
+  "pdfs": [
+   "https://journalijecc.com/index.php/IJECC/article/view/2444/4825"
+  ]
+ },
+ {
+  "doi": "10.24036/spektrumpls.v9i3.113734",
+  "title": "The Effect of Extension Through the Pilot Method of Seeding Rice Seeds Using Youtube Media on Increasing Farmers' Skills in Seeding Rice Seeds",
+  "year": 2021,
+  "venue": "SPEKTRUM: Jurnal Pendidikan Luar Sekolah (PLS)",
+  "cites": 3,
+  "abstract": " Extension is the dissemination of information to farmers and is a non-formal education so that farmers recognize a farm and can solve problems properly and correctly. Extension techniques are important to be reached by every extension so that the counseling carried out can be accepted and reached by the learning community. This study was conducted to determine the effect of counseling on sowing rice seeds with a pilot method using YouTube media on improving farmers' skills in sowing rice seeds in the Buik Caliak Indah farmer group. The type of research applied is quantitative research. While the method used is the experimental method. The experimental design applied by Pre Experimental Design in the form of using one group Pre Test-Post Test. The instrument that the researcher used in this study was a test of the Pre Test-Post Test section. The data analysis technique in this research is hypothesis testing using the t-test formula. The population is group members who are in the Bukik Caliak Indah Nagari Campago Farmer Group, District V Koto Kampung Dalam, Padang Pariaman Regency, collecting 40 people while the sample is 50% of the population. Based on the results of the Pre Test study the average value of knowledge was 52.25, after the Post Test 92.75. While the average value of Pre Test skills was 53.0, after Post Test was 87.5 and there was a significant effect between counseling through the pilot method of using YouTube media to increase farmers' skills in sowing rice see",
+  "oa": true,
+  "oa_url": "https://ejournal.unp.ac.id/index.php/pnfi/article/download/113734/105485",
+  "pdfs": [
+   "https://ejournal.unp.ac.id/index.php/pnfi/article/download/113734/105485"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15161788",
+  "title": "Design and Performance Testing of a Multi-Variety Forage Grass Mixed-Sowing Seed Metering Device",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 2,
+  "abstract": " Traditional fluted roller seed metering devices exhibit unstable seeding rates during forage seed mixed sowing. To address this issue, a new seed metering device was designed based on the agronomic requirements of forage seed mixing and the structural characteristics of fluted roller mechanisms. The discrete element method (DEM) was employed to numerically simulate the movement of particles within the seed metering device. Single-factor experiments identified optimal parameter ranges for the seed metering device: a metering shaft speed of 10–20 r/min, a seed inlet width of 8–24 mm, and a seed outlet height of 10–20 mm. A response surface methodology (RSM) experiment was then designed using Design-Expert 13 software. The results yielded optimal operating parameters: a metering shaft speed of 18.9 r/min, a seed inlet width of 9.3 mm, and a seed outlet height of 14.4 mm. The field experiment validated the seeding performance with the optimal parameter combination. The coefficient of variation (CV) for the first-class seed (CV1) was 4.16%, and for the second-class seed (CV2) it was 2.98%, both of which met the requirements for mixed sowing of forage. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/16/1788/pdf?version=1755775999",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/16/1788/pdf?version=1755775999"
+  ]
+ },
+ {
+  "doi": "10.3390/drones9010042",
+  "title": "Quadrotor Unmanned Aerial Vehicle-Mounted Launch Device Precision Analysis for Countering Intruding Drones",
+  "year": 2025,
+  "venue": "Drones",
+  "cites": 2,
+  "abstract": " In light of the current issue of commercial and modified drones frequently intruding into sensitive locations such as airports, this paper proposes the use of quadrotor drones equipped with a launch device for interception. For an “X”-shaped quadrotor drone equipped with a two-degree-of-freedom gimbal launch device, dynamic, control, and ballistic models are constructed to analyze the impact of single-shot firing on the drone’s attitude and the factors affecting accuracy in rapid-fire scenarios. Simulation results indicate that downward firing has the highest shooting accuracy and is suitable for counter-drone missions. For single-shot firing, lateral downward firing compared to frontal firing can effectively reduce attitude and position changes, which is beneficial for engaging stationary targets. In the case of rapid fire, control of the firing interval is crucial for accuracy; a larger firing interval can significantly enhance shooting precision. When firing small payloads in rapid succession, vertical downward firing has the highest accuracy, while lateral firing results in a larger distribution radius of the impact points. To improve shooting accuracy, frontal firing is recommended. Future research will further explore the dynamic response of drones under different firing conditions and develop more advanced control strategies to enhance their practical performance and reliability. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/9/1/42/pdf?version=1736493841",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/9/1/42/pdf?version=1736493841"
+  ]
+ },
+ {
+  "doi": "10.31367/2079-8725-2023-85-2-114-120",
+  "title": "Effect of sowing time and seeding rates on field germination and harvesting preservation of wintering peas in the southern part of the Rostov region",
+  "year": 2023,
+  "venue": "Grain Economy of Russia",
+  "cites": 2,
+  "abstract": " The current paper has presented the study results of the elements of cultivation technology (sowing time, seeding rate) of wintering peas in the southern part of the Rostov region. Field trials were carried out during two agricultural years in 2019–2020 and 2020–2021. The objects of research were the varieties of wintering peas ‘Fokus’, ‘Faeton’, ‘Zimus’. The purpose of the research was to study the effect of sowing time and seeding rates on field germination and harvesting preservation of wintering peas in the conditions of the southern part of the Rostov region. The soil of the experimental plot was ordinary calcareous heavy loamy chernozem on loess-like loams. The content of humus in the arable layer was 3.36%, pH was 7.0, P2O5 was 24.4; K2O was 360 mg/kg of soil. The sowing time had an impact on field germination. On average, over the years of research, field germination in the 1st period ranged from 27.0 to 93.5 %, in the second from 33.6 to 91.0 %, in the third from 31.5 to 94.5 %. The share of the effect of the sowing time on field germination ranged from 9.4% for the variety ‘Faeton’ to 22.5 % for the variety ‘Fokus’. The harvesting preservation of wintering peas ranged from 93.8 % (‘Zimus’) to 94.8 % (‘Faeton’) in the first sowing period, in the second sowing period it ranged from 95.0 % (‘Faeton’) to 95.5 % (‘Fokus’), in the third, the harvesting preservation ranged from 94.7 % for the variety ‘Fokus’ to 95.6 % for the variety ‘Zimus’. The share of the effect of th",
+  "oa": true,
+  "oa_url": "https://www.zhros.online/jour/article/download/2315/856",
+  "pdfs": [
+   "https://www.zhros.online/jour/article/download/2315/856"
+  ]
+ },
+ {
+  "doi": "10.5376/rgg.2025.16.0006",
+  "title": "Improving Rice Yield under Direct Seeding through Synergistic Water and Fertilizer Management",
+  "year": 2025,
+  "venue": "Rice Genomics and Genetics",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://cropscipublisher.com/index.php/rgg/article/download/4048/3122",
+  "pdfs": [
+   "https://cropscipublisher.com/index.php/rgg/article/download/4048/3122"
+  ]
+ },
+ {
+  "doi": "10.55362/ije/2024/4380",
+  "title": "Optimizing Water and Energy use in Rice Production through Direct Seeding in Punjab, India",
+  "year": 2024,
+  "venue": "Indian Journal of Ecology",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.55362/ije/2024/4380",
+  "pdfs": [
+   "https://doi.org/10.55362/ije/2024/4380"
+  ]
+ },
+ {
+  "doi": "10.3390/app112110024",
+  "title": "Measuring System Design and Experiment for Ground Pressure on Seeding Skateboard of Rice Direct Seeding Machine",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "cites": 1,
+  "abstract": " Acquiring real-time ground pressure measurements from the surface of the soil in working parts of paddy fields is a challenging task. The real-time data can be used to monitor the changing state of the ground pressure of the working parts in a paddy field. To effectively reduce the accumulation of choked mud at the front end of the seeding skateboard and the contact adhesion between the skateboard and the paddy soil, a ground pressure measuring device suitable for paddy fields was designed. The device uses an Arduino controller, combined with Internet of things technology and wireless measurement technology. It can measure the pressure from 16 measuring points at the same time and transmit the measurement data to the computer remotely through the Internet of things technology, which greatly reduces the labor intensity of measuring personnel in the muddy paddy field. Analysis of the data showed that the forward tilt angle, ground pressure, and forward resistance of the seeding skateboard also increased with the increase of forward speed and vertical load. In addition, the distribution law of the ground pressure between the skateboard and the paddy soil was obtained. The conclusions show that the ground pressure measurement system can work stably in the paddy field and the measured data can be wirelessly transmitted to the computer and mobile phone. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/11/21/10024/pdf?version=1635248746",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/11/21/10024/pdf?version=1635248746"
+  ]
+ },
+ {
+  "doi": "10.37204/0131-2189-2019-9-7",
+  "title": "Experimental inspection of the dosing-sowing device by unmanned aerial vehicle for the resettlement of trichogrammes",
+  "year": 2019,
+  "venue": "Mehanization and electrification  of agricultural",
+  "cites": 1,
+  "abstract": " Purpose. Improving the quality of the trichograms' resettlement by establishing rational operating modes of the dosing and sowing device of an unmanned aerial vehicle.\nMethods. Experimental studies using the method of planning a three-factor experiment, methods of statistical data processing.\nResults. Based on the analysis of the technical means for resettlement of the trichograms, the design of the dosing-sowing device of a unmanned aerial vehicle for the resettlement of the trichogram was substantiated. As a result of the experimental studies, it was established that during the deployment of a trichogram with a dosing-seeding device, a stable leakage of the material due to ejection was ensured by using diaphragms with a diameter of 2.5 mm or more.\nAccording to the results of the research it was established that with the increase in flight altitude, the quality of material distribution does not change significantly. But factors such as the height of the plants and the presence of obstacles on the field must be taken into account, so it is necessary to keep the flight altitude not less than 5 m.\nDue to changing the size of the confuser, the range of flight of the particle did not change, which leads to the conclusion to use a smaller cone of diameter due to which reduces the frontal resistance.\nWhen using a dosing-seeding device for resettlement of a trichogram on a quadracycle, due to air flow from propellers, the width of the capture significantly decreases. Therefore, for",
+  "oa": true,
+  "oa_url": "https://doi.org/10.37204/0131-2189-2019-9-7",
+  "pdfs": [
+   "https://doi.org/10.37204/0131-2189-2019-9-7"
+  ]
+ },
+ {
+  "doi": "10.21275/v4i11.nov151216",
+  "title": "Design and Fluid Flow Analysis of Unmanned Aerial Vehicle (UAV)",
+  "year": 2015,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21275/v4i11.nov151216",
+  "pdfs": [
+   "https://doi.org/10.21275/v4i11.nov151216"
+  ]
+ },
+ {
+  "doi": "10.51534/tiha.1199782",
+  "title": "Rusya Federasyonu’nun İnsansız Hava Aracı/Silahlı İnsansız Hava Aracı Kabiliyetlerinin Değerlendirilmesi",
+  "year": 2023,
+  "venue": "Türkiye İnsansız Hava Araçları Dergisi",
+  "cites": 1,
+  "abstract": " Bu çalışma Rusya Federasyonu’nun (RF); insansız hava aracı (İHA)/silahlı insansız hava aracı (SİHA) sistemleri imkân ve kabiliyetlerini, İHA/SİHA sistemleri geliştirme sürecini ve mevcut İHA/SİHA kabiliyetlerini askeri harekâtlarında nasıl kullandığını ortaya çıkarmayı amaçlamaktadır. Çalışmanın temel iddiası RF’nin uzun menzilli ve orta/yüksek irtifa İHA/SİHA sistemlerinde ileri seviyede bulunmadığı, ancak bahse konu yetenek eksikliklerini kısa sürede gidermek maksadıyla çeşitli politikalar izlediğidir. RF askeri güç parametreleri göz önüne alındığında genel olarak her alanda dünyanın önde gelen ülkeleri arasında bulunmaktadır. Ancak RF’nin İHA ve SİHA sistemleri imkân ve kabiliyetleri bu durumun istisnasını oluşturmaktadır. RF, 1990’lı ve 2000’li yıllarda İHA/SİHA sistemlerine çeşitli nedenlerle görece ilgisiz kalmıştır. Bu nedenle günümüzde İHA/SİHA sistemlerinin muharebe sahasında yarattığı kuvvet çarpanı etkisinden yeterince yararlanamamaktadır. Taktik İHA sistemlerinde belirli bir seviyede bulunan RF, uzun menzilli, orta ve yüksek irtifa İHA/SİHA sistemlerine ihtiyaç duymaktadır. Bu kapsamda 2010’lu yıllarda başlatılan projeler, son yıllarda hız kazanmıştır. RF günümüzde İHA/SİHA’lara yönelik acil ihtiyaçlarını kendi imkânlarıyla karşılamaya çalışmakta, mümkün olmadığı takdirde ise İran gibi ülkelerden tedarik etmeye çalışmaktadır. RF, planlanan İHA/SİHA projelerini gerçekleştirebilmesi durumunda yakın dönemde önemli bir İHA/SİHA üreticisi ve kullanıcısı durumuna gelec",
+  "oa": true,
+  "oa_url": "https://dergipark.org.tr/tr/download/article-file/2752789",
+  "pdfs": [
+   "https://dergipark.org.tr/tr/download/article-file/2752789"
+  ]
+ },
+ {
+  "doi": "10.32782/2226-0099.2024.138.19",
+  "title": "Dependence of field germination and overall survival of winter wheat plants depending on the influence of mineral fertilizer and seeding rates",
+  "year": 2024,
+  "venue": "Taurian Scientific Herald",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.32782/2226-0099.2024.138.19",
+  "pdfs": [
+   "https://doi.org/10.32782/2226-0099.2024.138.19"
+  ]
+ },
+ {
+  "doi": "10.21273/hortsci15971-21",
+  "title": "Cranberry Germination and Emergence Response to Environmental Factors and Seeding Depth",
+  "year": 2021,
+  "venue": "HortScience",
+  "cites": 1,
+  "abstract": " \n                    Cranberry (\n                     Vaccinium macrocarpon \n                    Ait.) cultivars are clonally propagated. Germination of cranberry seeds produces off-type varieties that are generally characterized by lower fruit productivity and higher vegetative vigor. Over time, the productivity of cranberry beds decreases as off-type frequency increases over time. Improved knowledge of cranberry germination biology would facilitate the use of targeted agronomic practices to reduce the emergence and growth of less productive off-types. The influences of light, temperature regime, pH, and water potential on cranberry seed germination were assessed in a growth chamber, whereas the effect of seeding depth on seedling emergence was evaluated in a greenhouse. Seeds stratified for 6 months at 3 °C were used for these experiments. Cranberry germination was influenced by light quality, with maximum germination reaching 95% after 15 minutes of exposure to red light but decreasing to 89% under far-red light. However, light was not required for inducing germination. Cranberry seeds germinated over a range of alternating diurnal/nocturnal temperatures between 5 and 30 °C, with an average maximum germination of 97% occurring for diurnal temperatures of 20 to 25 °C. The length of emerged seedlings was reduced by an average of 75% for pH 6 to 8 compared with pH 3 to 5. Seedlings that emerged at pH greater than 5 showed increasing chlorotic and necrotic injuries and were n",
+  "oa": true,
+  "oa_url": "https://journals.ashs.org/downloadpdf/journals/hortsci/56/9/article-p1089.pdf",
+  "pdfs": [
+   "https://journals.ashs.org/downloadpdf/journals/hortsci/56/9/article-p1089.pdf"
+  ]
+ },
+ {
+  "doi": "10.12737/article_5c3de388777721.49811559",
+  "title": "PLANT DENSITY AND FIELD GERMINATION OF WINTER TRITICALE DEPENDING ON VARIETY AND NORMAL SEEDING SEEDS",
+  "year": 2018,
+  "venue": "Vestnik of Kazan State Agrarian University",
+  "cites": 1,
+  "abstract": " The article deals with the issues of plant density and field germination of winter triticale on gray forest soils of the southeastern part of the Volga-Vyatka zone depending on the variety and seeding rates. The question of establishing the optimum density of sowing, the area of food for grain crops served as the object of study by many researchers. The urgency of the issue of creating optimal sowing density is explained by the fact that the factors that determine the magnitude of the yield are constantly changing. The plant stand density and field germination of winter triticale are significantly influenced by the weather conditions formed during the growing season of winter triticale plants. With an increase in seeding rates, the plant stand density and seeding rate increases, respectively, is important for the formation of a given density of productive stalks. In production, these elements of technology are often underestimated and often unjustifiably overestimate the seeding rate, which is absolutely unnecessary, since the really possible yield is achieved at an optimal seeding rate with minimal seed consumption. The winter triticale seeding rates, both in Russia and in the world as a whole varies from 2 to 8 million viable seeds per hectare. The urgency of the issue of creating optimal sowing density is explained by the fact that the factors that determine the magnitude of the yield are constantly changing. Until now, there is no consensus on the dependence of planting ",
+  "oa": true,
+  "oa_url": "https://naukaru.ru/en/storage/download/30330",
+  "pdfs": [
+   "https://naukaru.ru/en/storage/download/30330"
+  ]
+ },
+ {
+  "doi": "10.15547/tjs.2022.04.004",
+  "title": "EFFECT OF SALT STRESS ON RICE SEED GERMINATION AND SEEDING GROWTH",
+  "year": 2022,
+  "venue": "Trakia Journal of Sciences",
+  "cites": 1,
+  "abstract": " PURPOSE: the purpose of the study was to analyse the influence of different NaCl concentrations on germination and seedling parameters in three rice cultivars belong to species Oriza sativa L. - Osmanchik 97, Kameo and Luna. METHODS: six NaCl salt concentrations were studied (low concentrations: 25 mM and 50 mM NaCl solutions, medium concentrations: 75 mM and 100 mM NaCl solutions and high concentrations: 125 mM and 150 mM NaCl solutions). Germination data and seedling parameters were recorded. RESULTS: The application of salt concentrations between 25 and 150 had no significant effect on seed germination, while suppressive effect on seedling characteristics. At 150 mM NaCl mean germination time ranged from 2.10 days (for Osmanchik 97) to 3.15 days (for Kameo), mean ShL ranged from 3.65 cm for Kameo to 5.33 cm for Osmanchik 97. With increasing concentrations of NaCl vigor index decreased from 2043 for Osmanchik 97 (control) to 1050.24 for the variety Kameo. CONCLUSION: At 150 mM NaCl concentrations, the studied varieties showed very high salt tolerance to seed germination, high salt tolerance to root growth and medium salt tolerance to shoot growth. Тhe study confirmed that rice cultivars at the stage of seed germination are more tolerant to salinity than at the early seedling stage. ",
+  "oa": true,
+  "oa_url": "http://dx.doi.org/10.15547/tjs.2022.04.004",
+  "pdfs": [
+   "http://dx.doi.org/10.15547/tjs.2022.04.004"
+  ]
+ },
+ {
+  "doi": "10.20546/ijcmas.2019.805.026",
+  "title": "Is Direct Seeding an Alternative to Transplanted Rice Culture and How Transplanted Rice Cultivars Perform under Direct Seeding?",
+  "year": 2019,
+  "venue": "International Journal of Current Microbiology and Applied Sciences",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.ijcmas.com/8-5-2019/B. Gangaiah and M.B.B. Prasad Babu.pdf",
+  "pdfs": [
+   "https://www.ijcmas.com/8-5-2019/B. Gangaiah and M.B.B. Prasad Babu.pdf"
+  ]
+ },
+ {
+  "doi": "10.5539/mas.v9n8p311",
+  "title": "Analysis of Rice Farming with System of Seeding Direct and Seeding Indirect: A Case Study in Buol Regency Indonesia",
+  "year": 2015,
+  "venue": "Modern Applied Science",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.ccsenet.org/journal/index.php/mas/article/download/51819/27817",
+  "pdfs": [
+   "https://www.ccsenet.org/journal/index.php/mas/article/download/51819/27817"
+  ]
+ },
+ {
+  "doi": "10.5376/bm.2025.16.0004",
+  "title": "Adaptability of Drill Seeding and Broadcast Seeding in Rice-Wheat Rotation Systems",
+  "year": 2025,
+  "venue": "Bioscience Methods",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://bioscipublisher.com/index.php/bm/article/download/3991/3069",
+  "pdfs": [
+   "https://bioscipublisher.com/index.php/bm/article/download/3991/3069"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy16020259",
+  "title": "Research and Application of Pre-Emergence Flame Control of Direct-Seeding Rice",
+  "year": 2026,
+  "venue": "Agronomy",
+  "cites": 0,
+  "abstract": " Pre-emergence control is one of the critical steps in the agricultural production of direct-seeding rice. To investigate the mechanism of pre-emergence flame control, a flame control test bench and a flame control and sowing integrated operation machine were designed and made. The experimental results demonstrate that tall fescue seeds achieved complete inactivation (100% rate) when exposed to a target temperature of 140 °C for 1 min. A temperature distribution analysis revealed that the 1 mm soil layer exhibited a lower temperature rise compared with the surface layer, while the 2 mm layer recorded the minimum temperature elevation. Among the tested nozzle–soil distances, 150 mm significantly improved the soil-heating efficacy over 200 mm, with 100 mm yielding the optimal performance. Statistical analysis confirmed that the nozzle–soil distance, seed burial depth, and operating speed exerted highly significant (p &lt; 0.01) effects on the tall fescue seed inactivation rate. The seed burial depth emerged as the most influential factor, followed by the operating speed and nozzle–soil distance. Data from the field experiment further revealed a speed-dependent decline in the inactivation rates: 80.27% at 3 km·h−1, 66.30% at 4 km·h−1, and 46.10% at 5 km·h−1, and SPSS analysis indicated that there were extremely significant differences between every pair of groups of data (p &lt; 0.01). This study verified that pre-emergence flame control technology can effectively eliminate gras",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/16/2/259/pdf?version=1769008689",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/16/2/259/pdf?version=1769008689"
+  ]
+ },
+ {
+  "doi": "10.47176/jcpp.10.3.33492",
+  "title": "The Feasibility Study of Utilizing Common Herbicides of Transplanted Rice for Direct Wet-Seeding of Hashemi Cultivar",
+  "year": 2020,
+  "venue": "Journal of Crop Production and Processing",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://jcpp.iut.ac.ir/files/site1/user_files_e310be/mohammadvand-A-10-3349-2-975b714.pdf",
+  "pdfs": [
+   "https://jcpp.iut.ac.ir/files/site1/user_files_e310be/mohammadvand-A-10-3349-2-975b714.pdf"
+  ]
+ },
+ {
+  "doi": "10.21443/3034-1434-2026-4-2-109-119",
+  "title": "Simulated aerial seeding with unmanned aerial vehicles in reforestation technology",
+  "year": 2026,
+  "venue": "Arctic and Innovations",
+  "cites": 0,
+  "abstract": " This article explores the use of a DJI Agras T10 unmanned aerial vehicle (UAV) for simulated aerial seeding in a reforestation technology. The testing took place in the Murmansk Region, with a focus on the area around the city of Monchegorsk and Kolskaya MMC JSC industrial site. The reforestation technology entails identifying areas requiring reforestation measures, designing a reforestation project, and harvesting seeds of the target tree species. Then, drones with a set sowing rate and granule spreading system are used to sow the tree seeds. Finally, the germination results of the seedlings are monitored. During the technology testing, 271.4 kg of regionalized Scots pine seeds and 2 kg of spruce seeds were harvested. These seeds were then sown across nine plots, covering a total area of 150.5 hectares with varying topography and soil types. The sowing plots were monitored, and the germination rate and survival rate of the seedlings were assessed throughout the planting season. The effectiveness and suitability of using a DJI Agras T10 model UAV for monitoring the plots was evaluated, and a methodology for operating the UAV was developed. Additionally, factors influencing the final germination rate and survival of seedlings were examined. ",
+  "oa": true,
+  "oa_url": "https://www.arcainnov.ru/jour/article/download/118/96",
+  "pdfs": [
+   "https://www.arcainnov.ru/jour/article/download/118/96"
+  ]
+ },
+ {
+  "doi": "10.15740/has/ijae/10.1/199-201",
+  "title": "Performance of tractor operated seed drill for direct seeding in rice",
+  "year": 2017,
+  "venue": "INTERNATIONAL JOURNAL OF AGRICULTURAL ENGINEERING",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.15740/has/ijae/10.1/199-201",
+  "pdfs": [
+   "https://doi.org/10.15740/has/ijae/10.1/199-201"
+  ]
+ },
+ {
+  "doi": "10.3390/electronics13122264",
+  "title": "Full-Duplex Unmanned Aerial Vehicle Communications for Cellular Spectral Efficiency Enhancement Utilizing Device-to-Device Underlaying Structure",
+  "year": 2024,
+  "venue": "Electronics",
+  "cites": 0,
+  "abstract": " Unmanned aerial vehicle (UAV) communications have gained recognition as a promising technology due to their unique characteristics of rapid deployment and flexible configuration. Meanwhile, device-to-device (D2D) and full-duplex (FD) technologies have emerged as promising methods for enhancing spectral efficiency and offloading traffic. One significant advantage of UAVs is their ability to partition suitable D2D pairs to increase cell capacity. In this paper, we present a novel network model in which UAVs are considered D2D pairs underlaying cellular networks, integrating FD into the communication links between UAVs to improve spectral efficiency. We then investigate a resource allocation problem for the proposed FD-UAV D2D underlaying structure model, with the objective of maximizing the system’s sum rate. Specifically, the UAVs in our model operate in full-duplex mode as D2D users (DUs), allowing the reuse of both the uplink and downlink subcarrier resources of cellular users (CUs). This optimization challenge is formulated as a mixed-integer nonlinear programming problem, known for its NP-hard and intractable nature. To address this issue, we propose a heuristic algorithm (HA) that decomposes the problem into two steps: power allocation and user pairing. The optimal power allocation is solved as a nonlinear programming problem by searching among a finite set, while the user pairing problem is addressed using the Kuhn–Munkres algorithm. The numerical results indicate that ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2079-9292/13/12/2264/pdf?version=1717918370",
+  "pdfs": [
+   "https://www.mdpi.com/2079-9292/13/12/2264/pdf?version=1717918370"
+  ]
+ },
+ {
+  "doi": "10.3837/tiis.2019.04.011",
+  "title": "The Full-Duplex Device-to-Device Security Communication Under the Coverage of Unmanned Aerial Vehicle",
+  "year": 2019,
+  "venue": "KSII Transactions on Internet and Information Systems",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://itiis.org/digital-library/manuscript/file/22069/TIISVol13No4-11.pdf",
+  "pdfs": [
+   "https://itiis.org/digital-library/manuscript/file/22069/TIISVol13No4-11.pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.rineng.2026.113350",
+  "title": "CFD-assisted design and seed-number regulation of a grouped-hole air-suction seed-metering device for wheat multi-seed hill sowing",
+  "year": 2026,
+  "venue": "Results in Engineering",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590123026043616/pdf",
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S2590123026043616/pdf"
+  ]
+ },
+ {
+  "doi": "10.33140/amlai.03.02.05",
+  "title": "Unmanned Aerial Vehicle Application in Mining User case in Rwanda",
+  "year": 2022,
+  "venue": "Advances in Machine Learning &amp; Artificial Intelligence",
+  "cites": 0,
+  "abstract": " Drones have piqued the interest of the mining industry, which has expressed a strong interest in the usage of UAVs/drones for regular tasks Unmanned Aerial Vehicles(UAVs)/drones, sometimes known as Micro Air Vehicles (MAVs), are mostly drones that are used for a number of commercial and military applications, including surveillance and reconnaissance. These unmanned aerial vehicles (UAVs)/drones are capable of transporting of a wide range sensors depending on the nature of their missions, including acoustic, optical, biochemical, and bio sensors. In order to improve the performance and efficiency of drones/UAV, researchers have concentrated on the design optimization of drones, which has resulted in the creation and construction of a variety of Aerial Vehicles/drones with diverse abilities and capabilities. As a consequence, previous research as well as information from firms that supply drones for the mining industry are being explored further. An investigation of the application of drone/UAVs in surface and subsurface mines is presented in this research. The usage of drones/UAVs in abandoned mines, both on the surface and below, is also discussed. It also includes a thorough discussion of the instruments or sensors that are frequently used in mining drones. In this paper/article, we address the difficulties linked with the usage of drones technologies in underground mines, as well as potential solutions to these difficulties. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33140/amlai.03.02.05",
+  "pdfs": [
+   "https://doi.org/10.33140/amlai.03.02.05"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15171886",
+  "title": "Correction: Wan et al. Design and Performance Testing of a Multi-Variety Forage Grass Mixed-Sowing Seed Metering Device. Agriculture 2025, 15, 1788",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " In the published publication [...] ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/17/1886/pdf?version=1757053941",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/17/1886/pdf?version=1757053941"
+  ]
+ },
+ {
+  "doi": "10.15587/2313-8416.2016.69759",
+  "title": "Effect of sowing time and seeding rate on field germination and survival of winter wheat",
+  "year": 2016,
+  "venue": "ScienceRise",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://journals.uran.ua/sciencerise/article/download/69759/65354",
+  "pdfs": [
+   "https://journals.uran.ua/sciencerise/article/download/69759/65354"
+  ]
+ },
+ {
+  "doi": "10.36560/19420262242",
+  "title": "Germination of native forest species planted by direct seeding",
+  "year": 2026,
+  "venue": "Scientific Electronic Archives",
+  "cites": 0,
+  "abstract": " Direct seeding has increasingly emerged as an alternative and/or complementary technique for ecological restoration. In this sense, several factors have been explored to make the process viable, such as the use of germination protectors, which would increase the temperature and humidity of the seedbed, in addition to protecting the seeds against herbivory. In the present study, the effect of a protector on the germination of seeds of three native forest species was tested. For this purpose, three species were selected (Enterolobium contortisiliquum, Handroanthus impetiginosus, and Sapindus saponaria). Initially, the seeds were evaluated in the laboratory, being subjected to germination conditions in a BOD-type chamber at 25ºC and a 12-hour photoperiod. From these results, two seeding densities per seedbed were defined in the field. Thus, the seeds of each species were tested with and without the germination protector and with two seeding densities, in a 2x2 factorial scheme. The germination protector was effective in increasing the total value and speed of germination of Enterolobium contortisiliquum and Handroanthus impetiginosus seeds. Sapindus saponaria seeds, although not benefiting from the use of the germination protector, germinated well under field conditions. The densities studied, it seems, had little influence on the germination process of the species studied, indicating that excessive densities do not guarantee the formation of individuals. Direct sowing for enri",
+  "oa": true,
+  "oa_url": "https://scientificelectronicarchives.org/index.php/SEA/article/download/2242/2233",
+  "pdfs": [
+   "https://scientificelectronicarchives.org/index.php/SEA/article/download/2242/2233"
+  ]
+ },
+ {
+  "doi": "10.1002/rob.70318",
+  "title": "Enhancing Drone Light Shows Performances: Optimal Allocation and Trajectories for Swarm Drone Formations",
+  "year": 2026,
+  "venue": "Journal of Field Robotics",
+  "cites": 0,
+  "abstract": " ABSTRACT \n                   \n                    Drone light shows (DLShows) represent a rapidly growing application of swarm robotics, creating captivating aerial displays through the synchronized flight of hundreds or thousands of unmanned aerial vehicles (UAVs) as environmentally friendly and reusable alternatives to traditional pyrotechnics. This domain presents unique challenges in optimally assigning drones to visual waypoints and generating smooth, collision‐free trajectories at a very large scale. This article introduces the Unified Assignment and Trajectory Generation (UATG) framework. The proposed approach concurrently solves two core problems: the optimal assignment of drones to designated goal locations and the generation of dynamically feasible, collision‐free, time‐parameterized trajectories. The UATG framework is specifically designed for DLShows, ensuring minimal transition times between formations and guaranteeing inter‐drone collision avoidance. A key innovation is its exceptional computational efficiency, enabling the coordination of large‐scale in real‐time; for instance, it computes the optimal assignment and trajectories for 1008 drones in approximately 1 s on a standard laptop. Extensive simulations in realistic environments validate the framework's performance, demonstrating its capability to orchestrate complex formations—from alphanumeric characters to intricate 3D shapes—with precision and visual smoothness. This work provides a critical advanceme",
+  "oa": true,
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.70318",
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rob.70318",
+   "https://arxiv.org/pdf/2603.24401"
+  ]
+ },
+ {
+  "doi": "10.36531/0802-012-002-007",
+  "title": "Effect Of Seeding Depth And Abscisic Acid On Barley Hordeum Vulgare L. Germination, Growth And Seed Yield",
+  "year": 2022,
+  "venue": "المجلة العراقية لدراسات الصحراء",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://ijds.uoanbar.edu.iq/article_176696_52527fabab277dc580b37db1ae497fd2.pdf",
+  "pdfs": [
+   "https://ijds.uoanbar.edu.iq/article_176696_52527fabab277dc580b37db1ae497fd2.pdf"
+  ]
+ },
+ {
+  "doi": "10.1002/stc.1831",
+  "title": "Bridge related damage quantification using unmanned aerial vehicle imagery",
+  "year": 2016,
+  "venue": "Structural Control and Health Monitoring",
+  "cites": 153,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/aea.12238",
+  "title": "Effect of Heterogeneous Field Conditions on Corn Seeding Depth Accuracy and Uniformity",
+  "year": 2018,
+  "venue": "Applied Engineering in Agriculture",
+  "cites": 33,
+  "abstract": "   Abstract.   Optimization of planter performance such as uniform seeding depth is required to maximize crop yield potential. Typically, seeding depth is manually adjusted prior to planting by selecting a row-unit depth and a row-unit downforce to ensure proper seed-soil contact. Once set, row-unit depth and downforce are usually not adjusted again for a field although soil conditions may vary. Optimization of planter performance requires automated adjustments of planter settings to varying soil conditions, but development of precision technologies with such capabilities requires a better understanding of soil-planter interactions. The objective of this study was to evaluate seeding depth response to varying soil conditions between and within fields and to discuss implications for development and implementation of active planting technologies. A 6-row John Deere MaxEmerge Plus planter equipped with heavy-duty downforce springs was used to plant corn ( L.) in central Alabama during the 2014 and 2015 growing seasons. Three depths (4.4, 7.0, and 9.5 cm) and three downforces (corresponding to an additional row-unit weight of 0.0, 1.1, and 1.8 kN) were selected to represent common practices. Depth and downforce were not readjusted between fields and growing seasons. Seeding depth was measured after emergence. Corn seeding depth significantly varied with heterogeneous soil conditions between and within fields and the planter failed to achieve uniform seeding depth across a field. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1139/juvs-2016-0018",
+  "title": "Aerial and underwater sound of unmanned aerial vehicles (UAV, drones)",
+  "year": 2017,
+  "venue": "Journal of Unmanned Vehicle Systems",
+  "cites": 19,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2024.109809",
+  "title": "Study on rice sprout damage in UAV direct seeding with auger mechanisms",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 14,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.jaridenv.2017.11.018",
+  "title": "Using germination prediction to inform seeding potential: I. Temperature range validation of germination prediction models for the Great Basin, USA",
+  "year": 2018,
+  "venue": "Journal of Arid Environments",
+  "cites": 13,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.jaridenv.2017.11.019",
+  "title": "Using germination prediction to inform seeding potential: II. comparison of germination predictions for cheatgrass and potential revegetation species in the Great Basin, USA",
+  "year": 2018,
+  "venue": "Journal of Arid Environments",
+  "cites": 12,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2306/scienceasia1513-1874.2015.41.305",
+  "title": "Application of blue-green algae and mineral fertilizers to direct seeding lowland rice",
+  "year": 2015,
+  "venue": "ScienceAsia",
+  "cites": 10,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2025.110596",
+  "title": "Key parameters determination based on seed movement process simulation for rice strip aerial seeding via UAV",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 9,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.compag.2025.110596",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.indcrop.2023.117439",
+  "title": "Influence of the operating parameters of an unmanned pine seeding system on the final seeding uniformity",
+  "year": 2023,
+  "venue": "Industrial Crops and Products",
+  "cites": 7,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.4113879",
+  "title": "Armed Unmanned Aerial Vehicle Selection",
+  "year": 2022,
+  "venue": "SSRN Electronic Journal",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.4113879",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18286/1816-4501-2016-4-17-23",
+  "title": "SEEDING QUALITIES AND FIELD GERMINATION OF SPRING SOFT WHEAT SEEDS",
+  "year": 2016,
+  "venue": "Vestnik of Ulyanovsk State Agricultural Academy",
+  "cites": 3,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.4038/tar.v29i3.8267",
+  "title": "Performance of anaerobic germination-tolerant rice varieties in direct seeding: effects on stand establishment, weed growth and yield under different seeding rates",
+  "year": 2018,
+  "venue": "Tropical Agricultural Research",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.4038/tar.v29i3.8267",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture15161716",
+  "title": "Design of Electrical Control System for Precision Rice Hill Direct-Seeding Device and Seeding Performance Comparison Test",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 2,
+  "abstract": " This study develops a novel electric-driven metering device to address the mismatch between the seeder rotation speed and vehicle speed in traditional mechanical precision hill direct-seeding metering devices for rice, which is caused by wheel slippage. The device integrates a Global Navigation Satellite System (GNSS) speed measurement module and an optimised incremental Proportional-Integral-Derivative (PID) control algorithm, enabling precise seeding through electric drive. A multidisciplinary collaborative design approach is employed, and field experiments are conducted to evaluate the performance of the novel device under conditions of vehicle speeds ranging from 3 to 5 km/h, theoretical hill spacings of 0.15–0.25 m, and seeding rate adjustment positions of 1/3–1. The experiments use two rice varieties, “Longken 2021” from the northern rice growing region and “Jingliangyou Huazhan” from the southern rice growing region. The results demonstrate that the novel electric-driven metering device significantly outperformed the traditional mechanical device in terms of seeding precision, hill formation performance, and seeding rate accuracy. The novel device achieves a qualified rate of seeds per hill of 90.54%, with seedling omission and seed damage rates reduced to 4.98% and 0.69%, respectively. The hill diameter qualification rate increases to 95.21%, with no empty hills observed. The coefficient of variation of seeds per hill is maintained at 21.98%, meeting the agronomic re",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture15161716",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.111652",
+  "title": "Development of an integrated UAV-based precision aerial seeding system for rice-paddy artwork",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 2,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.biosystemseng.2026.104417",
+  "title": "Improving seeding quality by enhancing seed distribution uniformity in centrifugal high-speed precision seed metering devices",
+  "year": 2026,
+  "venue": "Biosystems Engineering",
+  "cites": 2,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cj.2026.03.009",
+  "title": "Drone-ordered hill direct seeding: A new sowing technology with increased lodging resistance of direct-seeded rice",
+  "year": 2026,
+  "venue": "The Crop Journal",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.cj.2026.03.009",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18535/ijecs/v5i6.05",
+  "title": "Unmanned Aerial Vehicle (DRONE)",
+  "year": 2016,
+  "venue": "International Journal Of Engineering And Computer Science",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/aea.16548",
+  "title": "Application Rate Accuracy and Distribution Uniformity of Cover Crop Seeding with an Unmanned Aerial System (UAS)",
+  "year": 2026,
+  "venue": "Applied Engineering in Agriculture",
+  "cites": 1,
+  "abstract": " \n                     \n                       Highlights \n                     \n                   \n                   \n                     \n                       \n                         The measured flow rate differed from the flow rate determined by the manufacturer-recommended calibration. \n                       \n                       \n                         The under-application ranged from 9.5% to 17.7% for cereal rye applied with UAS across different rates and flight speeds. \n                       \n                       \n                         The single-pass patterns showed skewness with more material deposition towards the left of the swath. \n                       \n                       \n                         The one-direction application method showed improved distribution uniformity compared to the progressive application. \n                       \n                     \n                   \n                   \n                     \n                       Abstract. \n                     \n                    The use of unmanned aerial systems (UAS) for seeding cover crops is increasing rapidly, whereas limited information exists on their application performance. Therefore, studies were conducted to assess the application rate (metering) accuracy and distribution uniformity of cover crop seed (cereal rye) applied with a UAS (DJI Agras T25). Static tests were conducted to determine the actual material flow rate from the hopper at different metering (hopp",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.2139/ssrn.4175928",
+  "title": "Operation Quality Control of Rapeseed Strip Aerial Seeding System Via Under-Constrained Seeding Technique",
+  "year": 2022,
+  "venue": "SSRN Electronic Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.24198/kultivasi.v25i2.69943",
+  "title": "The effect of pre- and post-emergence herbicide on weeds and rice yield in the direct seeding system",
+  "year": 2026,
+  "venue": "Kultivasi",
+  "cites": 0,
+  "abstract": " Indonesian rice production has been unable to fully meet national demand, partly due to weed competition, which can reduce rice yields by up to 80% if left uncontrolled. This study aimed to evaluate the effectiveness of pre-emergence herbicides containing pretilachlor (300 g/L) and post-emergence herbicides containing cyhalofop + ethoxysulfuron (330 g/L) for weed control in direct-seeded rice, and  to determine the optimal dosage. Herbicides active ingredient is pretilachlor are a category of pre-emergence herbicides used in rice cultivation; these herbicides are systemic and are used to control sedges, grasses and broadleaf weeds. The cyhalofop + ethoxysulfuron herbicide is a post-emergence herbicide mixture that can suppress the growth of sedges, broad-leaved weeds and grasses . The study was conducted at PT. Syngenta Indonesia R&amp;D Cikampek Site from August to December 2024, using a Randomized Group Design (RGD) with four replications and six treatments, namely two doses of pre-emergence herbicide (1.0 and 0.5 L/ha), two doses of post emergence herbicide (1.0 and 0.5 L/ha), manual weeding, and control (without treatment). The parameters observed included the weed vegetation analysis, dry weight of weeds, and the components of rice plant growth and yield. The results showed that pre-emergence herbicides with the active ingredient pretilachlor 300 g/L  and post-emergence herbicides with the active ingredient mixtures of cyhalofop + ethoxysulfuron 330 g/L  are effective i",
+  "oa": true,
+  "oa_url": "https://doi.org/10.24198/kultivasi.v25i2.69943",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5958/2395-146x.2019.00122.4",
+  "title": "Adoption of direct seeding of rice in dhulkot village of Punjab-A case study",
+  "year": 2019,
+  "venue": "Agricultural Research Journal",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.21884/ijmter.2017.4120.y54mr",
+  "title": "An Overview On Unmanned Aerial Vehicle",
+  "year": 2017,
+  "venue": "International Journal of Modern Trends in Engineering &amp; Research",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.21884/ijmter.2017.4120.y54mr",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1299/jsmetokai.2017.66.322",
+  "title": "Application of Battery Information to Effective Unmanned Aerial Vehicle Control",
+  "year": 2017,
+  "venue": "The Proceedings of Conference of Tokai Branch",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1299/jsmetokai.2017.66.322",
+  "pdfs": []
+ },
+ {
+  "doi": "10.5373/jardcs/v12i7/20202025",
+  "title": "Decentralized 3D Collision Avoidance System for Unmanned Aerial Vehicle (UAV)",
+  "year": 2020,
+  "venue": "Journal of Advanced Research in Dynamical and Control Systems",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.33245/2310-9270-2021-163-1-145-155",
+  "title": "Field germination and preservation of safower plants (Carthamus tinctorius L.) depending on the rowspacing width and seeding rate",
+  "year": 2021,
+  "venue": "Agrobìologìâ",
+  "cites": 0,
+  "abstract": " Taking into account extremely important signifcance of feld germination and plant preservation for their growth and development, the level of cropping capacity and product quality, it is of interest to establish the dependencies of these indicators on the elements of cultivation technology that determine the level of competitive struggle in agrophytocenoses. The conducted research was aimed at determining the inﬂuence of various combinations of row-spacing width and seeding rate on the feld germination and the preservation of safower plants under conditions of the eastern Forest-Steppe of Ukraine with its typical frequent heat and drought during the spring-summer vegetation. The research was carried out during 2019–2020 on the felds of limited (liability) company “Kayari” Chuguievsky district of Kharkiv region. In a three-factor experiment, we studied two varieties of safower – Lahidny and Dobrynya, three variants of row-spacing width – 15, 30 and 45 cm, and fve variants of the seeding rate – 240 thousand pieces/ha, 270, 300, 330 and 360 thousand pieces/ha. Considerable diﬀerences in the main meteorological indicators in the years of research made it possible to more fully determine the eﬀect of row-spacing width and the seeding rate on the feld germination and plants survival of the studying safower varieties. Seeding rates in the studying range – from 240 to 360 thousand pieces/ha did not have a signifcant eﬀect on the change in the feld germination of safower seeds of bot",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18512/rbms2020v19e1126",
+  "title": "MAIZE SEEDING RATE: REPLACING GERMINATION WITH FIELD EMERGENCE AND ACCELERATED AGING",
+  "year": 2020,
+  "venue": "Revista Brasileira de Milho e Sorgo",
+  "cites": 0,
+  "abstract": " The objective of this study was to evaluate the suitability ofreplacing the germination test in the calculation of seed quantity with theresults of the field emergence and accelerated aging tests. The experiment wasconducted using a randomized block design in a 2x5 factorial scheme: twolevels of seed vigor and five levels of seeding safety margin (0, 5, 10, 15 and20%) using untreated seeds of the hybrid Defender Viptera 3. The evaluatedparameters were percentage of germination, field emergence and acceleratedaging. The analyzed variable, plant stand, was submitted to analysis of varianceat the 5% significance level and, when significant, the results were submittedto the Mean Percentage Error statistical procedure to determine the degree ofproximity between forecast and observed values of stand density. The resultsshowed that, requiring a smaller safety margin, the results of field emergenceand accelerated aging tests applied in the seeding rate calculation were moreaccurate than germination for stand density estimation. For so, nevertheless,they required larger amounts of seeds in sowing operation to reach the samestand density obtained with the use of germination test. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.18512/rbms2020v19e1126",
+  "pdfs": []
+ },
+ {
+  "doi": "10.4268/cjcmm20160110",
+  "title": "Study on influence factors of seed germination and seeding growth of Lonicera macranthoides",
+  "year": 2016,
+  "venue": "China Journal of Chinese Materia Medica",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.4268/cjcmm20150211",
+  "title": "Effects of seed priming on physiology of seed germination and seeding growth of Marsdenia tenacissima under NaCl stress",
+  "year": 2015,
+  "venue": "China Journal of Chinese Materia Medica",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.tree.2026.09.004",
+  "title": "Improving the promise of drone seeding for restoration",
+  "year": 2026,
+  "venue": "Trends in Ecology &amp; Evolution",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://hdl.handle.net/10481/116764",
+  "pdfs": []
+ },
+ {
+  "doi": "10.36531/ijds.2022.176696",
+  "title": "Effect of Seeding Depth and Abscisic Acid on Barley Hordeum vulgare L. Germination, Growth and Seed Yield",
+  "year": 2022,
+  "venue": "IRAQI  JOURNAL  OF DESERT STUDIES",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ }
+]

@@ -1,0 +1,901 @@
+[
+ {
+  "doi": "10.3390/agronomy10020195",
+  "title": "Effect of Droplet Size Parameters on Droplet Deposition and Drift of Aerial Spraying by Using Plant Protection UAV",
+  "year": 2020,
+  "venue": "Agronomy",
+  "cites": 164,
+  "abstract": " In the field of pesticide spraying, droplet size is one of the most important factors affecting droplet deposition and drift. In order to study the effect of different droplet size parameters on droplet deposition distribution and drift of aerial spraying by using plant protection UAV, an aerial spraying test with the same spraying rate and different size droplets in rice canopy was carried out by using multi-rotor unmanned aerial vehicles (UAV) and four TEEJET nozzles with different orifice sizes (these droplets with a volume median diameter (VMD) of 95.21, 121.43, 147.28, and 185.09 μm, respectively), and the deposition distribution and penetration of droplets in the target area and the drift distribution of droplets in the non-target area were compared and analyzed. The results showed that the deposition distribution and penetration of droplets in the target area and the drift distribution of droplets in the non-target area were influenced by the droplet size. The droplet deposition rate in the upper and lower rice canopies were increased in the target area with the increase of droplet size. The penetration results of droplets also increased with the increase of droplet size, and that of droplets with a VMD of 185.09 μm was the best, reaching 38.13%. The average values of the cumulative drift rate of droplets in the rice canopy in the four tests were 73.87%, 50.26%, 35.91%, and 23.06%, respectively, and the cumulative drift rate and the drift distance of droplets decrease",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/10/2/195/pdf?version=1583049498",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/10/2/195/pdf?version=1583049498"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2022.870956",
+  "title": "Characteristics of unmanned aerial spraying systems and related spray drift: A review",
+  "year": 2022,
+  "venue": "Frontiers in Plant Science",
+  "cites": 86,
+  "abstract": " Although drift is not a new issue, it deserves further attention for Unmanned Aerial Spraying Systems (UASS). The use of UASS as a spraying tool for Plant Protection Products is currently explored and applied worldwide. They boast different benefits such as reduced applicator exposure, high operating efficiency and are unconcerned by field-related constraints (ground slope, ground resistance). This review summarizes UASS characteristics, spray drift and the factors affecting UASS drift, and further research that still needs to be developed. The distinctive features of UASS comprise the existence of one or more rotors, relatively higher spraying altitude, faster-flying speed, and limited payload. This study highlights that due to most of these features, the drift of UASS may be inevitable. However, this drift could be effectively reduced by optimizing the structural layout of the rotor and spraying system, adjusting the operating parameters, and establishing a drift buffer zone. Further efforts are still necessary to better assess the drift characteristics of UASS, establish drift models from typical models, crops, and climate environments, and discuss standard methods for measuring UASS drift. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3389/fpls.2022.870956",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9395147/pdf/"
+  ]
+ },
+ {
+  "doi": "10.3390/drones6120383",
+  "title": "Independent Control Spraying System for UAV-Based Precise Variable Sprayer: A Review",
+  "year": 2022,
+  "venue": "Drones",
+  "cites": 84,
+  "abstract": " Pesticides are essential for removing plant pests and sustaining good yields on agricultural land. Excessive use has detrimental repercussions, such as the depletion of soil fertility and the proliferation of immune insect species, such as Nilaparvata lunges and Nezara viridula. Unmanned aerial vehicle (UAV) variable-rate spraying offers a precise and adaptable alternative strategy for overcoming these challenges. This study explores research trends in the application of semi-automatic approaches and land-specific platforms for precision spraying. The employment of an autonomous control system, together with a selection of hardware such as microcontrollers, sensors, pumps, and nozzles, yields the performance necessary to accomplish spraying precision, UAV performance efficacy, and flexibility in meeting plant pesticide requirements. This paper discusses the implications of ongoing and developing research. The comparison of hardware, control system approaches, and data acquisition from the parameters of each study is presented to facilitate future research. Future research is incentivized to continue the precision performance of the variable rate development by combining it with cropland mapping to determine the need for pesticides, although strict limits on the amount of spraying make it difficult to achieve the same, even though the quality is very beneficial. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/6/12/383/pdf?version=1669627827",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/6/12/383/pdf?version=1669627827"
+  ]
+ },
+ {
+  "doi": "10.3390/en11092399",
+  "title": "Numerical Simulation and Analysis on Spray Drift Movement of Multirotor Plant Protection Unmanned Aerial Vehicle",
+  "year": 2018,
+  "venue": "Energies",
+  "cites": 72,
+  "abstract": " In recent years, multirotor unmanned aerial vehicles (UAVs) have become more and more important in the field of plant protection in China. Multirotor unmanned plant protection UAVs have been widely used in vast plains, hills, mountains, and other regions, and become an integral part of China’s agricultural mechanization and modernization. The easy takeoff and landing performances of UAVs are urgently required for timely and effective spraying, especially in dispersed plots and hilly mountains. However, the unclearness of wind field distribution leads to more serious droplet drift problems. The drift and distribution of droplets, which depend on airflow distribution characteristics of UAVs and the droplet size of the nozzle, are directly related to the control effect of pesticide and crop growth in different growth periods. This paper proposes an approach to research the influence of the downwash and windward airflow on the motion distribution of droplet group for the SLK-5 six-rotor plant protection UAV. At first, based on the Navier-Stokes (N-S) equation and SST k–ε turbulence model, the three-dimensional wind field numerical model is established for a six-rotor plant protection UAV under 3 kg load condition. Droplet discrete phase is added to N-S equation, the momentum and energy equations are also corrected for continuous phase to establish a two-phase flow model, and a three-dimensional two-phase flow model is finally established for the six-rotor plant protection UAV. B",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1996-1073/11/9/2399/pdf?version=1536667504",
+  "pdfs": [
+   "https://www.mdpi.com/1996-1073/11/9/2399/pdf?version=1536667504"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2022.981494",
+  "title": "Effect of flight velocity on droplet deposition and drift of combined pesticides sprayed using an unmanned aerial vehicle sprayer in a peach orchard",
+  "year": 2022,
+  "venue": "Frontiers in Plant Science",
+  "cites": 57,
+  "abstract": " Extensive research has been conducted on plant protection unmanned aerial vehicle (UAV) chemical application technology in recent years owing to its importance as a means of pest and disease control. UAV spraying in orchards faces the drawback of drift risk and can be hazardous to non-targeted crops, humans, and the environment. A detailed and systematic analysis must be performed to determine the uniformity and drift risk of plant UAV sprays. In this study, a peach orchard is sprayed with a plant-protection UAV at three different flight velocities and we evaluate the combined pesticide deposition performance of the canopy, ground loss, downwind ground drift, and airborne drift. Additionally, the droplet size and coverage rate in the canopy are calculated by using water-sensitive paper. The results demonstrate that there is significant difference in the droplet size at flight velocities of 1–3 m/s. The droplet size in the lower canopy is slightly smaller than those in the middle and upper parts. Increasing the flight velocity helps the pesticide droplets to spread and penetrate the canopy. However, it also causes a non-uniform pesticide deposition, reduced effective coverage ratio and effective density ratio. Among the three pesticides used in the experiment, imidacloprid exhibits the best deposition efficiency. The deposition amount and normalized deposition amount in the canopy were the highest at a flight velocity of 2 m/s, accompanied by a lower ground loss under the can",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.981494/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/fpls.2022.981494/pdf"
+  ]
+ },
+ {
+  "doi": "10.1007/s11119-024-10155-8",
+  "title": "Unmanned aerial system plant protection products spraying performance evaluation on a vineyard",
+  "year": 2024,
+  "venue": "Precision Agriculture",
+  "cites": 40,
+  "abstract": " Abstract \n                   \n                    In the context of increasing global food demand and the urgent need for production processes optimization, plant protection products play a key role in safeguarding crops from insects, pests, and fungi, responsible of plant diseases proliferation and yield losses. Despite the inaccurate distribution of conventional aerial spraying performed by airplanes and helicopters, Unmanned Aerial Spraying Systems (UASSs) offer low health risks and operational cost solutions, preserving crops and soil from physical damage. This study explores the impact of UASS flight height (2 m and 2.5 m above ground level), speed (1 m s\n                     −1 \n                    and 1.5 m s\n                     −1 \n                    ), and position (over the canopy and the inter-row) on vineyard aerial spraying efficiency by analysing Water Sensitive Papers droplet coverage, density, and Number Median Diameter using a MATLAB script. Flight position factor, more than others, influenced the application results. The specific configuration of 2 m altitude, 1.5 m s\n                     −1 \n                    cruising speed, and inter-row positioning yielded the best results in terms of canopy coverage, minimizing off-target and ground dispersion, and represented the best setting to facilitate droplets penetration, reaching the lowest parts generally more affected from disease. Further research is needed to assess UASS aerial PPP distribution effective",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s11119-024-10155-8.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s11119-024-10155-8.pdf",
+   "https://www.research.unipd.it/bitstream/11577/3518517/2/unpaywall-bitstream--448437213.pdf"
+  ]
+ },
+ {
+  "doi": "10.1088/1757-899x/455/1/012030",
+  "title": "Autonomous Agricultural Pesticide Spraying UAV",
+  "year": 2018,
+  "venue": "IOP Conference Series: Materials Science and Engineering",
+  "cites": 40,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://iopscience.iop.org/article/10.1088/1757-899X/455/1/012030/pdf",
+  "pdfs": [
+   "https://iopscience.iop.org/article/10.1088/1757-899X/455/1/012030/pdf"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2023.1093912",
+  "title": "Evaluation of aerial spraying application of multi-rotor unmanned aerial vehicle for Areca catechu protection",
+  "year": 2023,
+  "venue": "Frontiers in Plant Science",
+  "cites": 25,
+  "abstract": " Multi-rotor unmanned aerial vehicle (UAV) is a new chemical application tool for tall stalk tropical crop  Areca catechu , which could improve deposit performance, reduce operator healthy risk, and increase spraying efficiency. In this work, a spraying experiment was carried out in two  A. catechu  fields with two leaf area index (LAI) values, and different operational parameters were set. Spray deposit quality, spray drift, and ground loss were studied and evaluated. The results showed that the larger the LAI of  A. catechu , the lesser the coverage of the chemical deposition. The maximum coverage could reach 4.28% and the minimum 0.33%. At a flight speed of 1.5 m/s, sprayed droplets had the best penetration and worst ground loss. The overall deposition effect was poor when the flight altitudes were greater than 11.09 m and the flight speed was over 2.5 m/s. Comparing flight speed of 2.5 to 1.5 m/s, the overall distance of 90% of the total drift increased to double under the same operating parameters. This study presents reference data for UAV chemical application in  A. catechu  protection. ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1093912/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/fpls.2023.1093912/pdf"
+  ]
+ },
+ {
+  "doi": "10.4081/jae.2018.801",
+  "title": "Influence of canopy development in the vineyard on spray deposition from a tunnel sprayer",
+  "year": 2018,
+  "venue": "Journal of Agricultural Engineering",
+  "cites": 25,
+  "abstract": " Spray deposition from a tunnel, air-assisted sprayer was analysed during the whole season, following canopy development in a vertical-shoot-positioned vineyard. Four field tests were performed using hollow-cone, turbulence nozzles between the BBCH 15 (5 leaves unfolded) and BBCH 77 (berries beginning to touch) growth stages, plus an additional test with flat-fan, air-injection nozzles at BBCH 77. The main canopy parameters were assessed, including the canopy height range (0.6 m to 1.4 m), the leaf area index (LAI; 0.15 to 1.60) and the leaf layer index (LLI; 0.69 to 2.74). Total deposition on target (leaves and bunches) increased from 14.8% to 53.9% of volume applied, and was significantly related to the LLI (R² = 0.943); the relevance of such relationship in connection with the leaf wall area model for volume rate adjustment is discussed in the paper. Losses to the ground (1.9% to 8.1% of volume applied), spray recovery rate (31.0% to 67.2%) and losses owing to evaporation of the recycled liquid (0.1% to 3.5%) were also analysed. At BBCH 77, air-injection nozzles did not improve overall deposition in comparison to hollow-cone nozzles, but increased spray recovery (from 31.0% to 36.1%) and reduced (to 0.1%) evaporation of the recycled liquid, so that they may represent an option to avoid an excessive concentration in the tank towards the end of application. ",
+  "oa": true,
+  "oa_url": "https://www.agroengineering.org/index.php/jae/article/download/801/678",
+  "pdfs": [
+   "https://www.agroengineering.org/index.php/jae/article/download/801/678"
+  ]
+ },
+ {
+  "doi": "10.3390/app11020712",
+  "title": "Effects of Crop Protection Unmanned Aerial System Flight Speed, Height on Effective Spraying Width, Droplet Deposition and Penetration Rate, and Control Effect Analysis on Wheat Aphids, Powdery Mildew, and Head Blight",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "cites": 24,
+  "abstract": " As a new type of crop protection machinery, the Crop Protection Unmanned Aerial System (CPUAS) has developed rapidly and been widely used in China; currently, how to use the CPUAS scientifically has become a top priority. However, the relationships between the operating parameters of the CPUAS and the effective spraying width (ESW), droplet distribution characteristics, and control effects of insect pests and diseases are not clear yet. Therefore, three levels of flight speed (FS) as 3, 4, and 5 m/s, three levels of flight height (FH) as 1.5, 2.0, and 2.5 m, and spraying volume 2.0 L/min experiments were carried out to investigate the effects of FS and FH on the ESW, droplet deposition uniformity (DDU), and droplet penetration rate (DPR) by using an electric single-rotor CPUAS CE20. Based on the obtained results, combined with the insect pests and diseases occurrence agronomic laws, the optimal operation parameters of the CPUAS were selected to control the wheat aphids, powdery mildew, and head blight. The results showed that the ESW of CE20 was not consistent, the maximum value was 5.78 m, and the minimum one was 2.51 m. The FS had a highly significant impact on ESW (p = 0.0033 &lt; 0.01), while the FH and the interaction between FS and FH had no significant impact on ESW. The coefficients of variation (CV) of the droplet deposition were between 23.3% and 34.4%, which meant good deposition uniformity. The FH (p = 0.0019) and the interaction between FS and FH (p = 0.02) had ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/11/2/712/pdf?version=1610527496",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/11/2/712/pdf?version=1610527496"
+  ]
+ },
+ {
+  "doi": "10.1016/j.atech.2022.100145",
+  "title": "Canopy height estimation using drone-based RGB images",
+  "year": 2023,
+  "venue": "Smart Agricultural Technology",
+  "cites": 22,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2772375522001095/pdf",
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S2772375522001095/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy12051195",
+  "title": "Canopy Segmentation Method for Determining the Spray Deposition Rate in Orchards",
+  "year": 2022,
+  "venue": "Agronomy",
+  "cites": 21,
+  "abstract": " The effective quantification of deposition rate is of vital importance in optimizing the application performance and the utilization of pesticides; meanwhile, the canopies of fruit tree orchards are large, with dense branches and leaves shading each other, making it difficult to quantify spraying efficiency. Therefore, it is imperative to develop a facile methodology for assessing the performance of different spraying techniques in terms of distribution and utilization rate in orchards. To evaluate spraying efficacy in orchards, a canopy segmentation method was developed in to be able to determine the spray deposition rate. The distribution and deposition rate of spray liquid applied using three kinds of orchard sprayer were measured in a pear orchard and a peach orchard. The test results showed that the trailer sprayer had the highest deposition rates, with values of 31.54% and 56.92% on peach and pear trees, respectively. The deposition rates of the mounted sprayer in the peach and pear canopies were 21.75% and 40.61%, and the rates of the hand-held sprayer were 25.19% and 29.97%, respectively. The spray gun had the best droplet distribution uniformity, with CVs of the spray in the peach and pear canopies of 20.54% and 25.06%, respectively. The CVs in the peach and pear canopies were 35.98% and 26.54% for the trailer sprayer, and the CVs of the mounted sprayer were 92.52% and 94.90%, respectively. The canopy segmentation method could effectively be used to calculate the de",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/12/5/1195/pdf?version=1652696348",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/12/5/1195/pdf?version=1652696348",
+   "https://lirias.kuleuven.be/retrieve/484eed86-27d0-4615-b560-4fc837042e1b"
+  ]
+ },
+ {
+  "doi": "10.3389/fevo.2023.1138180",
+  "title": "Research and experiment of electrostatic spraying system for agricultural plant protection unmanned vehicle",
+  "year": 2023,
+  "venue": "Frontiers in Ecology and Evolution",
+  "cites": 19,
+  "abstract": "  Introduction  The traditional spraying system is not suitable for agricultural plant protection in small plots due to its disadvantages of weak droplet refining ability, small spraying area, large pesticide consumption, and high manual spraying cost. At present, spraying pesticide is the main way to resist crop diseases and insect pests. The utilization rate of pesticide is only 38.8% in China, which leads to serious waste and serious environmental pollution. It is necessary to develop advanced plant protection equipment and pesticide application technology to solve the problem. The combination of agricultural plant protection vehicle and electrostatic spray technology may solve the problems of spraying efficiency, droplet adsorption rate and evenness. It is of great significance to improve the efficiency of plant protection and pesticide utilization.    Methods  In this paper, the principle of droplet charging is described, an electrostatic spraying system is designed and tested, and the effects of charging voltage and pump pressure on the droplet charge ratio and droplet size are analyzed.    Results and discussion  This study has shown that electrostatic spraying systems are suitable for agricultural plant protection unmanned vehicles.  ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fevo.2023.1138180/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/fevo.2023.1138180/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy13010270",
+  "title": "Comparison between Drift Test Bench and Other Techniques in Spray Drift Evaluation of an Eight-Rotor Unmanned Aerial Spraying System: The Influence of Meteorological Parameters and Nozzle Types",
+  "year": 2023,
+  "venue": "Agronomy",
+  "cites": 18,
+  "abstract": " In the past decade, an unmanned aerial spraying system (UASS) was applied more and more widely for low-volume aerial pesticides spraying operations in China. However, UASS have a higher drift risk due to more fine droplets sprayed with a higher working height and a faster driving speed than ground sprayers. Study on UASS spray drift is a new hot spot within the field of pesticide application technology. The field test bench was originally designed and applied for the measurement of the spray drift potential of ground sprayers. No methodology using the test bench for UASS drift evaluation was reported. Based on our previous study, field drift measurements of an eight-rotor UASS were conducted using three techniques (test bench, ground petri dish, and airborne collection frame) in this study, and the effects of meteorological parameters and nozzle types were investigated, to explore the applicability and the feasibility of the test bench used in UASS field drift evaluation. The test bench is proven promising for direct drift determination of UASS and the described methodology enabled classification of different UASS configurations. Higher wind speeds and finer droplets produced higher drift values. The faster the wind speed and the lower the humidity, the more the spray drift. The test bench can reduce the site requirements and improve the efficiency of the field drift test. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/13/1/270/pdf?version=1673876216",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/1/270/pdf?version=1673876216"
+  ]
+ },
+ {
+  "doi": "10.31142/ijtsrd23161",
+  "title": "An Autonomous UAV for Pesticide Spraying",
+  "year": 2019,
+  "venue": "International Journal of Trend in Scientific Research and Development",
+  "cites": 17,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.ijtsrd.com/papers/ijtsrd23161.pdf",
+  "pdfs": [
+   "https://www.ijtsrd.com/papers/ijtsrd23161.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture13010094",
+  "title": "Spray Deposition and Distribution on Rice as Affected by a Boom Sprayer with a Canopy-Opening Device",
+  "year": 2022,
+  "venue": "Agriculture",
+  "cites": 16,
+  "abstract": " In China, rice growers predominantly use boom sprayers. However, boom sprayers have several drawbacks related to poor penetration in the middle and late stages of rice growth. Several studies have shown that the use of the canopy-opening device can improve droplet deposition in the middle and under layers of rice. Some growers doubt the efficacy of canopy-opening boom sprayers, whereas others have questions about their use. This study aimed to address both doubts and questions by evaluating the effect of spraying rice using a canopy-opening device and a canopy-opening divider combination device. The tested rice variety was “Longliangyou 2010”. Three different boom sprayers were evaluated for this purpose: (1) a boom sprayer with a canopy-opening device, (2) a boom sprayer with a canopy-opening divider combination device, and (3) a traditional boom sprayer. The effects of the position of the canopy-opening device and the spraying velocity on the deposition of droplets were considered. The experiments showed that the droplet coverage was significantly affected by boom sprayers, the position of the canopy-opening device, the spraying velocity, and the interaction of the position of the canopy-opening device and the spraying velocity. Under the spraying distance of 60 cm from the rice root and the spraying velocity of 1.2 m s−1, the spraying coverage of the paraxial surface of the whole canopy was higher than that of other treatment conditions when the canopy opening device was ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/13/1/94/pdf?version=1672305924",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/13/1/94/pdf?version=1672305924"
+  ]
+ },
+ {
+  "doi": "10.1017/wsc.2024.67",
+  "title": "Agricultural spray drone deposition, Part 2: operational height and nozzle influence pattern uniformity, drift, and weed control",
+  "year": 2024,
+  "venue": "Weed Science",
+  "cites": 15,
+  "abstract": " Abstract  Agricultural spray drone (ASD) use in managed turfgrass has been given limited attention in the scientific literature. Further, deposition patterns of ASD spray have been obscured in previous research by ambient wind, crop canopy interference, and limited sampling resolution. Using a continuous sampling method involving blue colorant and water sprayed over white Kraft paper that was assessed via digital image analysis of stain objects and referenced spectrophotometric analysis of extractant, deposition metrics were estimated across a 29.3-m transect perpendicular to an ASD or ground-sprayer spray swath. The ASD applies very fine droplets that are highly concentrated with herbicide, similar to ultra–low volume treatments, that improved smooth crabgrass [ Digitaria ischaemum  (Schreb.) Schreb. ex Muhl.] control compared with a ground sprayer when the ASD was operated 2 m above the turf. Unfortunately, these very fine droplets also drift, leading to four times greater droplet density at distance of almost 12 m away from the targeted spray swath following an operational height of 10 m compared with 2 m. As ASD operational height increases, drift and effective swath width at 30% coefficient of variation uniformity increases, while effective application rate, total deposition, and  D. ischaemum  control by quinclorac herbicide decreased. Total deposition decreased 6% for each meter increase in ASD operational height, likely due to evaporation. The potential losses due to",
+  "oa": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BC63228D24C1D1EC3761C02F74E2B747/S0043174524000675a.pdf/div-class-title-agricultural-spray-drone-deposition-part-2-operational-height-and-nozzle-influence-pattern-uniformity-drift-and-weed-control-div.pdf",
+  "pdfs": [
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BC63228D24C1D1EC3761C02F74E2B747/S0043174524000675a.pdf/div-class-title-agricultural-spray-drone-deposition-part-2-operational-height-and-nozzle-influence-pattern-uniformity-drift-and-weed-control-div.pdf",
+   "https://vtechworks.lib.vt.edu/bitstreams/630cc85c-e882-4cf4-82ff-7fa25c26cff9/download"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2023.1168228",
+  "title": "Productivity model and experiment of field crop spraying by plant protection unmanned aircraft",
+  "year": 2023,
+  "venue": "Frontiers in Plant Science",
+  "cites": 13,
+  "abstract": " Traditional agricultural production requires numerous human and material resources; however, agricultural production efficiency is low. The successful development of plant protection unmanned aerial vehicles (UAVs) has changed the operation mode of traditional agricultural production, saving human, material, and financial resources and significantly improving production efficiency. To summarize the process of improving the productivity of plant protection UAVs, this study established a productivity calculation model of UAVs based on the time composition of the UAV agricultural plant protection process, including spraying, turning, replenishment, and transfer times. The time required for the unmanned aircraft application process was counted through years of tracking the application process of eight different plant protection unmanned aircraft. Plot lengths of 100, 300, 500, 700, 1,000, 1,500, 2,000, 2,500, 3,000, and 3,500 m were established to calculate the theoretical productivity. The results showed that the productivity of different types of plant protection UAVs increased with an increase in plot length in the range of 100 to 1,500 m; however, when the plot length reached a certain value, the productivity growth rate slowed down or even decreased slightly. Simultaneously, based on the working area per 10,000 mu, the recommended plot length and the number of configured models for different models were recommended. If the plant protection UAV was distinguished by electric ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1168228/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/fpls.2023.1168228/pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10154536/pdf/fpls-14-1168228.pdf"
+  ]
+ },
+ {
+  "doi": "10.5755/j01.mech.26.1.23169",
+  "title": "Methodology of Measuring Spraying the Droplet Flow of Polymers from Nozzle",
+  "year": 2020,
+  "venue": "Mechanics",
+  "cites": 13,
+  "abstract": " With a purpose for textile material coating applications, a process of spraying the polymer flow is considered. The equipment for determining the polymer drop size is designed. The formulas for estimating the size of polymer droplets are validated. For controlling and measuring the polymer drop size in real time, the multi-frequency phase method is suggested to be used. Classification is needed to find a category, within which the measurement will be done. Photos of various particles are obtained while experiments of spraying polymers are conducted. The sizes of those particles are determined. It is ascertained with the laser measurement and the corresponding software that when polymer drops get onto a textile material, they cool rapidly. The quality of the material is maintained. For properly spraying the polymer, the pressure of 6 MPa and the nozzle diameter of 2 mm are sufficient. The structure of the textile material along with the coating is maintained best with these parameters. ",
+  "oa": true,
+  "oa_url": "https://mechanika.ktu.lt/index.php/Mech/article/download/23169/12976",
+  "pdfs": [
+   "https://mechanika.ktu.lt/index.php/Mech/article/download/23169/12976"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy12081960",
+  "title": "Characteristics on the Spatial Distribution of Droplet Size and Velocity with Difference Adjuvant in Nozzle Spraying",
+  "year": 2022,
+  "venue": "Agronomy",
+  "cites": 13,
+  "abstract": " The spatial distribution of droplet size and velocity affects the deposition and distribution on the target. In order to investigate the influence of different adjuvant and pressures on the spatial distribution of droplet size and velocity in atomization area of different nozzles, air induction flat fan nozzle IDK120-03, multi-range flat fan nozzle LU120-03 and anti-drift flat fan nozzle AD120-03 were selected. Phase Doppler Interferometer (PDI) was used to analyze and compare the distribution of droplet size and velocity in the atomization area of three nozzles when four typical adjuvant Maisi, Maidao, Adsee AB-600 and Surun sprayed at different pressures. The results show that the volume median diameter of droplet size has no obvious change along the vertical direction of the nozzle center and increases with distance in the horizontal direction, the droplet size decreases with increasing pressure at the same position, the adjuvant all increases the droplet size (about 12%, 12%, 10% and 9% for Maisi, Maidao, Surun and Adsee AB-600, respectively), IDK120-03 nozzle droplet size is the largest and LU120-03 nozzle is the smallest in the same position. For droplet velocity distribution, droplet velocity decrease in distance along the vertical and horizontal direction, respectively, the droplet velocity increases with increasing pressure at the same position, compared with water, the droplet velocity increased by about 13%, 9%, 8%, and 4% for Maisi, Maidao, Surun, and Adsee AB-60",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/12/8/1960/pdf?version=1661159179",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/12/8/1960/pdf?version=1661159179"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15161782",
+  "title": "LiDAR-Assisted UAV Variable-Rate Spraying System",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 11,
+  "abstract": " In wheat pest and disease control methods, pesticide application occupies a dominant position, and the use of UAVs for precise pesticide application is a key technology in precision agriculture. However, it is difficult for existing UAV spraying systems to accurately achieve variable spraying according to crop growth conditions, resulting in pesticide waste and environmental pollution. To address this issue, this paper proposes a LiDAR-assisted UAV variable-speed spraying system. Firstly, a biomass estimation model based on LiDAR data and RGB data is constructed, LiDAR point cloud data and RGB data are extracted from the target farmland, and, after preprocessing, key parameters including LiDAR feature variables, canopy cover, and visible-light vegetation indices are extracted from the two types of data. Using these key parameters as model inputs, multiple machine learning methods are employed to build a wheat biomass estimation model, and a variable spraying prescription map is generated based on the spatial distribution of biomass. Secondly, the variable-speed spraying system is constructed, which integrates a prescription map interpretation module and a PWM control module. Under the guidance of the variable spraying prescription map, the spraying rate is adjusted to achieve real-time variable spraying. Finally, a comparative experiment is designed, and the results show that the LiDAR-assisted UAV variable spraying system designed in this study performs better than the trad",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/16/1782/pdf?version=1755691849",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/16/1782/pdf?version=1755691849"
+  ]
+ },
+ {
+  "doi": "10.3390/su12177052",
+  "title": "Effect of Spray Application Technique on Spray Deposition and Losses in a Greenhouse Vegetable Nursery",
+  "year": 2020,
+  "venue": "Sustainability",
+  "cites": 10,
+  "abstract": " The cultivation of vegetables in greenhouses requires seedlings produced in nurseries with high levels of practice specialisation. The nurseries are dedicated to the early stages of growth, from sowing to the first leaves. There, the seeding density and the hydro-climatic conditions favour diseases. Plant protection treatments are carried out with the use of low-cost machines, whose efficiencies and safety conditions depend on the workers’ ability. The irrigation system with a mechanised horizontal spray boom could be an alternative solution to the hand-held spray gun. This research aimed to investigate the use of a horizontal boom sprayer for the distribution of pesticides in different pressure conditions and forward speeds compared with a spray gun, in relation to tomato growth stages. The tests were carried out on tomato seedlings grown in polystyrene seeding boxes and arranged on hanging benches. Deposits on the seedlings (µL cm−2) and losses in the soil (µL cm−2) were assessed by means of standard colorimetric analysis. In order to reduce the environmental pollution and increase the sustainability of the treatments, the pressure at the horizontal spray boom should be reduced and the arrangement of the outermost nozzles may also be better set on the boom. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2071-1050/12/17/7052/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2071-1050/12/17/7052/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture13101992",
+  "title": "Atomization Characteristics of a Hollow Cone Nozzle for Air-Assisted Variable-Rate Spraying",
+  "year": 2023,
+  "venue": "Agriculture",
+  "cites": 9,
+  "abstract": " During variable-rate spraying in orchards, the atomization characteristics and distribution of droplets in and out of the target area can be affected by the sprayer pressure. In this study, a variable-rate spraying control system test bench was designed, and a hollow cone nozzle QY82.317.22 was selected. The droplet atomization characteristics, including volume median diameter (Dv0.5), the relative span of the droplet spectrum, and droplet velocity at different spray pressures, were studied at distances ranging from 0.4 to 2.4 m from the nozzle orifice with an air velocity of 10 m/s at the nozzle orifice position. The effects of longitudinal distance, transverse distance, and spray pressure on Dv0.5, relative span, and droplet velocity were analysed by multiple linear regression analysis, and the regression model was established. The experimental results show that at a longitudinal distance of 1.8 m, Dv0.5 ranges from 120 to 150 μm, meeting the requirements for optimal droplet size for controlling crawling pests and plant diseases on crop leaves; and the relative span is 1.2, indicating a wide droplet spectrum. At different pressure conditions, Dv0.5 decreases as pressure increases. Through multiple linear regression analysis, the longitudinal distance, the transverse distance, and the spray pressure have high significance for Dv0.5 and the droplet velocity. The longitudinal distance and the transverse distance have a highly significant effect on the relative span. In this s",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/13/10/1992/pdf?version=1697192297",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/13/10/1992/pdf?version=1697192297"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy13112828",
+  "title": "Fixed Spraying Systems Application in Citrus Orchards: Nozzle Type and Nozzle Position Effects on Droplet Deposition and Pest Control",
+  "year": 2023,
+  "venue": "Agronomy",
+  "cites": 9,
+  "abstract": " Pesticide application is an essential means of controlling plant diseases and pests in citrus orchards. In recent years, fixed spraying systems have gradually been used as alternatives to traditional sprayers and manual sprayers in some hilly citrus orchards. In this paper, influences of fixed system spraying parameters, such as droplet size and spraying height, on spraying quality were elucidated and analyzed. The performances of two nozzle types, pressure-swirl nozzles and fixed spray plate sprinklers, were assessed and compared by effective droplet coverage ratio (DCR), droplet distribution uniformity coefficient of variation (CV), and droplet penetration ratio (DPR). The results showed that appropriately increasing droplet size and spraying height could improve the DCR and distribution uniformity of pressure-swirl nozzles. The DCR and distribution uniformity of fixed spray plate sprinklers had a positive correlation with droplet size, while spraying height had no significant effect on these variables. Additionally, with the increase in droplet size, DPR initially increased and then gradually decreased. The optimized results showed that the optimal parameters for pressure-swirl nozzles were a droplet size of 240 μm and spraying height of 100 cm, while for fixed spray plate sprinklers, the results were a droplet size of 240 μm and spraying height of 50 cm. Comparison results showed that the spraying quality of fixed spray plate sprinklers was better overall, with values of",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/13/11/2828/pdf?version=1700130001",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/11/2828/pdf?version=1700130001"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy15020367",
+  "title": "Optimization of Flight Mode and Coupling Analysis of Operational Parameters on Droplet Deposition and Drift of Unmanned Aerial Spraying Systems (UASS)",
+  "year": 2025,
+  "venue": "Agronomy",
+  "cites": 8,
+  "abstract": " In recent years, extensive research has been conducted on pesticide application technology using unmanned aerial spraying systems (UASS) due to their efficiency and ability to overcome terrain obstacles. However, the coupling effect between the operational parameters of UASS and their influence on droplet deposition has not been sufficiently studied. A thorough and methodical analysis is essential to assess the deposition performance and drift risk of UASS. This study evaluated the spraying performance of an electric six-rotor UASS in wheat fields in Zibo between 2021 and 2022, focusing on three operational modes determined by flight speed and flow rate. Furthermore, the individual effects of these two parameters on droplet deposition quality and drift risk were explored. Based on the deposition quality of in-swath droplets and the drift degree after application, the results demonstrate that the optimal comprehensive characteristics of droplet deposition occur at a flight speed of 4.5 m/s, a flow rate of 2.025 L/min, and a spray amount of 1 L/ha. The increase in spray flow rate (2.475 L/min) results in a 3.92-fold enhancement in the deposition rate within the spray area compared with that of group of the minimum spray flow rate (1.575 L/min). A higher flight speed (5.5 m/s) improves the uniformity of droplet deposition, with the coefficient of variation decreases by 25.2% compared with that of the minimum flight speed (3.5 m/s), and this higher flight speed leads to a drift ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/15/2/367/pdf?version=1738250678",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/15/2/367/pdf?version=1738250678"
+  ]
+ },
+ {
+  "doi": "10.1088/1742-6596/2557/1/012006",
+  "title": "Precision Variable-rate Control System for Mini-UAV-based Pesticide Application",
+  "year": 2023,
+  "venue": "Journal of Physics: Conference Series",
+  "cites": 8,
+  "abstract": " Abstract \n                Mechanized and efficient pesticide application is an effective measure to prevent crop diseases, control pests, and ensure stable yield. For crops in greenhouses, due to the complex operating environment, the traditional mechanical spraying method will lead to excessive pesticide spraying and pesticide residues. Based on the ultrasonic sensor array, a small crop canopy volume calculation model is proposed, and the Pulse Width Modulation (PWM) control model of nozzle flow is established. The compensation time of opening and closing delay of the nozzle was determined to be 0.201 s by the high-speed photography method. The optimal operating speed was determined to be 0.3 m·s −1  through the benchmark test. Then, the precision variable spraying control method was integrated to develop the precision variable plant protection UAV based on an ultrasonic sensor array. The test results showed that the droplet deposition density was greater than 20 drop s·cm −2 , and the droplet coverage rate of precision variable spraying was less than 30%. In the experimental area, the pesticide dosage of conventional and precision variable spraying was 0.24 L and 0.15 L, respectively, The precision variable-rate spraying saved pesticide usage by 34.5%. The system can realize precise variable spraying according to crop location and crop canopy volume changes. This study will promote the rapid development and application of precision spraying technology for small plant prote",
+  "oa": true,
+  "oa_url": "https://iopscience.iop.org/article/10.1088/1742-6596/2557/1/012006/pdf",
+  "pdfs": [
+   "https://iopscience.iop.org/article/10.1088/1742-6596/2557/1/012006/pdf"
+  ]
+ },
+ {
+  "doi": "10.3389/fagro.2025.1716113",
+  "title": "Field comparison of spray drift from unmanned aerial spraying systems using air-induction nozzles versus rotary atomizers",
+  "year": 2025,
+  "venue": "Frontiers in Agronomy",
+  "cites": 7,
+  "abstract": " \n                    Unmanned aerial spraying systems (UASS, hereafter ‘drones’) are increasingly deployed for pesticide application, yet field evidence on spray drift—particularly for rotary atomizers (RAT)—remains limited. We conducted ISO 22866 drift trials over short grass using two drones: a DJI Agras T30 fitted with air-induction nozzles (AIN) and a DJI Agras T25 fitted with rotary atomizers. Droplet-size spectra were determined in accordance with ISO 25358 for AIN and via an adapted scanning procedure for RAT. Target application rate was ~75 L ha\n                     - \n                    ¹ at a working width of 4 m, flight heights of 1.5–3.0 m, and flight speeds of 2.5–4.5 m s\n                     - \n                    ¹. Drift sediment was sampled 3–20 m downwind and expressed as a percentage of the application rate. Quantile regression (τ = 0.5, 0.9) on log-transformed sediment tested effects of distance, flight height, flight speed, atomizer type, and their interactions. Distance, flight height, atomizer type, and atomizer-specific interactions with flight speed and flight height were significant for the median response. RAT tended to produce higher drift under more extreme operating settings; however, at practical settings (2 m height, 2.5 m s\n                     - \n                    ¹ speed) RAT drift was equal to or lower than AIN, with only small and distance-specific median differences. These findings indicate that atomizer choice and operating envelope ",
+  "oa": true,
+  "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1716113/pdf",
+  "pdfs": [
+   "https://public-pages-files-2025.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1716113/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agronomy16010129",
+  "title": "Construction of a CFD Simulation and Prediction Model for Pesticide Droplet Drift in Agricultural UAV Spraying",
+  "year": 2026,
+  "venue": "Agronomy",
+  "cites": 4,
+  "abstract": " This study employed a combined approach of computational fluid dynamics (CFD), numerical simulations, and wind tunnel tests to investigate droplet drift characteristics and develop prediction models in order to address the issues of low pesticide utilization rates and high drift risk, associated with droplet drift during agricultural unmanned aerial vehicle (UAV) spraying, as well as the unreliable results of field experiments. Firstly, a numerical model of the rotor wind field was established using the multiple reference frame (MRF) method, while the realizable k-ε turbulence model was employed to analyze the flow field. The model’s reliability was verified through wind field tests. Next, the Euler–Lagrange method was used to couple the wind field with droplet movement. The drift characteristics of two flat-fan nozzles (FP90-02 and F80-02) were then compared and analyzed. The results showed that the relative error between the simulated and wind tunnel test values was within 20%. Centrifugal nozzle experiments were carried out using single-factor and orthogonal designs to analyze the effects of flight height, rotor wind speed, flight speed, and droplet size on drift. The priority order of influence was found to be “rotor wind speed &gt; flight height &gt; flight speed”, while droplet size (DV50 = 100–300 µm) was found to have no significant effect. Based on the simulation data, a multiple linear regression drift prediction model was constructed with a goodness of fit R2 valu",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2073-4395/16/1/129/pdf?version=1767619075",
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/16/1/129/pdf?version=1767619075"
+  ]
+ },
+ {
+  "doi": "10.33440/j.ijpaa.20190201.0018",
+  "title": "Exploring the potential of UAV imagery for variable rate spraying in cotton defoliation application",
+  "year": 2019,
+  "venue": "International Journal of Precision Agricultural Aviation",
+  "cites": 4,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "http://www.ijpaa.org/index.php/ijpaa/article/download/18/37",
+  "pdfs": [
+   "http://www.ijpaa.org/index.php/ijpaa/article/download/18/37"
+  ]
+ },
+ {
+  "doi": "10.1017/wsc.2024.66",
+  "title": "Agricultural spray drone deposition, Part 1: methods for high-throughput spray pattern analysis",
+  "year": 2024,
+  "venue": "Weed Science",
+  "cites": 4,
+  "abstract": " Abstract  Effective pesticide application is dependent on precise and sufficient delivery of active ingredients to targeted pests. Water-sensitive papers (WSPs) have been used to estimate the stain coverage, droplet density, droplet size, total spray volume, and other spray-quality metrics by analyzing deposit stains using image analysis software. However, because WSPs are expensive, they are typically distributed along unidimensional transects at intervals of 0.5 m or more, which comprises 0.5% or less of the total treated area. This might limit the ability to accurately represent the deposition of agricultural sprayers with irregular patterns, such as agricultural drone sprayers in the early developmental stage. This study introduces a novel approach utilizing white Kraft paper and a blue colorant proxy for assessing spray deposition. A custom Python-based image analysis tool, SprayDAT (Spray Droplet Analysis Tool), was developed and compared with traditional image analysis software, DepositScan. Both models showed increased accuracy in detecting larger objects, with SprayDAT generally performing better for smaller droplets. DepositScan underestimated the total deposited spray volume by up to 2.7 times less compared with the colorant extraction assessed via spectrophotometry and the predicted output based on flow rate, coverage, and speed. Accuracy of software-estimated spray volume declined with increasing total stain coverage, likely due to overlapping stain objects. Dro",
+  "oa": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3111EF60A6FF14527C8294DE162A774/S0043174524000663a.pdf/div-class-title-agricultural-spray-drone-deposition-part-1-methods-for-high-throughput-spray-pattern-analysis-div.pdf",
+  "pdfs": [
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3111EF60A6FF14527C8294DE162A774/S0043174524000663a.pdf/div-class-title-agricultural-spray-drone-deposition-part-1-methods-for-high-throughput-spray-pattern-analysis-div.pdf",
+   "https://vtechworks.lib.vt.edu/bitstreams/1be2d2ee-90fd-4aa1-8acc-0f69dae318a2/download"
+  ]
+ },
+ {
+  "doi": "10.13031/trans.58.10798",
+  "title": "Flow, Spray Pattern, and Droplet Spectra Characteristics of an Electronically Actuated Variable-Orifice Nozzle",
+  "year": 2015,
+  "venue": "Transactions of the ASABE",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://digitalcommons.unl.edu/context/biosysengfacpub/article/1472/viewcontent/Pitla_TASABE_2015_FLOW_SPRAY_PATTERN.pdf",
+  "pdfs": [
+   "https://digitalcommons.unl.edu/context/biosysengfacpub/article/1472/viewcontent/Pitla_TASABE_2015_FLOW_SPRAY_PATTERN.pdf",
+   "https://uknowledge.uky.edu/context/bae_facpub/article/1141/viewcontent/transactionsASABE_58_2_261_269.pdf"
+  ]
+ },
+ {
+  "doi": "10.18520/cs/v127/i3/297-306",
+  "title": "Optimizing the Impact of Spray Characteristics of Hybrid Drone on Spray Deposition in Cotton Crops",
+  "year": 2024,
+  "venue": "Current Science",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.18520/cs/v127/i3/297-306",
+  "pdfs": [
+   "https://doi.org/10.18520/cs/v127/i3/297-306"
+  ]
+ },
+ {
+  "doi": "10.3390/drones10040230",
+  "title": "Spray Deposition Responses to Drone Operational Parameters in Simulated Orchard",
+  "year": 2026,
+  "venue": "Drones",
+  "cites": 2,
+  "abstract": " Unmanned aerial vehicles (UAVs) are an alternative to traditional pesticide applications in orchards. Particularly, drones are an example of UAVs that have increased in popularity in recent years; however, relatively few studies have evaluated how spraying operation modes interact with other drone parameters within a single experimental framework. This study evaluated the effects of operation mode, application volume, flight height, and droplet size on spray coverage, droplet density, droplet spectra, and droplet size uniformity using the spraying drone DJI Agras T40 under a simulated canopy structure. A four-factorial experimental design was used; treatments included three operation modes (i.e., standard mode, fruit-tree mode, and spinning mode), two application volumes (i.e., 37.4 L/ha and 74.8 L/ha), two flight heights (i.e., 3 m and 5 m), and two droplet sizes (i.e., 150 μm and 300 μm). Operation mode was among the most influential factors affecting spray deposition quality. The spinning mode achieved the highest overall spray coverage (20.81%) and droplet density (172.44 drops/cm2), while the standard mode provided the most uniform spatial distribution. Results from the interaction analyses indicated that the parameter combination that produced the highest spray coverage within the tested ranges was an application volume of 74.8 L/ha, a flight height of 3 m, and a droplet size of 150 μm in the standard mode. For the fruit-tree mode, the highest spray coverage was observ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2504-446X/10/4/230/pdf?version=1774432697",
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/10/4/230/pdf?version=1774432697"
+  ]
+ },
+ {
+  "doi": "10.3389/fpls.2024.1337560",
+  "title": "Study on plant protection unmanned aerial vehicle spraying technology based on the thrips population activity patterns during the cotton flowering period",
+  "year": 2024,
+  "venue": "Frontiers in Plant Science",
+  "cites": 1,
+  "abstract": " Over the years, thrips have transitioned from a minor nuisance to a major problem, significantly impacting the yield and quality of cotton. Unmanned aerial vehicles (UAVs) for plant protection have emerged as an effective alternative to traditional pesticide spraying equipment. UAVs offer advantages such as avoiding crop damage and enhancing pesticide deposition on the plants and have become the primary choice for pesticide application in cotton fields. In this study, a 2-year field experiment found that the thrips population in a cotton field in Xinjiang, China, exhibited gradual growth during the early flowering phase, peaking in late July. The thrips population gradually shifted from the lower canopy to the upper canopy as the cotton flowers opened layer by layer. From 09:00 to 11:00 (GMT+8) and 19:00 to 21:00 (GMT+8), thrips mainly flew outside the flowers, while from 17:00 to 19:00 (GMT+8), they mostly inhabited the inner whorls of flowers. The insecticides 10% cyantraniliprole oil dispersion and 10% spinetoram suspension concentrate, sprayed by UAV, had the best control effect on thrips, with 80.51% and 79.22% control effect after 7 days of spraying, respectively. The optimal spraying time for 10% cyantraniliprole oil dispersion was 19:00 (GMT+8), and the control effect on thrips reached 91.16% at 7 days of spraying. During the cotton flowering period, thrips inhabited flowers in the evening and flew outside during the day. The best control effect on thrips was achieve",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3389/fpls.2024.1337560",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11233694/pdf/fpls-15-1337560.pdf"
+  ]
+ },
+ {
+  "doi": "10.3173/air.31.65",
+  "title": "Characterization of Three Drone-mountable Multispectral Cameras Using a Canopy Radiative Transfer Model to Observe Paddy Fields",
+  "year": 2022,
+  "venue": "Agricultural Information Research",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/air/31/3/31_65/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/air/31/3/31_65/_pdf"
+  ]
+ },
+ {
+  "doi": "10.53083/1996-4277-2025-246-4-69-75",
+  "title": "Determining the efficiency of plant spraying using a quadcopter-type unmanned aerial system (UAS)",
+  "year": 2025,
+  "venue": "Bulletin of Altai State Agricultural University",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://vestnik.asau.ru/index.php/vestnik/article/download/1977/2000",
+  "pdfs": [
+   "https://vestnik.asau.ru/index.php/vestnik/article/download/1977/2000"
+  ]
+ },
+ {
+  "doi": "10.25258/ijddt.16.45s.34",
+  "title": "Integrated UAV-Based Multispectral Scouting and Variable-Rate Aerial Spraying for Enhanced Crop Yield and Input Efficiency: A Field-Validated Study",
+  "year": 2026,
+  "venue": "International Journal of Drug Delivery Technology",
+  "cites": 0,
+  "abstract": " Precision agriculture demands integrated systems that couple accurate crop stress detection with targeted intervention to mitigate climate volatility and input overuse. Traditional manual scouting and uniform chemical application are spatially imprecise, labour-intensive, and environmentally burdensome. This study field-validates a closed-loop unmanned aerial vehicle (UAV) framework integrating AI-driven multispectral scouting with prescription-mapped variable-rate aerial spraying (VRS). A randomized complete block design with four replications was implemented in maize (Zea mays L.) across a 2.4 ha field in Davangere Karnataka, India. Scouting flights at 25 m altitude (1.8 cm ground sampling distance) utilized a MicaSense RedEdge-P and FLIR thermal sensor, with imagery processed through a radiometrically calibrated YOLOv8-Seg pipeline to detect early-stage disease, nutrient deficiency, and water stress. Prescription maps derived from NDRE and CWSI thresholds directly controlled a DJI Agras T40 centrifugal sprayer calibrated to ASABE S572.1 standards. The integrated system achieved an AI detection F1-score of 0.91, reduced agrochemical volume by 34.2%, and improved spray deposition uniformity (coefficient of variation = 18.4%) relative to conventional blanket spraying. Grain yield increased significantly by 11.7% (p &lt; 0.01), with water-sensitive paper coverage ranging from 0.049 to 4.866 µL cm⁻² in targeted zones. Economic analysis demonstrated a 142% first-season return o",
+  "oa": true,
+  "oa_url": "https://doi.org/10.25258/ijddt.16.45s.34",
+  "pdfs": [
+   "https://doi.org/10.25258/ijddt.16.45s.34"
+  ]
+ },
+ {
+  "doi": "10.1007/s11119-026-10407-9",
+  "title": "Comparison of low-volume spray application rates using UASS: implications for vine canopy deposition, spray quality, and in-field ground losses",
+  "year": 2026,
+  "venue": "Precision Agriculture",
+  "cites": 0,
+  "abstract": " Abstract \n                   \n                     Purpose \n                     This study aimed to identify stage-specific UASS operational settings for canopy-targeted one-way band spray mode in a vineyard. To this end, the trade-offs between canopy deposition, in-field ground losses, and spray quality were quantified across three growth stages. \n                   \n                   \n                     Methods \n                     \n                      Field trials were conducted at three growth stages (early, middle, late) using a canopy-targeted one-way band spray mode at fixed flight height. Five operational settings were tested, corresponding to application rates of 54.2, 72.9, 90.6, 105.8, and 142.2 L ha\n                       − 1 \n                      under the selected nozzle and pressure configurations. A dye tracer was used to quantify deposits on collectors placed in the canopy and on the ground. Spray quality was assessed with water sensitive papers to derive spray coverage and coverage density on the upper and lower leaf sides.\n                     \n                   \n                   \n                     Results \n                     \n                      Absolute canopy deposition increased with application rate; however, the vertical distribution consistently skewed towards the upper canopy, and this tendency became more pronounced at later growth stages, indicating reduced deposits within the grape band. In-field ground losses increased sharply",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s11119-026-10407-9.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s11119-026-10407-9.pdf",
+   "https://iris.unito.it/bitstream/2318/2150382/1/PDF%20Editoriale.pdf"
+  ]
+ },
+ {
+  "doi": "10.1017/wsc.2026.10152",
+  "title": "Effects of droplet size and spray width settings on drone spot spray deposition",
+  "year": 2026,
+  "venue": "Weed Science",
+  "cites": 0,
+  "abstract": " Abstract \n                   The rapid adoption of spray drones in agriculture has outpaced the scientific research needed to support their effective and safe use. While current research on spray drones has examined parameters like flight speed, flight height, application rate, and droplet sizes, the combined effects of spray width and droplet size settings remain unstudied, especially for spot spray applications. This study employed a three by three randomized complete block design to evaluate deposition and drift responses using a DJI Agras T40 drone. Water-sensitive cards were sprayed with water in a single pass under three spray width settings (3.0, 4.6, and 6.1 m) and three droplet size settings (220, 280, and 340 µm). Wider spray widths (4.6 and 6.1 m) and larger droplet size settings (340 µm) significantly increased application volume observed on water-sensitive cards, reflecting higher flow rates and lesser susceptibility of droplets to downwash effects. Increased flow rates reduce centrifugal nozzle spin, which resulted in significantly larger average droplet diameters at the 6.1-m setting. Effective swath width (ESW) measurements varied by method. The bilateral method produced the widest ESWs, whereas the 50% deposition and ESW30 methods produced ESWs at or below intended spray widths. Despite uniform droplet distribution (diameter variation coefficient &lt;20%), substantial drift occurred, extending up to eight times the intended spray width. Overall, our data sug",
+  "oa": true,
+  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/36A126FA1FB516A09B029B6FB149F9BD/S0043174526101520a.pdf/div-class-title-effects-of-droplet-size-and-spray-width-settings-on-drone-spot-spray-deposition-div.pdf",
+  "pdfs": [
+   "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/36A126FA1FB516A09B029B6FB149F9BD/S0043174526101520a.pdf/div-class-title-effects-of-droplet-size-and-spray-width-settings-on-drone-spot-spray-deposition-div.pdf"
+  ]
+ },
+ {
+  "doi": "10.1016/j.cropro.2016.03.018",
+  "title": "Droplet deposition and control effect of insecticides sprayed with an unmanned aerial vehicle against plant hoppers",
+  "year": 2016,
+  "venue": "Crop Protection",
+  "cites": 269,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s12355-019-00792-z",
+  "title": "Effects of Spray Parameters of Drone on the Droplet Deposition in Sugarcane Canopy",
+  "year": 2020,
+  "venue": "Sugar Tech",
+  "cites": 52,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2016.07.032",
+  "title": "Pressure, droplet size classification, and nozzle arrangement effects on coverage and droplet number density using air-inclusion dual fan nozzles for pesticide applications",
+  "year": 2016,
+  "venue": "Crop Protection",
+  "cites": 44,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1002/ps.7285",
+  "title": "Field evaluation of spray drift and nontargeted soybean injury from unmanned aerial spraying system herbicide application under acceptable operation conditions",
+  "year": 2022,
+  "venue": "Pest Management Science",
+  "cites": 30,
+  "abstract": " Abstract   Background  Droplets of plant production products sprayed from unmanned aerial spraying system (UASS) applications are prone to drift, threatening nontarget crops, humans, and environment. There are few studies that have investigated plant bioassay of UASS spray drift, and even fewer when it comes to herbicide application. This work reports a combined field‐scale evaluation of spray drift and plant bioassay for a rice herbicide florpyrauxifen‐benzyl application using a six‐rotor motor UASS under acceptable operating conditions. An artificial rice canopy was built to simulate a practical field application scenario and the soybean was applied to assess the nontargeted crop injury. The effects of nozzle type (droplet size), flight height, and adjuvant on spray deposition, sedimenting drift, airborne drift, and soybean injury were studied to explore the feasibility of UASS herbicide application.    Results  Under an average wind speed of 1.2–1.5 m s −1 , reduced flight height, increased droplet size, and adding nonionic surfactant resulted in greater deposition, lower drift, and less injury to soybean. Increasing droplet size by changing the nozzle was more effective compared with adding adjuvant and reducing the flight height, which offers greater flexibility and can accomplish better spray performance. The correlations between sedimenting drift and soybean injury percentage were highly significant ( P  &lt; 0.01,  r  &gt; 0.96). The calculated buffer distances of 7.",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.elstat.2017.08.005",
+  "title": "Aerial electrostatic spray deposition and canopy penetration in cotton",
+  "year": 2017,
+  "venue": "Journal of Electrostatics",
+  "cites": 30,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture15131374",
+  "title": "Field Study of UAV Variable-Rate Spraying Method for Orchards Based on Canopy Volume",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 27,
+  "abstract": " The use of unmanned aerial vehicle (UAV) pesticide spraying technology in precision agriculture is becoming increasingly important. However, traditional spraying methods struggle to address the precision application need caused by the canopy differences of fruit trees in orchards. This study proposes a UAV orchard variable-rate spraying method based on canopy volume. A DJI M300 drone equipped with LiDAR was used to capture high-precision 3D point cloud data of tree canopies. An improved progressive TIN densification (IPTD) filtering algorithm and a region-growing algorithm were applied to segment the point cloud of fruit trees, construct a canopy volume-based classification model, and generate a differentiated prescription map for spraying. A distributed multi-point spraying strategy was employed to optimize droplet deposition performance. Field experiments were conducted in a citrus (Citrus reticulata Blanco) orchard (73 trees) and a litchi (Litchi chinensis Sonn.) orchard (82 trees). Data analysis showed that variable-rate treatment in the litchi area achieved a maximum canopy coverage of 14.47% for large canopies, reducing ground deposition by 90.4% compared to the continuous spraying treatment; variable-rate treatment in the citrus area reached a maximum coverage of 9.68%, with ground deposition reduced by approximately 64.1% compared to the continuous spraying treatment. By matching spray volume to canopy demand, variable-rate spraying significantly improved droplet dep",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture15131374",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2023.106433",
+  "title": "CFD analysis and RBFNN-based optimization of spraying system for a six-rotor unmanned aerial vehicle (UAV) sprayer",
+  "year": 2023,
+  "venue": "Crop Protection",
+  "cites": 25,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2022.100153",
+  "title": "Unmanned aerial vehicle based tree canopy characteristics measurement for precision spray applications",
+  "year": 2023,
+  "venue": "Smart Agricultural Technology",
+  "cites": 23,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2022.100153",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.agwat.2024.109213",
+  "title": "Depth-specific soil moisture estimation in vegetated corn fields using a canopy-informed model: A fusion of RGB-thermal drone data and machine learning",
+  "year": 2025,
+  "venue": "Agricultural Water Management",
+  "cites": 20,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.agwat.2024.109213",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2025.110606",
+  "title": "A variable-rate spraying method fusing canopy volume and disease detection to reduce pesticide dosage",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 17,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2023.106203",
+  "title": "Double-spraying with different routes significantly improved control efficacies of herbicides applied by unmanned aerial spraying system: A case study with rice herbicides",
+  "year": 2023,
+  "venue": "Crop Protection",
+  "cites": 14,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2019.104938",
+  "title": "Online spraying quality assessment system of plant protection unmanned aerial vehicle based on Android client",
+  "year": 2019,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 14,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2024.106588",
+  "title": "Spray deposition in an artificial grapevine canopy as affected by spray angle regulation systems of radial airflow air-assisted sprayers",
+  "year": 2024,
+  "venue": "Crop Protection",
+  "cites": 11,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.2139/ssrn.4374172",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.ecoenv.2024.117075",
+  "title": "Comparison of off-target pesticide drift in paddy fields from unmanned aerial vehicle spraying using cellulose deposition sampler",
+  "year": 2024,
+  "venue": "Ecotoxicology and Environmental Safety",
+  "cites": 10,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.ecoenv.2024.117075",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.cropro.2023.106503",
+  "title": "Double-spraying with different routes significantly improved the performance of both pre- and post-emergence wheat herbicides applied by unmanned aerial spraying systems",
+  "year": 2024,
+  "venue": "Crop Protection",
+  "cites": 9,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agronomy14092125",
+  "title": "Effects of Spray Adjuvants on Droplet Deposition Characteristics in Litchi Trees under UAV Spraying Operations",
+  "year": 2024,
+  "venue": "Agronomy",
+  "cites": 9,
+  "abstract": " In the last decade, unmanned aerial vehicles (UAVs) for plant protection have rapidly developed worldwide as a new method for pesticide application, especially in China and other Asian countries. To improve the deposition quality in UAV applications, adding appropriate types of spray adjuvants into pesticide solutions is one of the most effective ways to facilitate droplet deposition and control efficacy. At present, research on spray adjuvants for UAVs are mainly based on droplet drift and laboratory tests. Few studies have been conducted on the physicochemical properties of spray adjuvants and the effects of droplet deposition characteristics. To explore the properties of four different kinds of spray adjuvants (Mai Fei, Bei Datong, G-2801, and Agrospred 910) and the deposition characteristics of spray adjuvants on litchi leaves, an automatic surface tension meter, a contact angle measuring device, an ultraviolet visible spectrophotometer, and a DJI AGRAS T30 plant protection UAV was used to measure the surface tension, contact angle, and droplet deposition characteristics on litchi under UAV spraying operations. The results showed that the addition of spray adjuvants could significantly reduce the surface tension of the solution. The surface tension value of the solution after adding the spray additives was reduced by 53.1–68.9% compared with the control solution. Among them, the Agrospred 910 spray adjuvant had the best effect on reducing the surface tension of the solut",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agronomy14092125",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1002/ps.7371",
+  "title": "<scp>CFD</scp>‐based pesticide selection for a nozzle used in a six‐rotor <scp>UAV</scp> in hover mode for tea spraying",
+  "year": 2023,
+  "venue": "Pest Management Science",
+  "cites": 8,
+  "abstract": " Abstract   BACKGROUND  A key challenge for unmanned aerial vehicle (UAV) spraying sometimes used in tea plantations is the downwash flow structure there stronger than in crops. In addition, the UAV spray is affected by the relationship between the nozzle design and the pesticide. However, there is little current research on this aspect. As a preliminary step this study focuses on the most appropriate pesticide for a designated nozzle in a six‐rotor UAV according to the nozzle–pesticide relationship using a three‐dimensional computational fluid dynamics model. This model considers the downwash flow structure effect and nozzle spray performance in hover. Nozzle FVP110‐02, widely used in six‐rotor UAVs, is used as a representative nozzle and bifenthrin and tea saponin water, commonly used in tea plantations, are used as the pesticides.    RESULTS  The downwash flow structure of the six‐rotor UAV in hover was conveniently controlled by the flight height and rotational speed, thereby causing the turbulence to be more stable. For nozzle FVP110‐02, bifenthrin was more appropriate than tea saponin water at the same concentration, whilst bifenthrin and tea saponin water at a concentration of 1:1000 showed the best performance under identical working conditions.    CONCLUSION  The numerical model developed here was shown to be effective for investigating the relationship between nozzle and pesticide. Our findings will help to not only improve UAV spraying for tea cultivation but also ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2024.100510",
+  "title": "Design and systematic evaluation of an under-canopy robotic spray system for row crops",
+  "year": 2024,
+  "venue": "Smart Agricultural Technology",
+  "cites": 7,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2024.100510",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.111481",
+  "title": "Optimization of spraying quality and drift risk in unmanned aerial spraying systems (UASS) based on Multi-Gradient droplet size control",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 6,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101730",
+  "title": "Effect of spraying drone flight parameters on vineyard canopy coverage and droplet deposition",
+  "year": 2026,
+  "venue": "Smart Agricultural Technology",
+  "cites": 6,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101730",
+  "pdfs": []
+ },
+ {
+  "doi": "10.25186/.v15i.1777",
+  "title": "Canopy volume and application rate interaction on spray deposition for different phenological stages of coffee crop",
+  "year": 2020,
+  "venue": "Coffee Science",
+  "cites": 4,
+  "abstract": " Coffee plants (Coffea arabica L.) present dense foliage that obstruct the entering of pesticides inside the plant canopy uniformly. Adjust the application rate concerning the plant canopy volume can be a way to make the pesticide applications more efficient. The objective of this study was to evaluate the deposition of spray solution on coffee leaves with different volumes of plant canopy and different application rates; additionally, to determine the specific volume indexes for different coffee phenological stages. The studies of coffee leaf deposition were performed on commercial fields of C. arabica - Topázio MG 1190 and Catuaí Vermelho IAC 99 cultivars, in different months. Three volumes of vegetation ranging from 8.572 to 16.200 m3 ha-1 - obtained from the calculation of tree-row volume (TRV) performed in 20 plants - and five application rates (200, 300, 400, 600 and 800 L ha-1) and in each phenological stage (maturation, post-harvest, grain filling) were evaluated in a randomized block design with five replications. A bright blue marker was added to the spray solution to be detected by spectrophotometry in order to study the spray deposition and losses to the soil. After the treatment applications, ten coffee leaves corresponding to the 1st pair of leaf from an orthotropic branch of each third of the coffee plant (upper, middle, lower) were randomly collected. Petri dishes were used to evaluate the losses to the soil. The TRV and leaf density should be considered toget",
+  "oa": true,
+  "oa_url": "https://doi.org/10.25186/.v15i.1777",
+  "pdfs": []
+ },
+ {
+  "doi": "10.33440/j.ijpaa.20200304.103",
+  "title": "Droplet deposition characteristics of plant protection UAV spraying at night",
+  "year": 2018,
+  "venue": "International Journal of Precision Agricultural Aviation",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.33440/j.ijpaa.20200304.103",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101589",
+  "title": "Spray deposition and coverage on nursery trees from precision applications of a laser-guided variable-rate spray system",
+  "year": 2025,
+  "venue": "Smart Agricultural Technology",
+  "cites": 3,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101589",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101741",
+  "title": "Comparison of spray drift between spraying drone and conventional airblast sprayer in vineyards",
+  "year": 2026,
+  "venue": "Smart Agricultural Technology",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101741",
+  "pdfs": []
+ },
+ {
+  "doi": "10.31993/2308-6459-2018-2(96)-46-50",
+  "title": "Economic justification of ultra-low volume spraying technology with forced deposition of drops in integrated crop protection system",
+  "year": 2018,
+  "venue": "PLANT PROTECTION NEWS",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.31993/2308-6459-2018-2(96)-46-50",
+  "pdfs": []
+ },
+ {
+  "doi": "10.9734/jeai/2025/v47i103796",
+  "title": "Integration of UAV Remote Sensing and Variable-Rate Spraying in Efficient Rice Blast Control",
+  "year": 2025,
+  "venue": "Journal of Experimental Agriculture International",
+  "cites": 1,
+  "abstract": " Drone-based remote sensing and precision spraying present a novel method for sustainable crop protection. This research focused on identifying rice blast disease in paddy fields through the use of drone-mounted multispectral sensors and assessing the effectiveness of drone sprayers for targeted pesticide application. The severity of the disease was mapped utilizing NDVI, NDRE, and canopy temperature indices, which exhibited strong correlations with ground-truth observations (r = –0.82 for NDVI, r = –0.76 for NDRE, r = +0.70 for canopy temperature).Prescription maps facilitated variable-rate fungicide application via a drone sprayer, in contrast to traditional knapsack spraying. The findings indicated that drone-based variable spraying led to a 44% reduction in pesticide usage, an 11.6% increase in yield, and enhanced disease control efficacy. ANOVA analysis confirmed significant differences among the treatments (p &lt; 0.001). This study illustrates the potential of UAV-based disease monitoring and spraying as a cost-effective and environmentally friendly approach to crop protection in rice agriculture. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.9734/jeai/2025/v47i103796",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2025.101164",
+  "title": "Development of a capacitive sensor for spray deposition and drift measurements",
+  "year": 2025,
+  "venue": "Smart Agricultural Technology",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2025.101164",
+  "pdfs": []
+ },
+ {
+  "doi": "10.12972/pastj.20210009",
+  "title": "Assessment of collector materials for spray deposition measurement for Unmanned Aerial Spraying System",
+  "year": 2021,
+  "venue": "Precision Agriculture Science and Technology",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.47528/1026-8634_2023_1_8",
+  "title": "Application of unmanned aerial vehicles for plant protection",
+  "year": 2023,
+  "venue": "Защита и карантин растений",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.atech.2026.102297",
+  "title": "Precision pesticide application in greenhouse asparagus: A semantic segmentation approach for canopy-adapted variable-rate spraying",
+  "year": 2026,
+  "venue": "Smart Agricultural Technology",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.atech.2026.102297",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriengineering8110472",
+  "title": "3D Scheduling for UAV in Pesticide Spraying Based on Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "AgriEngineering",
+  "cites": 0,
+  "abstract": " Crop protection UAVs face scheduling challenges in irregular hilly terrain due to topography, battery limits, variable-mass energy consumption, and spray costs. The core problem addressed in this study is how to jointly optimize the three-dimensional visiting sequence of heterogeneous spraying grids and the multi-mode mid-mission resupply decisions for a UAV under spatially uneven pest distributions. Specifically, this study aims to minimize the total operational economic cost—integrating energy consumption, pilot labor, and equipment depreciation—while strictly satisfying full-coverage and onboard resource safety constraints. Spatial heterogeneity in pest severity makes traditional reciprocating spraying ineffective for cost-optimal coverage. We subdivide the operational area into two grid sizes: large grids representing low-pest-infested zones requiring conventional spraying, and small grids indicating high-pest-infested areas demanding targeted enhanced spraying. We transform continuous full-area spraying into a sequential decision-making problem over swath-matched 3D grid centers, solved using a semantically decoupled dual-branch Double Dueling Deep Recurrent Q-Network (D3QN) to develop a three-dimensional variable-rate spraying schedule that minimizes overall costs while satisfying multiple physical constraints. A reward function centered on undiscounted total cost is designed, complemented by four active resupply strategies enabling end-to-end learning of scheduling de",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriengineering8110472",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/tiv.2026.3661099",
+  "title": "Complete Coverage Route Planning for Pesticide-Spraying UAV Considering Varying Wind",
+  "year": 2026,
+  "venue": "IEEE Transactions on Intelligent Vehicles",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.12677/hjas.2020.102013",
+  "title": "A UAV for Pesticide Spraying",
+  "year": 2020,
+  "venue": "Hans Journal of Agricultural Sciences",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3146/0095-3679-53-ps1666",
+  "title": "Spray deposition and efficacy of fungicide applications with spray drone in peanut",
+  "year": 2026,
+  "venue": "Peanut Science",
+  "cites": 0,
+  "abstract": " The use of spray drones for applying pesticides in row crops has increased rapidly in recent years. Consequently, there is growing interest among applicators and growers in their use for fungicide applications in peanut; however, limited information is available on their spray performance and the effectiveness of disease management in peanut. Therefore, studies were conducted in 2023 and 2024 to evaluate spray deposition within the peanut canopy and the efficacy of fungicides applied using a commercial spray drone (DJI T30), and to compare it with traditional ground sprayer applications. The spray deposition within the peanut canopy was assessed at different intervals (45, 60, 90, and 120 days after planting) during the season, while fungicides were applied using both the ground sprayer and spray drone throughout the season. Disease control and yield were recorded at harvest to assess the efficacy of the fungicide applications. The ground sprayer provided greater spray coverage and droplet density than the spray drone within the peanut canopies. The spray drone also exhibited greater variability in spray deposition within the swath than the ground sprayer. For both the ground sprayer and the spray drone, the spray coverage and droplet density decreased from the upper to the lower canopies. Despite reduced coverage and greater in-swath variability, the spray drone showed similar disease control for leaf spot and stem rot as the ground sprayer in 2023. Due to low disease press",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3146/0095-3679-53-ps1666",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriengineering8080336",
+  "title": "Canopy Position and Wind Drive Agrochemical Deposition Across Aerial and Ground-Based Spray Systems in Coffee",
+  "year": 2026,
+  "venue": "AgriEngineering",
+  "cites": 0,
+  "abstract": " Achieving uniform agrochemical deposition in coffee is challenging because canopy structure, terrain, and wind conditions influence spray movement and retention. This study compared an unmanned aerial spray system (UASS), backpack sprayer, and tractor-mounted sprayers across three commercial coffee farms on Hawai‘i Island. Spray coverage, droplet density, droplet size metrics, and operational efficiency were evaluated using water-sensitive cards positioned throughout the canopy and analyzed using mixed-effects models. UASS produced significantly lower spray coverage and droplet density than the ground-based application systems, whereas backpack and tractor sprayers did not differ. Deposition patterns varied with canopy position, with application method effects depending on canopy height, depth, and aspect. Volume median diameter decreased in the upper canopy and with increasing wind speed, while relative span varied modestly among methods and was greater within the canopy interior. Canopy position and wind strongly shaped agrochemical deposition across spray platforms. Although UASS required less field labor and improved accessibility in terrain-limited systems, these operational advantages were accompanied by reduced deposition relative to ground-based sprayers. These findings demonstrate that canopy position and environmental conditions strongly influence agrochemical deposition and support UASS as a complementary application platform rather than a direct replacement for c",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriengineering8080336",
+  "pdfs": []
+ }
+]

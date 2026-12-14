@@ -1,0 +1,920 @@
+TY  - JOUR
+TI  - Design of Plant Protection UAV Variable Spray System Based on Neural Networks
+AU  - Sheng Wen
+AU  - Quanyong Zhang
+AU  - Xuanchun Yin
+PY  - 2019
+JO  - Sensors
+VL  - 19
+IS  - 5
+SP  - 1112
+DO  - 10.3390/s19051112
+UR  - https://doi.org/10.3390/s19051112
+KW  - 植物保护
+N1  - [01-01] 多旋翼植保无人机（四旋翼，机腹药箱）；变量喷头＋隔膜泵＋多传感器，机腹喷杆横挂，喷头下压安装
+ER  - 
+
+TY  - JOUR
+TI  - Effect of Droplet Size Parameters on Droplet Deposition and Drift of Aerial Spraying by Using Plant Protection UAV
+AU  - Shengde Chen
+AU  - Yubin Lan
+AU  - Zhiyan Zhou
+PY  - 2020
+JO  - Agronomy
+VL  - 10
+IS  - 2
+SP  - 195
+DO  - 10.3390/agronomy10020195
+UR  - https://doi.org/10.3390/agronomy10020195
+KW  - 植物保护
+N1  - [01-02] 多旋翼植保无人机（四旋翼）；TEEJET 系列不同孔径液力喷头（4 种，VMD 95.21/121.43/147.28/185.09 μm）
+ER  - 
+
+TY  - JOUR
+TI  - Review of agricultural spraying technologies for plant protection using unmanned aerial vehicle (UAV)
+AU  - Haibo Chen
+AU  - Yubin Lan
+PY  - 2021
+JO  - International Journal of Agricultural and Biological Engineering
+VL  - 14
+IS  - 1
+SP  - 38–49
+DO  - 10.25165/j.ijabe.20211401.5714
+UR  - https://doi.org/10.25165/j.ijabe.20211401.5714
+KW  - 植物保护
+N1  - [01-03] 以多旋翼植保无人机为主，兼及单旋翼与固定翼；离心雾化与液力雾化喷头、喷杆布局（综述层面归纳）
+ER  - 
+
+TY  - JOUR
+TI  - Research advances of the drift reducing technologies in application of agricultural aviation spraying
+AU  - Shengde Chen
+AU  - Yubin Lan
+PY  - 2021
+JO  - International Journal of Agricultural and Biological Engineering
+VL  - 14
+IS  - 5
+SP  - 1–10
+DO  - 10.25165/j.ijabe.20211405.6225
+UR  - https://doi.org/10.25165/j.ijabe.20211405.6225
+KW  - 植物保护
+N1  - [01-04] 农业航空平台：固定翼、有人直升机与多旋翼植保无人机；静电喷头、防飘喷头、辅助气流喷杆、喷雾助剂（分类综述）
+ER  - 
+
+TY  - JOUR
+TI  - Characteristics of unmanned aerial spraying systems and related spray drift: A review
+AU  - Pengchao Chen
+AU  - Jean Paul Douzals
+AU  - Yubin Lan
+PY  - 2022
+JO  - Frontiers in Plant Science
+SP  - 13:
+DO  - 10.3389/fpls.2022.870956
+UR  - https://doi.org/10.3389/fpls.2022.870956
+KW  - 植物保护
+N1  - [01-05] 无人航空喷洒系统（UASS），多旋翼为主；多旋翼＋喷头/喷杆布局；旋翼数量与尺寸、载荷、喷幅
+ER  - 
+
+TY  - JOUR
+TI  - Progress in Agricultural Unmanned Aerial Vehicles (UAVs) Applied in China and Prospects for Poland
+AU  - Linlin Wang
+AU  - Xinrong Huang
+AU  - Wanjian Li
+PY  - 2022
+JO  - Agriculture
+VL  - 12
+IS  - 3
+SP  - 397
+DO  - 10.3390/agriculture12030397
+UR  - https://doi.org/10.3390/agriculture12030397
+KW  - 植物保护
+N1  - [01-06] 多旋翼（电动/油动）为主，兼及单旋翼；喷洒系统、撒播器、授粉装置等任务载荷谱系
+ER  - 
+
+TY  - JOUR
+TI  - Advancements in variable rate spraying for precise spray requirements in precision agriculture using Unmanned aerial spraying Systems: A review
+AU  - Abbas Taseer
+AU  - Xiongzhe Han
+PY  - 2024
+JO  - Computers and Electronics in Agriculture
+VL  - 219
+SP  - 108841
+DO  - 10.1016/j.compag.2024.108841
+UR  - https://doi.org/10.1016/j.compag.2024.108841
+KW  - 植物保护
+N1  - [01-07] 无人航空喷洒系统（UASS），多旋翼；机电流量控制阀、PWM 喷头、多光谱/高光谱传感与处方图
+ER  - 
+
+TY  - JOUR
+TI  - Development and Prospect of UAV-Based Aerial Electrostatic Spray Technology in China
+AU  - Yali Zhang
+AU  - Xinrong Huang
+AU  - Yubin Lan
+PY  - 2021
+JO  - Applied Sciences
+VL  - 11
+IS  - 9
+SP  - 4071
+DO  - 10.3390/app11094071
+UR  - https://doi.org/10.3390/app11094071
+KW  - 植物保护
+N1  - [01-08] 多旋翼植保无人机（机载静电喷雾系统）；静电喷头（感应式/接触式充电）＋高压静电发生器，机腹喷杆安装
+ER  - 
+
+TY  - JOUR
+TI  - Independent Control Spraying System for UAV-Based Precise Variable Sprayer: A Review
+AU  - Adhitya Saiful Hanif
+AU  - Xiongzhe Han
+AU  - Seung-Hwa Yu
+PY  - 2022
+JO  - Drones
+VL  - 6
+IS  - 12
+SP  - 383
+DO  - 10.3390/drones6120383
+UR  - https://doi.org/10.3390/drones6120383
+KW  - 植物保护
+N1  - [01-09] 多旋翼（四/六/八旋翼）、单旋翼；微控制器＋传感器＋泵＋喷头的独立控制喷洒模块，机腹集成
+ER  - 
+
+TY  - JOUR
+TI  - Unmanned aerial system plant protection products spraying performance evaluation on a vineyard
+AU  - Alberto Sassu
+AU  - Vasilis Psiroukis
+AU  - Francesco Bettucci
+PY  - 2024
+JO  - Precision Agriculture
+VL  - 25
+IS  - 4
+SP  - 2082–2112
+DO  - 10.1007/s11119-024-10155-8
+UR  - https://doi.org/10.1007/s11119-024-10155-8
+KW  - 植物保护
+N1  - [01-10] 商用多旋翼 UASS（DJI Agras T16）；常规喷头与空气注入式（AI）喷头，机腹喷杆
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation and experimental verification on downwash air flow of six-rotor agricultural unmanned aerial vehicle in hover
+AU  - Yang Fengbo
+AU  - Xue Xinyu
+AU  - Zhang Ling
+AU  - Sun Zhu
+PY  - 2017
+JO  - Int J Agric & Biol Eng
+VL  - 10
+IS  - 4
+SP  - 41-53
+DO  - 10.25165/j.ijabe.20171004.3077
+UR  - https://doi.org/10.25165/j.ijabe.20171004.3077
+KW  - 01 植物保护
+N1  - [01-11] SLK-5 六旋翼植保机（悬停，未装喷施系统）；CFD（RANS+RNG k-ε+动网格）仿真悬停下洗流场，Kestrel 实测校验
+ER  - 
+
+TY  - JOUR
+TI  - The influence of rotor downwash on spray distribution under a quadrotor unmanned aerial system
+AU  - Matthew Coombes
+AU  - Sam Newton
+AU  - James Knowles
+AU  - Andrew Garmory
+PY  - 2022
+JO  - Computers and Electronics in Agriculture
+VL  - 196
+SP  - 106807
+DO  - 10.1016/j.compag.2022.106807
+UR  - https://doi.org/10.1016/j.compag.2022.106807
+KW  - 01 植物保护
+N1  - [01-12] 四旋翼 UAS（仿真为主，室内单旋翼试验校验）；RANS 流场＋拉格朗日粒子追踪，叶片元作动盘模型，单/多旋翼下喷施
+ER  - 
+
+TY  - JOUR
+TI  - Distribution characteristics on droplet deposition of wind field vortex formed by multi-rotor UAV
+AU  - Shuang Guo
+AU  - Jiyu Li
+AU  - Weixiang Yao
+PY  - 2019
+JO  - PLOS ONE
+VL  - 14
+IS  - 7
+SP  - e0220024
+DO  - 10.1371/journal.pone.0220024
+UR  - https://doi.org/10.1371/journal.pone.0220024
+KW  - 01 植物保护
+N1  - [01-13] 四旋翼植保机（4 只扇形喷头，间距 600 mm）；六次单程喷洒形成 OV/SV/NV 三类下洗涡旋，WSP 三层采样分析沉积
+ER  - 
+
+TY  - JOUR
+TI  - Downwash distribution of single-rotor unmanned agricultural helicopter on hovering state
+AU  - Zhang Songchao
+AU  - Xue Xinyu
+AU  - Sun Zhu
+AU  - Zhou Lixin
+AU  - Jin Yongkui
+PY  - 2017
+JO  - Int J Agric & Biol Eng
+VL  - 10
+IS  - 5
+SP  - 14-24
+DO  - 10.25165/j.ijabe.20171005.3079
+UR  - https://doi.org/10.25165/j.ijabe.20171005.3079
+KW  - 01 植物保护
+N1  - [01-14] 单旋翼无人直升机 N-3（悬停，未装喷施系统）；CFD 仿真＋环形-径向-分布点法实测（8 方向 45°、0.5 m 步长）
+ER  - 
+
+TY  - JOUR
+TI  - Evaluation of Spray Drift of Plant Protection Drone Nozzles Based on Wind Tunnel Test
+AU  - Guobin Wang
+AU  - Tongsheng Zhang
+AU  - Cancan Song
+PY  - 2023
+JO  - Agriculture
+VL  - 13
+IS  - 3
+SP  - 628
+DO  - 10.3390/agriculture13030628
+UR  - https://doi.org/10.3390/agriculture13030628
+KW  - 01 植物保护
+N1  - [01-15] 无整机（风洞喷头试验台）；风洞内测液压/离心喷头飘移，罗丹明 B 示踪，比较助剂影响
+ER  - 
+
+TY  - JOUR
+TI  - Effect of flight velocity on droplet deposition and drift of combined pesticides sprayed using an unmanned aerial vehicle sprayer in a peach orchard
+AU  - Longlong Li
+AU  - Zhihong Hu
+AU  - Qingju Liu
+PY  - 2022
+JO  - Frontiers in Plant Science
+VL  - 13
+SP  - 981494
+DO  - 10.3389/fpls.2022.981494
+UR  - https://doi.org/10.3389/fpls.2022.981494
+KW  - 01 植物保护
+N1  - [01-16] 四旋翼植保机 3WYD-4-22A（22 L 药箱，每旋翼下 1 只扇形喷头）；三档飞行速度作业，WSP 分层采样＋LC-MS 测三种农药沉积、地面流失与飘移
+ER  - 
+
+TY  - JOUR
+TI  - Effect of Application Height and Ground Speed on Spray Pattern and Droplet Spectra from Remotely Piloted Aerial Application Systems
+AU  - Daniel E. Martin
+AU  - Wayne E. Woldt
+AU  - Mohamed A. Latheef
+PY  - 2019
+JO  - Drones
+VL  - 3
+IS  - 4
+SP  - 83
+DO  - 10.3390/drones3040083
+UR  - https://doi.org/10.3390/drones3040083
+KW  - 01 植物保护
+N1  - [01-17] DJI MG-1（旋翼下喷头）与 HSE V6A（喷杆喷头）；3 个作业高度×4 档地速，棉绳荧光沉积＋WSP 雾滴谱，CV≤25% 定有效喷幅
+ER  - 
+
+TY  - JOUR
+TI  - WSN-Assisted UAV Trajectory Adjustment for Pesticide Drift Control
+AU  - Jie Hu
+AU  - Tuan Wang
+AU  - Jiacheng Yang
+PY  - 2020
+JO  - Sensors
+VL  - 20
+IS  - 19
+SP  - 5473
+DO  - 10.3390/s20195473
+UR  - https://doi.org/10.3390/s20195473
+KW  - 01 植物保护
+N1  - [01-18] 算法层（无自研整机），面向植保无人机航迹；地面 WSN 每 10 s 上报风况，DQN 调航向角与速度把沉积中心拉回靶区
+ER  - 
+
+TY  - JOUR
+TI  - Design and validation of a multi-objective waypoint planning algorithm for UAV spraying in orchards based on improved ant colony algorithm
+AU  - Haoxin Tian
+AU  - Zhenjie Mo
+AU  - Chenyang Ma
+PY  - 2023
+JO  - Frontiers in Plant Science
+VL  - 14
+SP  - 1101828
+DO  - 10.3389/fpls.2023.1101828
+UR  - https://doi.org/10.3389/fpls.2023.1101828
+KW  - 01 植物保护
+N1  - [01-19] 自建四旋翼＋RTK（定位 0.025 m）＋电流电压模块；改进蚁群（MS-ACO）：启发函数加转角代价、信息素排序更新、按航向角阈值清理冗余节点
+ER  - 
+
+TY  - JOUR
+TI  - UAV-spray application in vineyards: Flight modes and spray system adjustment effects on canopy deposit, coverage, and off-target losses
+AU  - A. Biglia
+AU  - M. Grella
+AU  - N. Bloise
+PY  - 2022
+JO  - Science of The Total Environment
+VL  - 845
+SP  - 157292
+DO  - 10.1016/j.scitotenv.2022.157292
+UR  - https://doi.org/10.1016/j.scitotenv.2022.157292
+KW  - 01 植物保护
+N1  - [01-20] UAV 喷施系统（摘要未明确机型）；12 种配置：band/broadcast 飞行模式×常规/空气注入喷头×1、3 m/s 巡航速度
+ER  - 
+
+TY  - JOUR
+TI  - Design and Experiment of a Variable Spray System for Unmanned Aerial Vehicles Based on PID and PWM Control
+AU  - Sheng Wen
+AU  - Quanyong Zhang
+AU  - Jizhong Deng
+PY  - 2018
+JO  - Applied Sciences
+VL  - 8
+IS  - 12
+SP  - 2482
+DO  - 10.3390/app8122482
+UR  - https://doi.org/10.3390/app8122482
+KW  - 01 植物保护
+N1  - [01-21] M23 四旋翼（STM32 控制器＋微型隔膜泵）；处方图逐单元解析→PWM 调泵转速→PID 稳流；4 只 110-015 喷头并排、间距 ≥50 cm
+ER  - 
+
+TY  - JOUR
+TI  - An Intelligent Multi-Sensor Variable Spray System with Chaotic Optimization and Adaptive Fuzzy Control
+AU  - Lepeng Song
+AU  - Jinpen Huang
+AU  - Xianwen Liang
+PY  - 2020
+JO  - Sensors
+VL  - 20
+IS  - 10
+SP  - 2954
+DO  - 10.3390/s20102954
+UR  - https://doi.org/10.3390/s20102954
+KW  - 01 植物保护
+N1  - [01-22] 喷施试验台（非整机搭载，无飞行平台）；双闭环（外环流量、内环压力）＋Bang-Bang 起调＋自适应模糊非线性 PID，混沌优化调参
+ER  - 
+
+TY  - JOUR
+TI  - Model and design of real-time control system for aerial variable spray
+AU  - Yangyang Liu
+AU  - Yu Ru
+AU  - Liti Duan
+AU  - Rongjia Qu
+PY  - 2020
+JO  - PLOS ONE
+VL  - 15
+IS  - 7
+SP  - e0235700
+DO  - 10.1371/journal.pone.0235700
+UR  - https://doi.org/10.1371/journal.pone.0235700
+KW  - 01 植物保护
+N1  - [01-23] 四旋翼“flying spider”（电动离心喷头）；建立飞行速度、高度、喷雾浓度、喷头电压与流量的关系模型，按球阀开度（0–90°）实时调节
+ER  - 
+
+TY  - JOUR
+TI  - Staggered-Phase Spray Control: A Method for Eliminating the Inhomogeneity of Deposition in Low-Frequency Pulse-Width Modulation (PWM) Variable Spray
+AU  - Chunfeng Zhang
+AU  - Changyuan Zhai
+AU  - Meng Zhang
+PY  - 2024
+JO  - Agriculture
+VL  - 14
+IS  - 3
+SP  - 465
+DO  - 10.3390/agriculture14030465
+UR  - https://doi.org/10.3390/agriculture14030465
+KW  - 01 植物保护
+N1  - [01-24] 喷杆台架（4 只喷头，间距 50 cm；非 UAV）；奇偶喷头分两组错相驱动 PWM，削平同相开闭引起的管路压力脉动
+ER  - 
+
+TY  - JOUR
+TI  - Reduction of pesticide application via real-time precision spraying
+AU  - Alex Rogers Aguiar Zanin
+AU  - Danilo Carvalho Neves
+AU  - Larissa Pereira Ribeiro Teodoro
+PY  - 2022
+JO  - Scientific Reports
+VL  - 12
+SP  - 5638
+DO  - 10.1038/s41598-022-09607-w
+UR  - https://doi.org/10.1038/s41598-022-09607-w
+KW  - 01 植物保护
+N1  - [01-25] 自走式喷杆机（非 UAV，逐喷头电磁阀）；实时传感器按 0.20 m 分辨率逐喷头 on/off 变量施药，统计 721 次作业、3702 ha 的用药与成本
+ER  - 
+
+TY  - JOUR
+TI  - An UAV Direct Seeding Device for Rice Based on EDEM
+AU  - Zhijun Wu
+AU  - Runan Xu
+AU  - Shengcai Shi
+PY  - 2026
+JO  - Agriculture
+VL  - 16
+IS  - 5
+SP  - 584
+DO  - 10.3390/agriculture16050584
+UR  - https://doi.org/10.3390/agriculture16050584
+KW  - 播种与种植
+N1  - [02-01] 多旋翼农用无人机（离心播撒挂载）；凹面多孔撒播盘＋双圆弧推种叶片，机腹下挂，撒播盘倾角可调
+ER  - 
+
+TY  - JOUR
+TI  - Design and Experimentation of an Aerial Seeding System for Rapeseed Based on an Air-Assisted Centralized Metering Device and a Multi-Rotor Crop Protection UAV
+AU  - Xiaomao Huang
+AU  - Shun Zhang
+AU  - Chengming Luo
+PY  - 2020
+JO  - Applied Sciences
+VL  - 10
+IS  - 24
+SP  - 8854
+DO  - 10.3390/app10248854
+UR  - https://doi.org/10.3390/app10248854
+KW  - 播种与种植
+N1  - [02-02] 多旋翼农用无人机（最大起飞重量 20 kg，作业速度 ≤8 m/s）；小型化气送集中排种器（由地面播种机排种器缩比改造）＋输种管＋撒播头，机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Parameter Optimization and Impacts on Oilseed Rape (Brassica napus) Seeds Aerial Seeding Based on Unmanned Agricultural Aerial System
+AU  - Songchao Zhang
+AU  - Meng Huang
+AU  - Chen Cai
+PY  - 2022
+JO  - Drones
+VL  - 6
+IS  - 10
+SP  - 303
+DO  - 10.3390/drones6100303
+UR  - https://doi.org/10.3390/drones6100303
+KW  - 播种与种植
+N1  - [02-03] 多旋翼农用无人机（DJI Agras T30）；离心撒播盘（整机原装撒播系统），机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Single-Neuron PID UAV Variable Fertilizer Application Control System Based on a Weighted Coefficient Learning Correction
+AU  - Dongxu Su
+AU  - Weixiang Yao
+AU  - Fenghua Yu
+PY  - 2022
+JO  - Agriculture
+VL  - 12
+IS  - 7
+SP  - 1019
+DO  - 10.3390/agriculture12071019
+UR  - https://doi.org/10.3390/agriculture12071019
+KW  - 施肥
+N1  - [03-01] 八旋翼农用无人机（DJI MG-1P 改装）；离心式变量撒肥器（改装商用撒肥盘）＋称重传感器，机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Impact of Airflow Rectification on Spreading Uniformity for UAV-Based Multichannel Pneumatic Granular Fertilizer Spreader
+AU  - Xunwei Wang
+AU  - Rui Jiang
+AU  - Zhiyan Zhou
+PY  - 2023
+JO  - Agronomy
+VL  - 13
+IS  - 10
+SP  - 2661
+DO  - 10.3390/agronomy13102661
+UR  - https://doi.org/10.3390/agronomy13102661
+KW  - 施肥
+N1  - [03-02] 多旋翼农用无人机（多通道撒肥挂载）；多通道离心/气力撒肥机构＋整流结构，机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Predictive Model of Granular Fertilizer Spreading Deposition Distribution Based on GA-GRNN Neural Network
+AU  - Lilian Liu
+AU  - Guobin Wang
+AU  - Yubin Lan
+PY  - 2024
+JO  - Drones
+VL  - 9
+IS  - 1
+SP  - 16
+DO  - 10.3390/drones9010016
+UR  - https://doi.org/10.3390/drones9010016
+KW  - 施肥
+N1  - [03-03] 多旋翼农用无人机（离心撒肥）；离心撒肥盘，机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Spreading Uniformity and Parameter Optimization of Multi-Rotor UAVs for Granular Fertilizer Application
+AU  - Xiaoyu Chen
+AU  - Ruirui Zhang
+AU  - Chenchen Ding
+PY  - 2026
+JO  - Agronomy
+VL  - 16
+IS  - 6
+SP  - 662
+DO  - 10.3390/agronomy16060662
+UR  - https://doi.org/10.3390/agronomy16060662
+KW  - 施肥
+N1  - [03-04] 多旋翼农用无人机（离心撒肥挂载）；离心撒肥盘＋导流结构，机腹下挂
+ER  - 
+
+TY  - JOUR
+TI  - Towards Autonomous, Aerial Pollination: Design of a Robotic Pollinator Payload for Controlled Crosses in Loblolly Pine
+AU  - Piyush Pandey
+AU  - Juan J. Acosta
+AU  - Kitt G. Payn
+PY  - 2024
+JO  - Applied Engineering in Agriculture
+VL  - 40
+IS  - 6
+SP  - 635–649
+DO  - 10.13031/aea.15916
+UR  - https://doi.org/10.13031/aea.15916
+KW  - 授粉
+N1  - [04-01] UAS 机载载荷（平台未指定，载荷面向小型多旋翼集成）；六自由度并联机械臂＋授粉针末端（双连杆爪机构稳定套袋、针头注入花粉）
+ER  - 
+
+TY  - JOUR
+TI  - Is the Artificial Pollination of Walnut Trees with Drones Able to Minimize the Presence of Xanthomonas arboricola pv. juglandis? A Review
+AU  - Ioannis Manthos
+AU  - Thomas Sotiropoulos
+AU  - Ioannis Vagelas
+PY  - 2024
+JO  - Applied Sciences
+VL  - 14
+IS  - 7
+SP  - 2732
+DO  - 10.3390/app14072732
+UR  - https://doi.org/10.3390/app14072732
+KW  - 授粉
+N1  - [04-02] 多旋翼授粉无人机（喷施花粉悬浮液）；机载喷头喷施花粉悬浮液（无专用末端）
+ER  - 
+
+TY  - JOUR
+TI  - Design and analysis of an aerial pollination system for walnut trees
+AU  - Mozhdeh Mazinani
+AU  - Payam Zarafshan
+AU  - Mohammad Dehghani
+PY  - 2023
+JO  - Biosystems Engineering
+VL  - 225
+SP  - 83–98
+DO  - 10.1016/j.biosystemseng.2022.12.001
+UR  - https://doi.org/10.1016/j.biosystemseng.2022.12.001
+KW  - 授粉
+N1  - [04-03] 多旋翼无人机搭载授粉装置；花粉气力输送＋喷施装置（风机/气流辅助），机腹挂载
+ER  - 
+
+TY  - JOUR
+TI  - Innovative and Effective Spray Method for Artificial Pollination of Date Palm Using Drone
+AU  - Mohammed A. S. Alyafei
+AU  - Abdullah Al Dakheel
+AU  - Mohamed Almoosa
+PY  - 2022
+JO  - HortScience
+VL  - 57
+IS  - 10
+SP  - 1298–1305
+DO  - 10.21273/hortsci16739-22
+UR  - https://doi.org/10.21273/hortsci16739-22
+KW  - 授粉
+N1  - [04-04] 无人机平台（旋翼机挂载喷雾系统）；机载喷雾系统，喷施水悬浮花粉（3 g/L）
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of Application Parameters for UAV-Based Liquid Pollination in Pear Orchards: A Yield and Cost Perspective
+AU  - Pei Wang
+AU  - Moxin He
+AU  - Mingqi Li
+PY  - 2024
+JO  - Agronomy
+VL  - 14
+IS  - 9
+SP  - 2033
+DO  - 10.3390/agronomy14092033
+UR  - https://doi.org/10.3390/agronomy14092033
+KW  - 授粉
+N1  - [04-05] 多旋翼植保无人机（液体授粉挂载）；机载喷雾系统喷施花粉悬浮液，机腹喷杆
+ER  - 
+
+TY  - JOUR
+TI  - A comprehensive review of autonomous flower pollination techniques: Progress, challenges, and future directions
+AU  - Q. Zhang
+AU  - Z. Zhang
+AU  - S.H. Manzoor
+PY  - 2025
+JO  - Computers and Electronics in Agriculture
+VL  - 237
+SP  - 110577
+DO  - 10.1016/j.compag.2025.110577
+UR  - https://doi.org/10.1016/j.compag.2025.110577
+KW  - 授粉
+N1  - [04-06] 综述：手持/背负设备、车载、无人机、机器人授粉者；花粉采集与施用装置谱系（喷粉、喷雾、接触式授粉器）
+ER  - 
+
+TY  - JOUR
+TI  - Autonomous Visual Navigation for a Flower Pollination Drone
+AU  - Dries Hulens
+AU  - Wiebe Van Ranst
+AU  - Ying Cao
+PY  - 2022
+JO  - Machines
+VL  - 10
+IS  - 5
+SP  - 364
+DO  - 10.3390/machines10050364
+UR  - https://doi.org/10.3390/machines10050364
+KW  - 授粉
+N1  - [04-07] 微型四旋翼（DJI Tello/Robomaster TT）＋Maix Bit 板载算力；机载彩色相机＋单点 ToF 测距；无接触式末端（接近即投放）
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Pollination Technologies: A Review
+AU  - Melissa A Broussard
+AU  - Michael Coates
+AU  - Paul Martinsen
+PY  - 2023
+JO  - Agronomy
+VL  - 13
+IS  - 5
+SP  - 1351
+DO  - 10.3390/agronomy13051351
+UR  - https://doi.org/10.3390/agronomy13051351
+KW  - 授粉
+N1  - [04-08] 综述：手持与背负式、车载式、无人机、机器人与自主授粉者；花粉采集机、喷粉/喷雾器、接触式授粉器等装置分类
+ER  - 
+
+TY  - JOUR
+TI  - Design and Control of a Deformable Trees-Pruning Aerial Robot
+AU  - Changliang Xu
+AU  - Zhong Yang
+AU  - Zhao Zhang
+PY  - 2020
+JO  - Complexity
+VL  - 2020
+SP  - 1–19
+DO  - 10.1155/2020/6627339
+UR  - https://doi.org/10.1155/2020/6627339
+KW  - 作物生长调控
+N1  - [05-01] 可变形多旋翼（臂伸缩＋折叠两种变形方式）；伸缩/折叠机械臂＋修枝锯具，机身两侧对称布置
+ER  - 
+
+TY  - JOUR
+TI  - Model Predictive Control for an Aerial Tree‐Pruning Robot Based on Alternating Direction Method of Multipliers
+AU  - Changliang Xu
+AU  - Zhong Yang
+AU  - Hao Xu
+PY  - 2021
+JO  - Complexity
+SP  - 2021(1):
+DO  - 10.1155/2021/9981123
+UR  - https://doi.org/10.1155/2021/9981123
+KW  - 作物生长调控
+N1  - [05-02] 多旋翼＋长臂修枝工具；长臂锯具刚性安装，臂长导致转动惯量显著增大
+ER  - 
+
+TY  - JOUR
+TI  - Attitude controller design for the aerial trees-pruning robot based on nonsingular fast terminal sliding mode
+AU  - Qiuyan Zhang
+AU  - Zhong Yang
+AU  - Shaohui Wang
+PY  - 2019
+JO  - International Journal of Advanced Robotic Systems
+VL  - 16
+IS  - 4
+SP  - 172988141987114
+DO  - 10.1177/1729881419871147
+UR  - https://doi.org/10.1177/1729881419871147
+KW  - 作物生长调控
+N1  - [05-03] 多旋翼修枝机器人（新构型）；修枝锯具＋可切换控制分配的机构布局
+ER  - 
+
+TY  - JOUR
+TI  - Aerial pruning mechanism, initial real environment test
+AU  - Javier Molina
+AU  - Shinichi Hirai
+PY  - 2017
+JO  - Robotics and Biomimetics
+SP  - 4(1):
+DO  - 10.1186/s40638-017-0073-3
+UR  - https://doi.org/10.1186/s40638-017-0073-3
+KW  - 作物生长调控
+N1  - [05-04] 多旋翼（修枝作业平台）；斜夹爪（skew-gripper）＋圆锯，机腹前端安装
+ER  - 
+
+TY  - JOUR
+TI  - Vision‐Assisted Avocado Harvesting with Aerial Bimanual Manipulation
+AU  - Zhichao Liu
+AU  - Jingzong Zhou
+AU  - Caio Mucchiani
+PY  - 2025
+JO  - Advanced Robotics Research
+SP  - 2(1):
+DO  - 10.1002/adrr.202500003
+UR  - https://doi.org/10.1002/adrr.202500003
+KW  - 采收
+N1  - [06-01] 双臂飞行机器人（多旋翼平台＋两条机械臂）；夹持臂（gripper）＋固定臂（fixer），双臂协同完成“固定果柄—夹持—旋拧脱果”
+ER  - 
+
+TY  - JOUR
+TI  - How to Shake Trees With Aerial Manipulators? A Theoretical and Experimental Study
+AU  - Antonio González-Morgado
+AU  - Eugenio Cuniato
+AU  - Guillermo Heredia
+PY  - 2025
+JO  - IEEE Robotics and Automation Letters
+VL  - 10
+IS  - 8
+SP  - 8067–8074
+DO  - 10.1109/lra.2025.3583603
+UR  - https://doi.org/10.1109/lra.2025.3583603
+KW  - 采收
+N1  - [06-02] 全驱动空中机械臂（多旋翼＋刚性臂）；刚性末端推/拉/扭转树枝，施加受控振动
+ER  - 
+
+TY  - JOUR
+TI  - Revolutionizing Palm Dates Harvesting with Multirotor Flying Vehicles
+AU  - Hanafy M. Omar
+AU  - Saad M. S. Mukras
+PY  - 2024
+JO  - Applied Sciences
+VL  - 14
+IS  - 22
+SP  - 10529
+DO  - 10.3390/app142210529
+UR  - https://doi.org/10.3390/app142210529
+KW  - 采收
+N1  - [06-03] 四旋翼＋绞盘悬吊系统；绞盘下放悬吊机械臂＋末端圆锯，机载相机视频回传
+ER  - 
+
+TY  - JOUR
+TI  - Aerodynamic Optimization and Wind Field Characterization of a Quadrotor Fruit-Picking Drone Based on LBM-LES
+AU  - Zhengqi Zhou
+AU  - Yonghong Tan
+AU  - Yongda Lin
+PY  - 2025
+JO  - AgriEngineering
+VL  - 7
+IS  - 4
+SP  - 100
+DO  - 10.3390/agriengineering7040100
+UR  - https://doi.org/10.3390/agriengineering7040100
+KW  - 采收
+N1  - [06-04] 四旋翼（含涵道，采摘作业平台）；采摘机械臂挂载；通过旋翼间距与涵道进气比优化气动布局
+ER  - 
+
+TY  - JOUR
+TI  - A Fruit Harvesting Mechanism Capable of Multidimensional Movements: A Preliminary Study on the Integrated Mechanism with a Hexacopter
+AU  - Hanmin Park
+AU  - Hyeongseok Kang
+AU  - Bohyun Hwang
+PY  - 2024
+JO  - Aerospace
+VL  - 11
+IS  - 3
+SP  - 203
+DO  - 10.3390/aerospace11030203
+UR  - https://doi.org/10.3390/aerospace11030203
+KW  - 采收
+N1  - [06-05] 六旋翼（集成采摘机构）；单电机将直线运动转为旋转，驱动末端双轴＋旋转复合轨迹的夹持机构
+ER  - 
+
+TY  - JOUR
+TI  - Aerial Grasping with a Lightweight Manipulator Based on Multi-Objective Optimization and Visual Compensation
+AU  - Haoyao Chen
+AU  - Fengyu Quan
+AU  - Linxu Fang
+PY  - 2019
+JO  - Sensors
+VL  - 19
+IS  - 19
+SP  - 4253
+DO  - 10.3390/s19194253
+UR  - https://doi.org/10.3390/s19194253
+KW  - 采收
+N1  - [06-06] X8 共轴八旋翼；轻量机械臂（DH 参数建模）＋机载视觉跟踪系统，机腹前挂
+ER  - 
+
+TY  - JOUR
+TI  - Aerial Manipulator Interactions With Trees for Canopy Sampling
+AU  - James R. Kutia
+AU  - Karl A. Stol
+AU  - Weiliang Xu
+PY  - 2018
+JO  - IEEE/ASME Transactions on Mechatronics
+VL  - 23
+IS  - 4
+SP  - 1740–1749
+DO  - 10.1109/tmech.2018.2837005
+UR  - https://doi.org/10.1109/tmech.2018.2837005
+KW  - 其他作业
+N1  - [07-01] 多旋翼＋空中机械臂；机械臂末端切割/夹持工具，与树枝直接耦合
+ER  - 
+
+TY  - JOUR
+TI  - The DeLeaves: a UAV device for efficient tree canopy sampling
+AU  - Guillaume Charron
+AU  - Thomas Robichaud-Courteau
+AU  - Hughes La Vigne
+PY  - 2020
+JO  - Journal of Unmanned Vehicle Systems
+VL  - 8
+IS  - 3
+SP  - 245–264
+DO  - 10.1139/juvs-2020-0005
+UR  - https://doi.org/10.1139/juvs-2020-0005
+KW  - 其他作业
+N1  - [07-02] 小型多旋翼下挂采样器；下挂式切割采样器（剪切断枝＋收纳），绳索/刚性杆下放
+ER  - 
+
+TY  - JOUR
+TI  - Druid Drone—A portable unmanned aerial vehicle with a multifunctional manipulator for forest canopy and mistletoe research and management
+AU  - Yuliya Krasylenko
+AU  - Karol Rydlo
+AU  - Natalia Atamas
+PY  - 2023
+JO  - Methods in Ecology and Evolution
+VL  - 14
+IS  - 6
+SP  - 1416–1423
+DO  - 10.1111/2041-210x.14058
+UR  - https://doi.org/10.1111/2041-210x.14058
+KW  - 其他作业
+N1  - [07-03] 便携多旋翼（DJI Mavic 2 Pro / Air 2 / Phantom 3 / 自组装四旋翼）；轻量机械臂＋5 个可换 3D 打印功能模块（喷施、切割、取样、相机等）
+ER  - 
+
+TY  - JOUR
+TI  - Decoupled Control Design of Aerial Manipulation Systems for Vegetation Sampling Application
+AU  - Zahra Samadikhoshkho
+AU  - Michael Lipsett
+PY  - 2023
+JO  - Drones
+VL  - 7
+IS  - 2
+SP  - 110
+DO  - 10.3390/drones7020110
+UR  - https://doi.org/10.3390/drones7020110
+KW  - 其他作业
+N1  - [07-04] 多旋翼＋机械臂；机械臂末端切割工具，接触树枝
+ER  - 
+
+TY  - JOUR
+TI  - Collecting critically endangered cliff plants using a drone-based sampling manipulator
+AU  - Hughes La Vigne
+AU  - Guillaume Charron
+AU  - Julien Rachiele-Tremblay
+PY  - 2022
+JO  - Scientific Reports
+SP  - 12(1):
+DO  - 10.1038/s41598-022-17679-x
+UR  - https://doi.org/10.1038/s41598-022-17679-x
+KW  - 其他作业
+N1  - [07-05] 举升无人机＋长缆悬吊主动控制平台（双飞手）；悬吊平台＋机械臂取样末端
+ER  - 
+
+TY  - JOUR
+TI  - The Mamba: A Suspended Manipulator to Sample Plants in Cliff Environments
+AU  - Hughes La Vigne
+AU  - Guillaume Charron
+AU  - David Rancourt
+PY  - 2024
+JO  - Drones
+VL  - 8
+IS  - 4
+SP  - 139
+DO  - 10.3390/drones8040139
+UR  - https://doi.org/10.3390/drones8040139
+KW  - 其他作业
+N1  - [07-06] 无人机＋长缆悬吊机械臂；悬吊机械臂，水平可达 8 m，无人机保持安全距离
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive Neural Barrier Function-Based Fast Terminal Sliding Mode Control for Bionic Aerial Manipulators in Canopy Sampling
+AU  - Xiaohu Chen
+AU  - Li Ding
+AU  - Wenfeng Wu
+PY  - 2026
+JO  - Aerospace
+VL  - 13
+IS  - 4
+SP  - 392
+DO  - 10.3390/aerospace13040392
+UR  - https://doi.org/10.3390/aerospace13040392
+KW  - 其他作业
+N1  - [07-07] 仿生空中机械臂（多旋翼＋多关节仿生臂）；多关节仿生臂，根部与机体固连（按无根系统处理）
+ER  - 
+
+TY  - JOUR
+TI  - Design and Development of a Lightweight Foldable Robotic Arm with Straight-Line Motion for UAV Manipulation
+AU  - Kyler C. Bingham
+AU  - Taher Deemyad
+PY  - 2026
+JO  - AgriEngineering
+VL  - 8
+IS  - 6
+SP  - 233
+DO  - 10.3390/agriengineering8060233
+UR  - https://doi.org/10.3390/agriengineering8060233
+KW  - 其他作业
+N1  - [07-08] 多旋翼（轻量折展臂挂载）；十杆 Kempe Kite Inversor II 连杆，单自由度实现末端直线运动；被动柔顺夹爪＋配重＋收纳网＋起落架
+ER  - 
+
+TY  - JOUR
+TI  - From one tree to the canopy: an evolutionary design trajectory for tethered robotics in forest environments
+AU  - Luca Romanello
+AU  - Bahadir Basaran Kocer
+AU  - Mirko Kovac
+PY  - 2026
+JO  - Frontiers in Robotics and AI
+SP  - 13:
+DO  - 10.3389/frobt.2026.1859773
+UR  - https://doi.org/10.3389/frobt.2026.1859773
+KW  - 其他作业
+N1  - [07-09] 系留/锚定式空中机器人（TreeSpider 为代表）；锚定—悬吊—张力介导的接触机构（多臂/系留）
+ER  - 

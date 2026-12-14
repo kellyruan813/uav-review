@@ -1,0 +1,923 @@
+[
+ {
+  "doi": "10.3390/s19061305",
+  "title": "Novel Aerial Manipulator for Accurate and Robust Industrial NDT Contact Inspection: A New Tool for the Oil and Gas Inspection Industry",
+  "year": 2019,
+  "venue": "Sensors",
+  "cites": 164,
+  "abstract": " There is a strong demand in the oil and gas industry to develop alternatives to manual inspection. This paper presents AeroX, a novel aerial robotic manipulator that provides physical contact inspection with unprecedented capabilities. AeroX has a semi-autonomous operation, which provides interesting advantages in contact inspection. In the free-flight mode, the pilot guides the robot until performing contact with its end-effector on the surface to be inspected. During contact, AeroX is in its fully-autonomous global navigation satellite system (GNSS)-free contact–flight mode, in which the robot keeps its relative position w.r.t. the surface contact point using only its internal sensors. During autonomous flight, the inspector can move—with uninterrupted contact—the end-effector on the surface for accurately selecting the points where to perform A-scan measurements or continuous B-scan or C-scan inspections. AeroX adopts an eight-tilted rotor configuration and a simple and efficient design, which provides high stability, maneuverability, and robustness to rotor failure. It can perform contact inspection on surfaces at any orientation, including vertical, inclined, horizontal-top or horizontal-bottom, and its operation can be easily integrated into current maintenance operations in many industries. It has been extensively validated in outdoor experiments including a refinery and has been awarded the EU Innovation Radar Prize 2017. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/19/6/1305/pdf?version=1552632152",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/19/6/1305/pdf?version=1552632152"
+  ]
+ },
+ {
+  "doi": "10.1016/j.cja.2018.05.012",
+  "title": "A review of aerial manipulation of small-scale rotorcraft unmanned robotic systems",
+  "year": 2019,
+  "venue": "Chinese Journal of Aeronautics",
+  "cites": 128,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1000936118301894/pdf",
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S1000936118301894/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/s20174708",
+  "title": "Fully-Actuated Aerial Manipulator for Infrastructure Contact Inspection: Design, Modeling, Localization, and Control",
+  "year": 2020,
+  "venue": "Sensors",
+  "cites": 65,
+  "abstract": " This paper presents the design, modeling and control of a fully actuated aerial robot for infrastructure contact inspection as well as its localization system. Health assessment of transport infrastructure involves measurements with sensors in contact with the bridge and tunnel surfaces and the installation of monitoring sensing devices at specific points. The design of the aerial robot presented in the paper includes a 3DoF lightweight arm with a sensorized passive joint which can measure the contact force to regulate the force applied with the sensor on the structure. The aerial platform has been designed with tilted propellers to be fully actuated, achieving independent attitude and position control. It also mounts a “docking gear” to establish full contact with the infrastructure during the inspection, minimizing the measurement errors derived from the motion of the aerial platform and allowing full contact with the surface regardless of its condition (smooth, rough, ...). The localization system of the aerial robot uses multi-sensor fusion of the measurements of a topographic laser sensor on the ground and a tracking camera and inertial sensors on-board the aerial robot, to be able to fly under the bridge deck or close to the bridge pillars where GNSS satellite signals are not available. The paper also presents the modeling and control of the aerial robot. Validation experiments of the localization system and the control system, and with the aerial robot inspecting a re",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/20/17/4708/pdf?version=1598006934",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/20/17/4708/pdf?version=1598006934",
+   "https://orbilu.uni.lu/bitstream/10993/47504/1/sensors-20-04708%20%281%29.pdf",
+   "https://zenodo.org/records/4265832/files/sensors-20-04708.pdf",
+   "https://zenodo.org/records/6762241/files/sensors-20-04708.pdf",
+   "https://zenodo.org/record/4265832/files/sensors-20-04708.pdf",
+   "https://zenodo.org/record/6762241/files/sensors-20-04708.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture10090385",
+  "title": "Assessment of Olive Tree Canopy Characteristics and Yield Forecast Model Using High Resolution UAV Imagery",
+  "year": 2020,
+  "venue": "Agriculture",
+  "cites": 64,
+  "abstract": " Greek agriculture is mainly based on olive tree cultivation. Farmers have always been concerned about annual olive orchard production. The necessity for the improvement of farming practices initiated the development of new technological tools that are useful in agriculture. The main goal of this study is the utilization of new technologies in order to define the geometry of olive tree configuration, while the development of a forecasting model of annual production in a non-linear olive grove, planted on a hilly uneven terrain is the secondary goal. The field’s orthomosaic, its Digital Terrain Model (DTM) and Digital Surface Model (DSM) were created by employing high resolution multispectral imagery. The Normalized Difference Vegetation Index (NDVI) thematic map has also been developed. The trees’ crowns were isolated employing the field’s orthomosaic, rendering individual polygons for each tree through Object Based Image Analysis (OBIA). The measurements were conducted in a Geographic Information System (GIS) environment and were also verified by ground ones. Tree crown height, surface, and volume were calculated, and thematic maps for each variable were created, allowing for the observation of the spatial distribution for each parameter. The compiled data were statistically analyzed revealing important correlations among different variables. These were employed to produce a model, which would enable production forecasting in kilograms per tree. The spatial distribution of t",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/10/9/385/pdf?version=1599208791",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/10/9/385/pdf?version=1599208791"
+  ]
+ },
+ {
+  "doi": "10.1016/j.compag.2024.109277",
+  "title": "Comparison of different computer vision methods for vineyard canopy detection using UAV multispectral images",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 48,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.compag.2024.109277",
+  "pdfs": [
+   "https://iris.unipa.it/bitstream/10447/654553/3/Comparison%2bof%2bdifferent%2bcomputer%2bvision%2bmethods%2bfor%2bvineyard%2bcanopy.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/app9112230",
+  "title": "Aerial Grasping of an Object in the Strong Wind: Robust Control of an Aerial Manipulator",
+  "year": 2019,
+  "venue": "Applied Sciences",
+  "cites": 37,
+  "abstract": " An aerial manipulator is a new kind of flying robot system composed of a rotorcraft unmanned aerial vehicle (UAV) and a multi-link robotic arm. It gives the flying robot the capacity to complete manipulation tasks. Steady flight is essential for an aerial manipulator to complete manipulation tasks. This paper focuses on the steady flight control performance of the aerial manipulator. A separate control strategy is used in the aerial manipulator system, in which the UAV and the manipulator are controlled separately. In order to complete tasks in environments with strong wind disturbance, an acceleration feedback enhanced robust H∞ controller was designed for the UAV in the aerial manipulator. The controller is based on the hierarchical inner-outer loop control structure of the UAV and composed of a robust H∞ controller and acceleration feedback enhanced term, which is used to compensate for the wind disturbance. Experimental results of aerial grasping of a target object show that the controller can suppress the wind disturbance effectively, and make the aerial manipulator hover steadily with sufficient accuracy to complete aerial manipulation tasks in strong wind. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/9/11/2230/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/9/11/2230/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15010011",
+  "title": "Hyperspectral Remote Sensing Estimation of Rice Canopy LAI and LCC by UAV Coupled RTM and Machine Learning",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 30,
+  "abstract": " Leaf chlorophyll content (LCC) and leaf area index (LAI) are crucial for rice growth and development, serving as key parameters for assessing nutritional status, growth, water management, and yield prediction. This study introduces a novel canopy radiative transfer model (RTM) by coupling the radiation transfer model for rice leaves (RPIOSL) and unified BRDF model (UBM) models, comparing its simulated canopy hyperspectra with those from the PROSAIL model. Characteristic wavelengths were extracted using Sobol sensitivity analysis and competitive adaptive reweighted sampling methods. Using these wavelengths, rice phenotype estimation models were constructed with back propagation neural network (BPNN), extreme learning machine (ELM), and broad learning system (BLS) methods. The results indicate that the RPIOSL-UBM model’s hyperspectra closely match measured data in the 500–650 nm and 750–1000 nm ranges, reducing the root mean square error (RMSE) by 0.0359 compared to the PROSAIL model. The ELM-based models using the RPIOSL-UBM dataset proved most effective for estimating the LAI and LCC, with RMSE values of 0.6357 and 6.0101 μg · cm−2, respectively. These values show significant improvements over the PROSAIL dataset models, with RMSE reductions of 0.1076 and 6.3297 μg · cm−2, respectively. The findings demonstrate that the proposed model can effectively estimate rice phenotypic parameters from UAV-measured hyperspectral data, offering a new approach to assess rice nutritional s",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/1/11/pdf?version=1735053022",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/1/11/pdf?version=1735053022"
+  ]
+ },
+ {
+  "doi": "10.3390/app11031001",
+  "title": "Cartesian Aerial Manipulator with Compliant Arm",
+  "year": 2021,
+  "venue": "Applied Sciences",
+  "cites": 28,
+  "abstract": " This paper presents an aerial manipulation robot consisting of a hexa-rotor equipped with a 2-DOF (degree of freedom) Cartesian base (XY–axes) that supports a 1-DOF compliant joint arm that integrates a gripper and an elastic linear force sensor. The proposed kinematic configuration improves the positioning accuracy of the end effector with respect to robotic arms with revolute joints, where each coordinate of the Cartesian position depends on all the joint angles. The Cartesian base reduces the inertia of the manipulator and the energy consumption since it does not need to lift its own weight. Consequently, the required torque is lower and, thus, the weight of the actuators. The linear and angular deflection sensors of the arm allow the estimation, monitoring and control of the interaction wrenches exerted in two axes (XZ) at the end effector. The kinematic and dynamic models are derived and compared with respect to a revolute-joint arm, proposing a force-position control scheme for the aerial robot. A battery counterweight mechanism is also incorporated in the X–axis linear guide to partially compensate for the motion of the manipulator. Experimental results indoors and outdoors show the performance of the robot, including object grasping and retrieval, contact force control, and force monitoring in grabbing situations. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/11/3/1001/pdf?version=1611799340",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/11/3/1001/pdf?version=1611799340"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14081265",
+  "title": "Monitoring Maize Canopy Chlorophyll Content throughout the Growth Stages Based on UAV MS and RGB Feature Fusion",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 25,
+  "abstract": " Chlorophyll content is an important physiological indicator reflecting the growth status of crops. Traditional methods for obtaining crop chlorophyll content are time-consuming and labor-intensive. The rapid development of UAV remote sensing platforms offers new possibilities for monitoring chlorophyll content in field crops. To improve the efficiency and accuracy of monitoring chlorophyll content in maize canopies, this study collected RGB, multispectral (MS), and SPAD data from maize canopies at the jointing, tasseling, and grouting stages, constructing a dataset with fused features. We developed maize canopy chlorophyll content monitoring models based on four machine learning algorithms: BP neural network (BP), multilayer perceptron (MLP), support vector regression (SVR), and gradient boosting decision tree (GBDT). The results showed that, compared to single-feature methods, the MS and RGB fused feature method achieved higher monitoring accuracy, with R² values ranging from 0.808 to 0.896, RMSE values between 2.699 and 3.092, and NRMSE values between 10.36% and 12.26%. The SVR model combined with MS–RGB fused feature data outperformed the BP, MLP, and GBDT models in monitoring maize canopy chlorophyll content, achieving an R² of 0.896, an RMSE of 2.746, and an NRMSE of 10.36%. In summary, this study demonstrates that by using the MS–RGB fused feature method and the SVR model, the accuracy of chlorophyll content monitoring can be effectively improved. This approach reduces",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/8/1265/pdf?version=1722505265",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/8/1265/pdf?version=1722505265"
+  ]
+ },
+ {
+  "doi": "10.1108/ria-01-2023-0002",
+  "title": "A novel human-robot skill transfer method for contact-rich manipulation task",
+  "year": 2023,
+  "venue": "Robotic Intelligence and Automation",
+  "cites": 23,
+  "abstract": " \n Purpose \n The purpose of this paper is to enhance the robot’s ability to complete multi-step contact tasks in unknown or dynamic environments, as well as the generalization ability of the same task in different environments. \n \n \n Design/methodology/approach \n This paper proposes a framework that combines learning from demonstration (LfD), behavior tree (BT) and broad learning system (BLS). First, the original dynamic motion primitive is modified to have a better generalization ability for representing motion primitives. Then, a BT based on tasks is constructed, which will select appropriate motion primitives according to the environment state and robot ontology state, and then the BLS will generate specific parameters of the motion primitives based on the state. The weights of the BLS can also be optimized after each successful execution. \n \n \n Findings \n The authors carried out the tasks of cleaning the desktop and assembling the shaft hole on Baxter and Elite robots, respectively, and both tasks were successfully completed, which proved the effectiveness of the framework. \n \n \n Originality/value \n This paper proposes a framework that combines LfD, BT and BLS. To the best of the authors’ knowledge, no similar methods were found in other people’s work. Therefore, the authors believe that this work is original. \n ",
+  "oa": true,
+  "oa_url": "https://uwe-repository.worktribe.com/file/10890457/1/A%20novel%20human-robot%20skill%20transfer%20method%20for%20contact-rich%20manipulation%20task",
+  "pdfs": [
+   "https://uwe-repository.worktribe.com/file/10890457/1/A%20novel%20human-robot%20skill%20transfer%20method%20for%20contact-rich%20manipulation%20task",
+   "https://uwe-repository.worktribe.com/preview/10890465/A%20novel%20human-robot%20skill%20transfer%20method%20for%20contact-rich%20manipulation%20task.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14030364",
+  "title": "Research on Individual Tree Canopy Segmentation of Camellia oleifera Based on a UAV-LiDAR System",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 19,
+  "abstract": " In consideration of the limited accuracy of individual tree canopy segmentation algorithms due to the diverse canopy structure and complex environments in mountainous and hilly areas, this study optimized the segmentation parameters of three algorithms for individual tree canopy segmentation of Camellia oleifera in such environments by analyzing their respective parameters. Utilizing an Unmanned Aerial Vehicle-Light Detecting and Ranging (UAV-LiDAR) system, we obtained Canopy Height Models (CHM) of Camellia oleifera canopies based on Digital Elevation Models (DEM) and Digital Surface Models (DSM). Subsequently, we investigated the effects of CHM segmentation, point cloud clustering segmentation, and layer stacking fitting segmentation on Camellia oleifera canopies across different research areas. Additionally, combining ground survey data from forest lands with visual interpretation of UAV orthophoto images, we evaluated the performance of these three segmentation algorithms in terms of the F-score as an evaluation indicator for individual tree canopy segmentation accuracy. Combined with the Cloth Simulation Filter (CSF) filtering algorithm after removing the ground point cloud, our findings indicate that among different camellia densities and terrain environments, the point cloud clustering segmentation algorithm achieved the highest segmentation accuracy at 93%, followed by CHM segmentation at 88% and the layer stacking fitting segmentation method at 84%. By analyzing the ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/3/364/pdf?version=1708948494",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/3/364/pdf?version=1708948494"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture12071039",
+  "title": "Image Segmentation of UAV Fruit Tree Canopy in a Natural Illumination Environment",
+  "year": 2022,
+  "venue": "Agriculture",
+  "cites": 18,
+  "abstract": " Obtaining canopy area, crown width, position, and other information from UAV aerial images and adjusting spray parameters in real-time according to this information is an important way to achieve precise pesticide application in orchards. However, the natural illumination environment in the orchard makes extracting the fruit tree canopy difficult. Hereto, an effective unsupervised image segmentation method is developed in this paper for fast fruit tree canopy acquisition from UAV images under natural illumination conditions. Firstly, the image is preprocessed using the shadow region luminance compensation method (SRLCM) that is proposed in this paper to reduce the interference of shadow areas. Then, use Naive Bayes to obtain multiple high-quality color features from 10 color models was combined with ensemble clustering to complete image segmentation. The segmentation experiments were performed on the collected apple tree images. The results show that the proposed method’s average precision rate, recall rate, and F1-score are 95.30%, 84.45%, and 89.53%, respectively, and the segmentation quality is significantly better than ordinary K-means and GMM algorithms. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/12/7/1039/pdf?version=1658219579",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/12/7/1039/pdf?version=1658219579"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15121308",
+  "title": "Estimation of Canopy Chlorophyll Content of Apple Trees Based on UAV Multispectral Remote Sensing Images",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 16,
+  "abstract": " The chlorophyll content is an important index reflecting the growth status and nutritional level of plants. The rapid, accurate and nondestructive monitoring of the SPAD content of apple trees can provide a basis for large-scale monitoring and scientific management of the growth status of apple trees. In this study, the canopy leaves of apple trees at different growth stages in the same year were taken as the research object, and remote sensing images of fruit trees in different growth stages (flower-falling stage, fruit-setting stage, fruit expansion stage, fruit-coloring stage and fruit-maturing stage) were acquired via a DJI MAVIC 3 multispectral unmanned aerial vehicle (UAV). Then, the spectral reflectance was extracted to calculate 15 common vegetation indexes as eigenvalues, the 5 vegetation indexes with the highest correlation were screened out through Pearson correlation analysis as the feature combination, and the measured SPAD values in the leaves of the fruit trees were gained using a handheld chlorophyll meter in the same stages. The estimation models for the SPAD values in different growth stages were, respectively, established through five machine learning algorithms: multiple linear regression (MLR), partial least squares regression (PLSR), support vector regression (SVR), random forest (RF) and extreme gradient boosting (XGBoost). Additionally, the model performance was assessed by selecting the coefficient of determination (R2), root mean square error (RMSE)",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/12/1308/pdf?version=1750242945",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/12/1308/pdf?version=1750242945"
+  ]
+ },
+ {
+  "doi": "10.3389/frobt.2022.903877",
+  "title": "Aerial Continuum Manipulation: A New Platform for Compliant Aerial Manipulation",
+  "year": 2022,
+  "venue": "Frontiers in Robotics and AI",
+  "cites": 14,
+  "abstract": " Traditional aerial manipulation systems were usually composed of rigid-link manipulators attached to an aerial platform, arising several rigidity-related issues such as difficulties of reach, compliant motion, adaptability to object’s shape and pose uncertainties, and safety of human-manipulator interactions, especially in unstructured and confined environments. To address these issues, partially compliant manipulators, composed of rigid links and compliant/flexible joints, were proposed; however, they still suffer from insufficient dexterity and maneuverability. In this article, a new set of compliant aerial manipulators is suggested. For this purpose, the concept of aerial continuum manipulation system (ACMS) is introduced, several conceptual configurations are proposed, and the functionalities of ACMSs for different applications are discussed. Then, the performances of proposed aerial manipulators are compared with conventional aerial manipulators by implementing available benchmarks in the literature. To enhance the comparison, new features with related benchmarks are presented and used for evaluation purposes. In this study, the advantages of ACMSs over their rigid-link counterparts are illustrated and the potential applications of ACMSs are suggested. The open problems such as those related to dynamic coupling and control of ACMSs are also highlighted. ",
+  "oa": true,
+  "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.903877/pdf",
+  "pdfs": [
+   "https://www.frontiersin.org/articles/10.3389/frobt.2022.903877/pdf",
+   "https://rshare.library.torontomu.ca/articles/journal_contribution/Aerial_Continuum_Manipulation_A_New_Platform_for_Compliant_Aerial_Manipulation/23989437/1/files/42062415.pdf",
+   "https://torontomu.scholaris.ca/bitstreams/164bf5a8-e2f7-41a8-bc9d-c773ae776d61/download"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture14101842",
+  "title": "Object Detection in High-Resolution UAV Aerial Remote Sensing Images of Blueberry Canopy Fruits",
+  "year": 2024,
+  "venue": "Agriculture",
+  "cites": 13,
+  "abstract": " Blueberries, as one of the more economically rewarding fruits in the fruit industry, play a significant role in fruit detection during their growing season, which is crucial for orchard farmers’ later harvesting and yield prediction. Due to the small size and dense growth of blueberry fruits, manual detection is both time-consuming and labor-intensive. We found that there are few studies utilizing drones for blueberry fruit detection. By employing UAV remote sensing technology and deep learning techniques for detection, substantial human, material, and financial resources can be saved. Therefore, this study collected and constructed a UAV remote sensing target detection dataset for blueberry canopy fruits in a real blueberry orchard environment, which can be used for research on remote sensing target detection of blueberries. To improve the detection accuracy of blueberry fruits, we proposed the PAC3 module, which incorporates location information encoding during the feature extraction process, allowing it to focus on the location information of the targets and thereby reducing the chances of missing blueberry fruits. We adopted a fast convolutional structure instead of the traditional convolutional structure, reducing the model’s parameter count and computational complexity. We proposed the PF-YOLO model and conducted experimental comparisons with several excellent models, achieving improvements in mAP of 5.5%, 6.8%, 2.5%, 2.1%, 5.7%, 2.9%, 1.5%, and 3.4% compared to Yolov5",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/14/10/1842/pdf?version=1729503418",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/14/10/1842/pdf?version=1729503418"
+  ]
+ },
+ {
+  "doi": "10.1177/1729881418770525",
+  "title": "Motion planning with dynamics awareness for long reach manipulation in aerial robotic systems with two arms",
+  "year": 2018,
+  "venue": "International Journal of Advanced Robotic Systems",
+  "cites": 12,
+  "abstract": " Human activities in maintenance of industrial plants pose elevated risks as well as significant costs due to the required shutdowns of the facility. An aerial robotic system with two arms for long reach manipulation in cluttered environments is presented to alleviate these constraints. The system consists of a multirotor with a long bar extension that incorporates a lightweight dual arm in the tip. This configuration allows aerial manipulation tasks even in hard-to-reach places. The objective of this work is the development of planning strategies to move the aerial robotic system with two arms for long reach manipulation in a safe and efficient way for both navigation and manipulation tasks. The motion planning problem is addressed considering jointly the aerial platform and the dual arm in order to achieve wider operating conditions. Since there exists a strong dynamical coupling between the multirotor and the dual arm, safety in obstacle avoidance will be assured by introducing dynamics awareness in the operation of the planner. On the other hand, the limited maneuverability of the system emphasizes the importance of energy and time efficiency in the generated trajectories. Accordingly, an adapted version of the optimal Rapidly-exploring Random Tree algorithm has been employed to guarantee their optimality. The resulting motion planning strategy has been evaluated through simulation in two realistic industrial scenarios, a riveting application and a chimney repairing task.",
+  "oa": true,
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/1729881418770525",
+  "pdfs": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/1729881418770525"
+  ]
+ },
+ {
+  "doi": "10.1007/s10846-021-01457-4",
+  "title": "Shared Control of an Aerial Cooperative Transportation System with a Cable-suspended Payload",
+  "year": 2021,
+  "venue": "Journal of Intelligent &amp; Robotic Systems",
+  "cites": 11,
+  "abstract": " Abstract \n                   This paper presents a novel bilateral shared framework for a cooperative aerial transportation and manipulation system composed by a team of micro aerial vehicles with a cable-suspended payload. The human operator is in charge of steering the payload and he/she can also change online the desired shape of the formation of robots. At the same time, an obstacle avoidance algorithm is in charge of avoiding collisions with the static environment. The signals from the user and from the obstacle avoidance are blended together in the trajectory generation module, by means of a tracking controller and a filter called dynamic input boundary (DIB). The DIB filters out the directions of motions that would bring the system too close to singularities, according to a suitable metric. The loop with the user is finally closed with a force feedback that is informative of the mismatch between the operator’s commands and the trajectory of the payload. This feedback intuitively increases the user’s awareness of obstacles or configurations of the system that are close to singularities. The proposed framework is validated by means of realistic hardware-in-the-loop simulations with a person operating the system via a force-feedback haptic interface. ",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s10846-021-01457-4.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s10846-021-01457-4.pdf",
+   "https://iris.polito.it/bitstream/11583/2975834/1/s10846-021-01457-4.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/app10228107",
+  "title": "Safety Operation of n-DOF Serial Hydraulic Manipulator in Constrained Motion with Consideration of Contact-Loss Fault",
+  "year": 2020,
+  "venue": "Applied Sciences",
+  "cites": 9,
+  "abstract": " In consideration of accidental contact-loss due to step-change or accidentally moving out of a constrained framework, this paper focuses on solving this problem during working processes of an n-degree-of-freedom hydraulic manipulator (n-DOF manipulator). In order to overcome this phenomenon, a fault detection methodology-based virtual energy tank is employed with a shaping function to prevent the end-effector from damage or unexpected motion. This technique helps to detect when the contact-loss happens by a virtual energy variable; thus, decoupling a force control regulation. Moreover, a new trajectory for smooth motion after contact-loss detection is also discussed to increase system robustness. Additionally, to enhance tracking performance, adaptive laws are designed to compensate for system uncertainties. Comparative simulations are given on the n-DOF hydraulic manipulator to evaluate effectiveness of the impedance-based energy tank methodology under the sudden step-changed environment. Moreover, influences of control gains and setup energy parameters to the system behaviors when contact-loss happens are remarkably discussed as indispensable criteria for further development. The simulated results certified the superior effectiveness and reliability of the suggested methodology over the conventional impedance control for safe operation. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2076-3417/10/22/8107/pdf?version=1605576399",
+  "pdfs": [
+   "https://www.mdpi.com/2076-3417/10/22/8107/pdf?version=1605576399"
+  ]
+ },
+ {
+  "doi": "10.1108/ria-02-2023-0018",
+  "title": "Implicit contact-rich manipulation planning for a manipulator with insufficient payload",
+  "year": 2023,
+  "venue": "Robotic Intelligence and Automation",
+  "cites": 9,
+  "abstract": " \n Purpose \n This paper aims to study using a mobile manipulator with a collaborative robotic arm component to manipulate objects beyond the robot’s maximum payload. \n \n \n Design/methodology/approach \n This paper proposes a single-short probabilistic roadmap-based method to plan and optimize manipulation motion with environment support. The method uses an expanded object mesh model to examine contact and randomly explores object motion while keeping contact and securing affordable grasping force. It generates robotic motion trajectories after obtaining object motion using an optimization-based algorithm. With the proposed method’s help, the authors plan contact-rich manipulation without particularly analyzing an object’s contact modes and their transitions. The planner and optimizer determine them automatically. \n \n \n Findings \n The authors conducted experiments and analyses using simulations and real-world executions to examine the method’s performance. The method successfully found manipulation motion that met contact, force and kinematic constraints. It allowed a mobile manipulator to move heavy objects while leveraging supporting forces from environmental obstacles. \n \n \n Originality/value \n This paper presents an automatic approach for solving contact-rich heavy object manipulation problems. Unlike previous methods, the new approach does not need to explicitly analyze contact states and build contact transition graphs, thus providing a new view for robotic grasp-less man",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2302.13212",
+  "pdfs": [
+   "https://arxiv.org/pdf/2302.13212"
+  ]
+ },
+ {
+  "doi": "10.1016/j.robot.2021.103779",
+  "title": "Learning context-adaptive task constraints for robotic manipulation",
+  "year": 2021,
+  "venue": "Robotics and Autonomous Systems",
+  "cites": 9,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2008.02610",
+  "pdfs": [
+   "https://arxiv.org/pdf/2008.02610"
+  ]
+ },
+ {
+  "doi": "10.1177/1729881420921622",
+  "title": "Hecatonquiros: Open-source hardware for aerial manipulation applications",
+  "year": 2020,
+  "venue": "International Journal of Advanced Robotic Systems",
+  "cites": 8,
+  "abstract": " This article presents Hecatonquiros, a complete open-source ecosystem for low cost and lightweight robotic manipulators. It has been released to focus on aerial manipulation applications but can be used in any other robotic application that requires the use of manipulators. The proposed framework provides the control system, a simulation environment, and a set of back ends to allow reusing the algorithms with different hardware setups. Additionally, it is released with a set of tools to ease its usage and various examples to teach the users. Several manipulators models and end-effectors are available for the users to adapt to their different requirements. All the hardware is designed to be three-dimensional printed and its components are low cost and available in common robotic stores, so anyone can reproduce and use them. The software is available in the GitHub repository https://github.com/Bardo91/hecatonquiros . ",
+  "oa": true,
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/1729881420921622",
+  "pdfs": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/1729881420921622"
+  ]
+ },
+ {
+  "doi": "10.3390/vehicles4020023",
+  "title": "Evolution of the Hybrid Aerial Underwater Robotic System (HAUCS) for Aquaculture: Sensor Payload and Extension Development",
+  "year": 2022,
+  "venue": "Vehicles",
+  "cites": 6,
+  "abstract": " While robotics have been widely used in many agricultural practices such as harvesting, seeding, cattle monitoring, etc., aquaculture farming is an important, fast-growing sector of agriculture that has not seen significant adoption of advanced technologies such as robotics and the Internet of Things (IoT). In particular, dissolved oxygen (DO) monitoring, a practice in pond aquaculture essential to the health of the fish crops, remains labor-intensive and time-consuming. The Hybrid Aerial Underwater robotiCs System (HAUCS) is an IoT framework that aims to bring transformative changes to pond aquaculture. This paper focuses on the latest development in the HAUCS mobile sensing platform and field deployment. To address some shortcomings with the current implementation, the development of a novel rigid Kirigami-based robotic extension subsystem that can expand the functionality of the HAUCS platform is also being discussed. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2624-8921/4/2/23/pdf?version=1650515178",
+  "pdfs": [
+   "https://www.mdpi.com/2624-8921/4/2/23/pdf?version=1650515178"
+  ]
+ },
+ {
+  "doi": "10.3390/s24082556",
+  "title": "Compliant Contact Force Control for Aerial Manipulator of Adaptive Neural Network-Based Robust Control",
+  "year": 2024,
+  "venue": "Sensors",
+  "cites": 5,
+  "abstract": " Aerial manipulators expand the application scenarios of manipulators into the air. To complete various operations, the contact force between the aerial manipulator and the target must be precisely controlled. In this study, we first established the mathematical models of the multirotor and the manipulator separately. Their mutual influence is regarded as each other’s disturbance, and the overall linkage mechanism is established through analysis. Then, a robust sliding mode control strategy is developed for accurate trajectory tracking. The controller is derived from Lyapunov theory, which can ensure the stability of the closed-loop system. To compensate for the effect of system uncertainty, an adaptive radial basis function neural network is devised to approximate the part of the controller containing the model information. In addition, an impedance controller is designed to convert force control into position control to make the manipulator contact with the target compliantly. Finally, the simulation and experimental results indicate that the proposed method can guarantee the accuracy of the contact force and has good robustness. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/24/8/2556/pdf?version=1713413265",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/24/8/2556/pdf?version=1713413265"
+  ]
+ },
+ {
+  "doi": "10.3390/s23020989",
+  "title": "Robust Control Based on Adaptive Neural Network for the Process of Steady Formation of Continuous Contact Force in Unmanned Aerial Manipulator",
+  "year": 2023,
+  "venue": "Sensors",
+  "cites": 5,
+  "abstract": " Contact force control for Unmanned Aerial Manipulators (UAMs) is a challenging issue today. This paper designs a new method to stabilize the UAM system during the formation of contact force with the target. Firstly, the dynamic model of the contact process between the UAM and the target is derived. Then, a non-singular global fast terminal sliding mode controller (NGFTSMC) is proposed to guarantee that the contact process is completed within a finite time. Moreover, to compensate for system uncertainties and external disturbances, the equivalent part of the controller is estimated by an adaptive radial basis function neural network (RBFNN). Finally, the Lyapunov theory is applied to validate the global stability of the closed-loop system and derive the adaptive law for the neural network weight matrix online updating. Simulation and experimental results demonstrate that the proposed method can stably form a continuous contact force and reduce the chattering with good robustness. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/1424-8220/23/2/989/pdf?version=1674186108",
+  "pdfs": [
+   "https://www.mdpi.com/1424-8220/23/2/989/pdf?version=1674186108",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865819/pdf/sensors-23-00989.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15242576",
+  "title": "Photosynthetic and Canopy Trait Characterization in Soybean (Glycine max L.) Using Chlorophyll Fluorescence and UAV Imaging",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 5,
+  "abstract": " Photosynthesis (PS) is the cornerstone of crop productivity, directly influencing yield potential. Photosynthesis remains an underexploited target in soybean breeding, partly because field-based photosynthetic traits are difficult to measure at scale. Also, it is unclear which reproductive stage(s) provide the most informative physiological signals for yield. Few studies have evaluated soybean PS in elite germplasm under field conditions, and the integration of chlorophyll fluorescence (CF) with UAV imaging for PS traits remains largely unexplored. This study evaluated genotypic variation in photosynthetic and canopy traits among elite soybean germplasm across environments and developmental stages using CF and UAV imaging. Linear mixed-model analysis revealed significant genotypic and G×E effects for yield, canopy and several photosynthetic parameters. Broad-sense heritability (H2) estimates indicated dynamic genetic control, ranging from 0.12 to 0.77 at the early stage (S1) and 0.20–0.81 at the mid-reproductive stage (S2). Phi2, SPAD and FvP/FmP exhibited the highest heritability, suggesting their potential as stable selection targets. Correlation analyses showed that while FvP/FmP and SPAD were modestly associated with yield at S1, stronger positive relationships with Phi2, PAR and FvP/FmP emerged during S2, underscoring the importance of sustained photosynthetic efficiency during pod formation. Principal component analysis identified photosynthetic efficiency and leaf str",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/24/2576/pdf?version=1765549892",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/24/2576/pdf?version=1765549892"
+  ]
+ },
+ {
+  "doi": "10.1155/2022/7881535",
+  "title": "Nonsingular Global Fast Terminal Sliding Mode Control with Extended State Observer for Contact Force Regulation in Aerial Manipulator",
+  "year": 2022,
+  "venue": "International Journal of Aerospace Engineering",
+  "cites": 3,
+  "abstract": " The aerial manipulator is a novel flying robot consisting of an unmanned aerial vehicle (UAV) and a multi-degree-of-freedom (DoF) robotic arm. It can actively interact with the environment to conduct dangerous or inaccessible tasks for humans. In this paper, we propose a composite control scheme considering force and position for the aerial manipulator to operate in steady contact with the environment when influenced by external disturbances. First, a contact force control method without employing the force sensor is obtained on the mechanical relationship of the system’s contact with the environment. Second, we regard the system’s internal coupling and external disturbance as lumped disturbances and design an extended state observer (ESO) to estimate them. Combined with the disturbance estimation and the nonsingular global fast sliding mode algorithm, a controller derived from the Lyapunov theory is proposed. Finally, we compare the proposed controller with the other four controllers through simulations and actual flight experiments. The results show that the proposed controller can effectively restrain disturbances, reduce convergence time, and guarantee steady contact under external disturbances. ",
+  "oa": true,
+  "oa_url": "https://downloads.hindawi.com/journals/ijae/2022/7881535.pdf",
+  "pdfs": [
+   "https://downloads.hindawi.com/journals/ijae/2022/7881535.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/machines13100915",
+  "title": "Adaptive Backstepping Control of an Unmanned Aerial Manipulator",
+  "year": 2025,
+  "venue": "Machines",
+  "cites": 3,
+  "abstract": " This paper presents an adaptive backstepping feedback control design for an unmanned aerial manipulator (UAM) that consists of an unmanned aerial vehicle (UAV) with an attached robotic arm. The effect of the arm is treated as a disturbance force and torque, as well as a parametric uncertainty in inertial parameters. The proposed adaptive law guarantees disturbance rejection assuming constant parameters and disturbances. In practice, this assumption includes the case of fixed-arm configurations. To validate the control design, numerical simulations are performed, including a realistic pick-and-place scenario. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2075-1702/13/10/915/pdf?version=1759570457",
+  "pdfs": [
+   "https://www.mdpi.com/2075-1702/13/10/915/pdf?version=1759570457",
+   "https://www.preprints.org/frontend/manuscript/ca684bfe2f3763c34097816dac955163/download_pub"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture15121309",
+  "title": "Segmentation and Fractional Coverage Estimation of Soil, Illuminated Vegetation, and Shaded Vegetation in Corn Canopy Images Using CCSNet and UAV Remote Sensing",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 2,
+  "abstract": " The accurate estimation of corn canopy structure and light conditions is essential for effective crop management and informed variety selection. This study introduces CCSNet, a deep learning-based semantic segmentation model specifically developed to extract fractional coverages of soil, illuminated vegetation, and shaded vegetation from high-resolution corn canopy images acquired by UAVs. CCSNet improves segmentation accuracy by employing multi-level feature fusion and pyramid pooling to effectively capture multi-scale contextual information. The model was evaluated using Pixel Accuracy (PA), mean Intersection over Union (mIoU), and Recall, and was benchmarked against U-Net, PSPNet and UNetFormer. On the test set, CCSNet utilizing a ResNet50 backbone achieved the highest accuracy, with an mIoU of 86.42% and a PA of 93.58%. In addition, its estimation of fractional coverage for key canopy components yielded a root mean squared error (RMSE) ranging from 3.16% to 5.02%. Compared to lightweight backbones (e.g., MobileNetV2), CCSNet exhibited superior generalization performance when integrated with deeper backbones. These results highlight CCSNet’s capability to deliver high-precision segmentation and reliable phenotypic measurements. This provides valuable insights for breeders to evaluate light-use efficiency and facilitates intelligent decision-making in precision agriculture. ",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/15/12/1309/pdf?version=1750241891",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/15/12/1309/pdf?version=1750241891"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture16020191",
+  "title": "SPAD Retrieval of Jujube Canopy Using UAV-Based Multispectral and RGB Features with Genetic Algorithm–Optimized Ensemble Learning",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 1,
+  "abstract": " The Soil and Plant Analyzer Development (SPAD) value is a reliable proxy for chlorophyll, yet conventional field measurement remains labor-intensive and spatially limited. Current remote sensing inversion models typically depend on costly multispectral sensors and rarely account for phenological changes, restricting their applicability across orchards and seasons. To overcome these limitations, this study introduces a stage-aware and low-cost SPAD inversion framework for jujube trees, integrating multi-source data fusion and an optimized ensemble model. A two-year experiment (2023–2024) combined UAV multispectral vegetation indices (VI) with RGB-derived color indices (CI) across leaf expansion, flowering, and fruit-setting stages. Rather than using static features, stage-specific predictors were systematically identified through a hybrid selection mechanism combining Random Forest Cumulative Feature Importance (RF-CFI), Recursive Feature Elimination (RFE), and F-tests. Building on these tailored features, XGBoost, decision tree (DT), CatBoost, and an Optimized Integrated Architecture (OIA) were developed, with all hyperparameters globally tuned using a genetic algorithm (GA). The RFI-CFI-OIA-GA model delivered superior accuracy (R2 = 0.758–0.828; MSE = 0.214–2.593; MAPE = 0.01–0.045 in 2024) in the training dataset, and robust cross-year transferability (R2 = 0.541–0.608; MSE = 0.698–5.139; MAPE = 0.015–0.058 in 2023). These results demonstrate that incorporating phenologica",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/16/2/191/pdf?version=1768229098",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/16/2/191/pdf?version=1768229098"
+  ]
+ },
+ {
+  "doi": "10.1038/s44387-026-00145-8",
+  "title": "Explicit task reasoning empowering robotic manipulation",
+  "year": 2026,
+  "venue": "npj Artificial Intelligence",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.nature.com/articles/s44387-026-00145-8_reference.pdf",
+  "pdfs": [
+   "https://www.nature.com/articles/s44387-026-00145-8_reference.pdf"
+  ]
+ },
+ {
+  "doi": "10.32473/edis-ae553-2021",
+  "title": "Applications of Unmanned Aerial Systems in Agricultural Operation Management: Part III: Best Practices for Efficient Aerial Surveying",
+  "year": 2021,
+  "venue": "EDIS",
+  "cites": 0,
+  "abstract": " With the increasing use of unmanned aerial systems (UASs) in the agricultural domain, ensuring the consistency and completeness of aerial surveys is critical in order to establish repeatability and consistency in data collection activities. This publication covers five main steps to ensure that aerial data collections are repeatable and consistent among missions. It is one of a three-part series focusing on the applications, configuration, and best practices for using UASs in agricultural operations management. Written by Aditya Singh and James Fletcher, and published by the UF/IFAS Department of Agricultural and Biological Engineering, February 2021. ",
+  "oa": true,
+  "oa_url": "https://journals.flvc.org/edis/article/download/120141/128882",
+  "pdfs": [
+   "https://journals.flvc.org/edis/article/download/120141/128882"
+  ]
+ },
+ {
+  "doi": "10.1109/lra.2026.3748692",
+  "title": "Contact-Aware Incremental Model Predictive Control for an Underactuated Aerial Manipulator",
+  "year": 2026,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://arxiv.org/pdf/2609.11661",
+  "pdfs": [
+   "https://arxiv.org/pdf/2609.11661"
+  ]
+ },
+ {
+  "doi": "10.1299/jsmermd.2018.1p1-a08",
+  "title": "Development of Compliance Mechanism for Aerial Manipulator to Contact Wall",
+  "year": 2018,
+  "venue": "The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.jstage.jst.go.jp/article/jsmermd/2018/0/2018_1P1-A08/_pdf",
+  "pdfs": [
+   "https://www.jstage.jst.go.jp/article/jsmermd/2018/0/2018_1P1-A08/_pdf"
+  ]
+ },
+ {
+  "doi": "10.1155/2024/9820879",
+  "title": "Retracted: An Innovative Aerial Manipulator with Tandem Ducted Fans: Modeling, Control, and Simulation",
+  "year": 2024,
+  "venue": "Complexity",
+  "cites": 0,
+  "abstract": " ",
+  "oa": true,
+  "oa_url": "https://downloads.hindawi.com/journals/complexity/2024/9820879.pdf",
+  "pdfs": [
+   "https://downloads.hindawi.com/journals/complexity/2024/9820879.pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture16050582",
+  "title": "Comparative Analysis of Image Binarization Algorithms for UAV-Based Soybean Canopy Extraction Across Growth Stages for Image Labelling",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " The advent of smart farms, enabled by information and communication technologies (ICT) and the Internet of Things (IoT), has improved productivity and sustainable agriculture. However, the large-scale implementation of smart farms is currently hampered by physical constraints. These constraints have led to the concept of open-field smart farming as a viable alternative. In this paradigm, data from unmanned aerial vehicles (UAVs) play a central role in effective and sustainable agricultural management. The quantitative analysis of such data requires highly reliable technological solutions. The objective of this study is to conduct a comparative analysis of image binarization algorithms for UAV-based soybean canopy extraction across growth stages and to contribute to the development of an image labeling methodology. UAVs were used to capture images of soybean fields at different growth stages, and a comparative analysis was performed using binarization image algorithms. The performance of each algorithm was evaluated using Normalized Cross Correlation (NCC) and Mean Absolute Error (MAE). The results indicate that the Excess Green (ExG) and Excess Green minus Excess Red (ExGR) vegetation indices provide accurate and stable soybean canopy extraction across growth stages when combined with Adaptive and Otsu binarization algorithms. These indices are particularly suitable for extracting soybean canopy from UAV-based data, thereby expanding the scope of precision analysis in the ag",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/16/5/582/pdf",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/16/5/582/pdf"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture16151570",
+  "title": "UAV Multispectral Estimation of Citrus Leaf Nitrogen Content by Integrating Object-Based Canopy Extraction and PSO-Optimized Machine Learning",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " Leaf nitrogen content (LNC) is an important physiological indicator for evaluating citrus nutritional status, photosynthetic capacity, and fertilization demand. However, conventional LNC determination mainly relies on field sampling and laboratory chemical analysis, which are destructive, time-consuming, labor-intensive, and limited in spatial continuity, making them unsuitable for large-scale real-time nitrogen monitoring in complex orchard environments. To achieve rapid and non-destructive estimation of citrus LNC, this study developed a UAV multispectral inversion framework integrating object-based canopy extraction and machine learning models. Field experiments were conducted in a citrus orchard in western Hubei Province, China. Multi-temporal UAV multispectral images were collected from April to October 2025, and ground measurements of citrus LNC were collected simultaneously. First, minimum distance classification (MDC), maximum likelihood classification (MLC), and object-based image analysis (OBIA) were used for land-cover classification of citrus orchard images, and their canopy extraction performance under complex orchard backgrounds was compared. Subsequently, multiple vegetation indices were calculated from the extracted citrus canopy spectra, and sensitive spectral features were selected through correlation analysis. Finally, seven models, including simple linear regression, quadratic regression, partial least squares regression (PLS), back propagation neural net",
+  "oa": true,
+  "oa_url": "https://www.mdpi.com/2077-0472/16/15/1570/pdf?version=1784786902",
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/16/15/1570/pdf?version=1784786902"
+  ]
+ },
+ {
+  "doi": "10.3390/agriculture16161753",
+  "title": "Satellite-Enabled Two-Tier UAV Vineyard Inspection with Multispectral Smart Sampling and Adaptive Path Planning",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " Vineyard monitoring requires efficient methods for detecting plant stress and disease while limiting flight time, data volume, and labour effort. This paper presents a satellite-enabled two-tier UAV workflow for semi-automated vineyard inspection. The proposed approach combines high-altitude multispectral scanning, NDVI-based point-of-interest identification, adaptive flight path planning, low-altitude RGB inspection, and downstream vision-based disease analysis. Processing tasks are offloaded to a remote server accessed through an emulated Low Earth Orbit satellite communication environment, allowing the UAV-side system to remain lightweight while receiving multispectral analysis results during the mission. A simulation framework was developed to evaluate mission behaviour under controlled and repeatable conditions, using both pseudo-random point generation and real multispectral vineyard images processed through the satellite emulation testbed. A flight with a real drone was also conducted to validate adaptive flight optimisation. Experimental results focus on the impact of path-adaptation strategies and communication bandwidth on mission efficiency. The results show that route optimisation can reduce mission time by up to 15% when new low-altitude waypoints emerge, while bandwidth bottlenecks affect performance once image transmission can no longer keep pace with acquisition. The findings highlight the need to consider sensing, communication, and mission planning jointly ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture16161753",
+  "pdfs": [
+   "https://elib.dlr.de/227044/1/agriculture-16-01753.pdf"
+  ]
+ },
+ {
+  "doi": "10.14313/jamris-2026-043",
+  "title": "Fast Aerial Manipulation of a Varying Payload",
+  "year": 2026,
+  "venue": "Journal of Automation, Mobile Robotics and Intelligent Systems",
+  "cites": 0,
+  "abstract": " This paper addresses the robust trajectory tracking problem of an Unmanned Aerial Vehicle (UAV) equipped with a 2-DOF manipulator, designed for fast aerial manipulation of varying payloads. To overcome the high computational cost and adaptability limitations of traditional model-based controllers, this work introduces a novel hybrid gain-scheduling framework that shifts the computational complexity to pre-flight phase. The approach utilizes an approximate inverse dynamics linearization, based on fixed nominal models, which transforms the complex nonlinear system into a simple linear plant with bounded, structured uncertainties. The entire configuration space, including manipulator states and a range of payload properties, is partitioned into dynamically similar regions using K-Means clustering. For each local region, a dedicated robust PD controller is designed using a multi-objective Genetic Algorithm (GA). This framework also successfully implements a gain interpolation technique to mitigate the potential for abrupt control actions. Simulation results validate the controller’s ability to maintain high-precision tracking during fast maneuvers and payload switching, confirming the robustness and adaptability of the offline-tuned design. ",
+  "oa": true,
+  "oa_url": "https://www.jamris.org/index.php/JAMRIS/article/download/2034/868",
+  "pdfs": [
+   "https://www.jamris.org/index.php/JAMRIS/article/download/2034/868"
+  ]
+ },
+ {
+  "doi": "10.3390/s26216992",
+  "title": "Selective Residual Action Chunking for Vision-Guided Multi-Task Robotic Manipulation",
+  "year": 2026,
+  "venue": "Sensors",
+  "cites": 0,
+  "abstract": " Vision-guided robotic manipulation requires control actions that reflect visual observations, robot state, and task goals. Action Chunking with Transformers (ACT) performs well on individual tasks, but shared multi-task policies must accommodate different action distributions and state-dependent control requirements. We propose an ACT-based selective residual action-chunking policy using global and wrist RGB images together with proprioceptive feedback. A task-conditioned ACT model is first trained on multi-task demonstrations. Its parameters are then frozen while bounded residual experts learn candidate action corrections. A gain predictor uses observation-conditioned decoder features, robot state, task information, and base-action statistics to select a correction or retain the base prediction. Gain supervision is derived from reductions in imitation error. The robot executes an action prefix and updates its prediction from new observations, incorporating selective correction into closed-loop manipulation. Across all ten LIBERO-Goal tasks, the method achieves a mean success rate of 91.2%, exceeding MTACT and BAKU by 11.4 and 4.2 percentage points. On three jointly learned real-world tasks, it achieves 78.7%, exceeding MTACT by 10.0 percentage points. These results support selective residual action generation for vision-guided multi-task robot control. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/s26216992",
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766320/pdf/"
+  ]
+ },
+ {
+  "doi": "10.1016/j.aei.2026.105450",
+  "title": "From demonstration to execution: Single-demonstration task and motion learning for robotic manipulation",
+  "year": 2027,
+  "venue": "Advanced Engineering Informatics",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1474034626011420/pdf",
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S1474034626011420/pdf"
+  ]
+ },
+ {
+  "doi": "10.1007/s10846-025-02326-0",
+  "title": "BEAC: Imitating Complex Exploration and Task-oriented Behaviors for Invisible Object Nonprehensile Manipulation",
+  "year": 2025,
+  "venue": "Journal of Intelligent &amp; Robotic Systems",
+  "cites": 0,
+  "abstract": " Abstract \n                   Imitation learning (IL) is a promising approach for acquiring policies to automate robotic tasks from human demonstrations, leveraging the high cognitive capabilities of humans. However, applying IL to nonprehensile manipulation tasks involving invisible objects under partial observability, such as excavating buried rocks, remains challenging. In such settings, the demonstrator must make complex action decisions, including exploratory actions to locate the object and task-oriented actions to accomplish the task, while inferring the object’s hidden state. This often leads to inconsistent demonstrations and imposes a high cognitive load. For these problems, insights from cognitive science suggest that encouraging demonstrators to follow simple, pre-designed exploration rules can help mitigate the problems of action inconsistency and high cognitive load. Accordingly, when performing IL from demonstrations guided by such exploration rules, it is crucial to imitate not only the demonstrator’s task-oriented behavior but also his/her mode-switching behavior (between exploration and task-oriented behavior) under partial observability. Based on the above considerations, this paper proposes a novel IL framework, called Belief Exploration-Action Cloning (BEAC), which employs a switching policy structure that integrates a pre-designed exploration policy with a task-oriented action policy trained on belief states estimated from past history. Through simulatio",
+  "oa": true,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s10846-025-02326-0.pdf",
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s10846-025-02326-0.pdf",
+   "https://arxiv.org/pdf/2503.16803"
+  ]
+ },
+ {
+  "doi": "10.5109/7183432",
+  "title": "Conceptual Design of 17 DOF Dexterous Robotic Hand for grasping and Manipulation Task",
+  "year": 2024,
+  "venue": "Evergreen",
+  "cites": 0,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7183432/p1254-1262.pdf",
+  "pdfs": [
+   "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7183432/p1254-1262.pdf"
+  ]
+ },
+ {
+  "doi": "10.1109/mra.2018.2888911",
+  "title": "An Integrated Delta Manipulator for Aerial Repair: A New Aerial Robotic System",
+  "year": 2019,
+  "venue": "IEEE Robotics &amp; Automation Magazine",
+  "cites": 114,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://qmro.qmul.ac.uk/xmlui/handle/123456789/55781",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/tmech.2018.2792318",
+  "title": "Cooperative Aerial Manipulation Using Multirotors With Multi-DOF Robotic Arms",
+  "year": 2018,
+  "venue": "IEEE/ASME Transactions on Mechatronics",
+  "cites": 87,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2021.106671",
+  "title": "Monitoring maize canopy chlorophyll density under lodging stress based on UAV hyperspectral imagery",
+  "year": 2022,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 67,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2023.108538",
+  "title": "Fruit tree canopy segmentation from UAV orthophoto maps based on a lightweight improved U-Net",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 47,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://figshare.com/articles/journal_contribution/Fruit_tree_canopy_segmentation_from_UAV_orthophoto_maps_based_on_a_lightweight_improved_U-Net/24919683",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1007/s10846-019-01048-4",
+  "title": "Cooperative Aerial Manipulation with Decentralized Adaptive Force-Consensus Control",
+  "year": 2019,
+  "venue": "Journal of Intelligent &amp; Robotic Systems",
+  "cites": 38,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture15131374",
+  "title": "Field Study of UAV Variable-Rate Spraying Method for Orchards Based on Canopy Volume",
+  "year": 2025,
+  "venue": "Agriculture",
+  "cites": 27,
+  "abstract": " The use of unmanned aerial vehicle (UAV) pesticide spraying technology in precision agriculture is becoming increasingly important. However, traditional spraying methods struggle to address the precision application need caused by the canopy differences of fruit trees in orchards. This study proposes a UAV orchard variable-rate spraying method based on canopy volume. A DJI M300 drone equipped with LiDAR was used to capture high-precision 3D point cloud data of tree canopies. An improved progressive TIN densification (IPTD) filtering algorithm and a region-growing algorithm were applied to segment the point cloud of fruit trees, construct a canopy volume-based classification model, and generate a differentiated prescription map for spraying. A distributed multi-point spraying strategy was employed to optimize droplet deposition performance. Field experiments were conducted in a citrus (Citrus reticulata Blanco) orchard (73 trees) and a litchi (Litchi chinensis Sonn.) orchard (82 trees). Data analysis showed that variable-rate treatment in the litchi area achieved a maximum canopy coverage of 14.47% for large canopies, reducing ground deposition by 90.4% compared to the continuous spraying treatment; variable-rate treatment in the citrus area reached a maximum coverage of 9.68%, with ground deposition reduced by approximately 64.1% compared to the continuous spraying treatment. By matching spray volume to canopy demand, variable-rate spraying significantly improved droplet dep",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture15131374",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/tase.2023.3294254",
+  "title": "Hybrid Force/Position Control for Switchable Unmanned Aerial Manipulator Between Free Flight and Contact Operation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "cites": 24,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2021.3064254",
+  "title": "Forceful Aerial Manipulation Based on an Aerial Robotic Chain: Hybrid Modeling and Control",
+  "year": 2021,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 24,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://hdl.handle.net/11250/2979161",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1017/s0263574722001588",
+  "title": "Autonomous control design of an unmanned aerial manipulator for contact inspection",
+  "year": 2022,
+  "venue": "Robotica",
+  "cites": 19,
+  "abstract": " Abstract  In recent years, autonomous control based on contact inspections in unknown environments is a new hot and difficult point in robotics research. This paper presents a new control law for unmanned aerial manipulator (UAM) to perform contact inspection tasks on vertical surfaces. The selected circular image feature decouples the position and attitude of UAM, so an image-based impedance control is proposed to control the position and track the contact force. The developed controller uses geometric methods to control the attitude. In addition, the designed aerial manipulator decouples the roll and pitch of the UAV from the UAV, which improves the system’s stability. Experiments have been carried out to demonstrate the feasibility of this method. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/tase.2024.3407191",
+  "title": "Toward Air Operation Aerial Manipulator Control With a Refined Anti-Disturbance Architecture",
+  "year": 2025,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "cites": 15,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2024.3382963",
+  "title": "Image-Based Time-Varying Contact Force Control of Aerial Manipulator Using Robust Impedance Filter",
+  "year": 2024,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 10,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1108/ir-07-2022-0184",
+  "title": "A fully actuated aerial manipulator system for industrial contact inspection applications",
+  "year": 2022,
+  "venue": "Industrial Robot: the international journal of robotics research and application",
+  "cites": 8,
+  "abstract": " \n                   Purpose \n                   This paper aims to present a fully actuated aerial manipulator (AM) with a robust motion/force hybrid controller for conducting contact-typed inspection tasks in industrial plants. \n                \n                \n                   Design/methodology/approach \n                   An AM is designed based on a hexarotor with tilted rotors and a rigidly attached end effector. By tilting the rotors, the position and attitude of the AM can be controlled independently, and the AM can actively exert forces on industrial facilities through the rigidly attached end effector. A motion/force hybrid controller is proposed to perform contact-typed inspection tasks. The contact-typed inspection task is divided into the approach phase and the contact phase. In the approach phase, the AM automatically approaches the contact surface. In the contact phase, a motion/force hybrid controller is used for contact-typed inspection. Finally, a disturbance observer (DOB) is used to estimate external disturbances and used as feedforward compensation. \n                \n                \n                   Findings \n                   The proposed AM can slowly approach the contact surface without significant impact in the contact phase. It can realize constant force control in the direction normal to the contact surface in the contact phase, whereas the motion of the remaining directions can be controlled by the operator. The use of the DOB ensures the r",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2021.106007",
+  "title": "Dynamic tree branch tracking for aerial canopy sampling using stereo vision",
+  "year": 2021,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 7,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.robot.2025.104927",
+  "title": "Aerial-ground testbed for simulating compliant bimanual on-orbit operations: From aerial to space robotic manipulation",
+  "year": 2025,
+  "venue": "Robotics and Autonomous Systems",
+  "cites": 6,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture16040487",
+  "title": "Estimation of Canopy Traits and Yield in Maize–Soybean Intercropping Systems Using UAV Multispectral Imagery and Machine Learning",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 5,
+  "abstract": " Strip intercropping of maize and soybean is a key practice for improving land productivity and ensuring food and oil security in the hilly regions of the Loess Plateau. However, complex interspecific interactions generate highly heterogeneous canopy structures, making it difficult for traditional linear models to capture yield variability within mixed pixels. Based on a single-season (2025) field experiment, this study developed a UAV multispectral imagery-based yield estimation framework integrating multiple machine-learning algorithms. Shapley additive explanations (SHAP) and partial dependence plots (PDP) were used to interpret the spectral–yield relationships under different spatial configurations. The predictive performance of linear regression and eight nonlinear algorithms was compared using 20 spectral features. Ensemble learning outperformed linear approaches in all intercropping scenarios. In the maize–soybean 3:2 pattern, the GBDT model delivered the highest accuracy (R2 = 0.849; NRMSE = 9.28%), whereas in the 4:2 pattern with stronger shading stress on soybean, the random forest model showed the greatest robustness (R2 = 0.724). Interpretation results indicated that yield in monoculture systems was mainly driven by physiological traits characterized by visible-band indices, while yield in intercropping systems was dominated by structural and stress-response traits represented by near-infrared and soil-adjusted vegetation indices. The generated centimeter-scale yi",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture16040487",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2024.109691",
+  "title": "Quantifying lower crop radiation availability in strip intercropping systems via UAV-derived canopy structural models",
+  "year": 2025,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 5,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.compag.2024.109691",
+  "pdfs": []
+ },
+ {
+  "doi": "10.13031/aea.15916",
+  "title": "Towards Autonomous, Aerial Pollination: Design of a Robotic Pollinator Payload for Controlled Crosses in Loblolly Pine",
+  "year": 2024,
+  "venue": "Applied Engineering in Agriculture",
+  "cites": 3,
+  "abstract": " \n                     \n                       Highlight \n                     \n                   \n                   \n                     \n                       \n                         First-of-its-kind payload engineered for performing controlled pollinations in Loblolly pine orchards. \n                       \n                       \n                         Payload performance verified in laboratory experiments to ensure sufficient pollen injection. \n                       \n                       \n                         Conceptual system architecture developed for integration with unoccupied aerial systems (UAS). \n                       \n                     \n                   \n                   \n                     \n                       Abstract. \n                     \n                    This article reports the design of a robotic pollination system suitable for use with an unoccupied aerial vehicle (UAV) aimed at performing controlled crosses in loblolly pine seed orchards. In controlled crosses, paper exclusion bags are placed over female strobili to prevent natural pollination, and pollen from known origins is manually introduced into the bag. The proposed system comprises a six-degrees-of-freedom parallel manipulator equipped with a pollinator needle end effector. The end effector consists of a claw mechanism with two links for bag stabilization and needle injection. A pneumatic device ejects pollen through the needle, and a perception system using a ste",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/robotics15070135",
+  "title": "Vision-Language Model-Guided Transparent Object Perception and Task-Oriented Grasping for Robotic Manipulation",
+  "year": 2026,
+  "venue": "Robotics",
+  "cites": 3,
+  "abstract": " Transparent objects such as glass containers, test tubes, and plastic bottles are common in robotic manipulation scenarios, but their refractive and reflective surfaces produce incomplete RGB-D geometry and make task-specific grasp selection unreliable. This paper presents an integrated vision-language system for transparent object perception and task-oriented grasping. First, we construct VLM-DRE, a transparent object image instruction dataset with 12,700 images and 38,100 image-instruction-bounding-box triplets. LoRA fine-tuning of Molmo-7B improves target click accuracy from 86.4% to 91.5% and IoU@0.75 from 57.5% to 69.1%. Second, MSR-Net performs monocular depth completion and mask prediction using multi-scale adaptive feature fusion and progressive feature refinement, achieving RMSE 0.066, mAP 98.61%, and IoU 94.12% on Syn-TODD, and RMSE 0.118, mAP 99.02%, and IoU 87.95% on ClearPose. Third, LMF-Net combines RGB-D cross-modal fusion with learnable multi-factor matching to rank AnyGrasp 6-DoF candidates, reaching 77.8% Top-1 and 90.5% Top-3 accuracy on TaskGrasp-Image and improving PRISM-Real success from 61.1% to 68.5%. On a RealSense D435i–Unitree Z1 Pro platform, the complete system obtains 85.4% success with manual clicks and 71.3% with VLM-predicted clicks, supporting perception-to-grasping integration while highlighting target localisation and runtime as deployment bottlenecks. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/robotics15070135",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.ifacol.2022.04.001",
+  "title": "Contact Force-Velocity Control for a Planar Aerial Manipulator",
+  "year": 2022,
+  "venue": "IFAC-PapersOnLine",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.ifacol.2022.04.001",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.robot.2025.105274",
+  "title": "Incremental learning from virtual demonstrations and task composition for robotic manipulation",
+  "year": 2026,
+  "venue": "Robotics and Autonomous Systems",
+  "cites": 2,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.robot.2025.105274",
+  "pdfs": []
+ },
+ {
+  "doi": "10.32473/edis-ae541-2020",
+  "title": "Applications of Unmanned Aerial Systems in Agricultural Operation Management: Part I: Overview",
+  "year": 2020,
+  "venue": "EDIS",
+  "cites": 1,
+  "abstract": " Unmanned aerial systems (UASs, UAVs, or drones) have emerged as one of the most promising technologies for agricultural operation management in recent decades. This 6-page publication provides an overview of the broad areas where UASs can be utilized for monitoring and managing farm operations. Written by James Fletcher and Aditya Singh, and published by the UF/IFAS Department of Agricultural and Biological Engineering, June 2020. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.32473/edis-ae541-2020",
+  "pdfs": []
+ },
+ {
+  "doi": "10.32473/edis-ae552-2021",
+  "title": "Applications of Unmanned Aerial Systems in Agricultural Operation Management: Part II: Platforms and Payloads",
+  "year": 2021,
+  "venue": "EDIS",
+  "cites": 1,
+  "abstract": " Unmanned aerial systems (UASs, UAVs, or drones) have emerged as an important tool for farmers, Extension agents, and landowners to map, monitor, and manage their properties. This 5-page publication provides an overview of the primary components of typical UASs to help growers, landowners, and/or Extension agents who want to configure and/or purchase a UAS or sensor system for agricultural operations. This document is one of a three-part series focusing on the applications, configuration, and best practices for using UASs in agricultural operations management. Written by Aditya Singh and James Fletcher, and published by the UF/IFAS Department of Agricultural and Biological Engineering, February 2021. ",
+  "oa": true,
+  "oa_url": "https://doi.org/10.32473/edis-ae552-2021",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.112118",
+  "title": "A physics-informed neural network for continuous rice canopy thermal monitoring and forecasting from sparse UAV observations",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 1,
+  "abstract": "",
+  "oa": true,
+  "oa_url": "https://doi.org/10.1016/j.compag.2026.112118",
+  "pdfs": []
+ },
+ {
+  "doi": "10.51257/a-v2-s7765",
+  "title": "Préhension robotique et manipulation dextre",
+  "year": 2020,
+  "venue": "Robotique",
+  "cites": 1,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2026.3728697",
+  "title": "Shaping by Contact: Aerial In-Situ Toolmaking With a Variable-Stiffness Manipulator",
+  "year": 2026,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.18572/0134-2398-2025-1-78-89",
+  "title": "ISSUES OF LEGAL REGULATION OF THE OPERATION OF AGRICULTURAL UNMANNED AERIAL SYSTEMS",
+  "year": 2025,
+  "venue": "ECONOMY and LAW",
+  "cites": 0,
+  "abstract": " The article analyzes the problematic issues of legal regulation of application\nagricultural unmanned systems. A number of factors hindering the wider distribution\nof such systems have been identified, primarily the lack of adaptation of regulatory\nlegal regulation to existing realities and economic needs. For example, the current\nlegal classification of unmanned aircraft systems by weight in relation to agricultural\ndrones creates an additional administrative barrier and is contrary to the interests\nof operators; the permit-based procedure for the operation of drones minimizes the\npositive effect of the promptness of their use, etc. Based on the results of the study,\noptions for solving existing problems were proposed. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.4028/www.scientific.net/amm.644-650.4072",
+  "title": "Image Processing Technology for Aerial Camera Manipulator",
+  "year": 2014,
+  "venue": "Applied Mechanics and Materials",
+  "cites": 0,
+  "abstract": " CCD aerial camera is one of the important means of obtaining the image information on the ground, it is through the collection, archiving, and reading to achieved the images acquisition. As the very large amounts of data of the images, it takes a lot of time far more than analysis and processing when archiving and reading, so that not only difficult achieve real-time detection and processing, but also causing a waste of storage space. Therefore, the research of image compression and other processing technology has become important particularly.This paper use the wavelet coding to get images compression for the problem, and design the image processing system of aerial camera manipulator. This system designed by embedded modular, and ARINC 429 bus to achieve communications between the camera and the aircraft systems, make compression to the images which captured by the camera, and deal with the compressed image as stored, local zoom in and out, etc. ",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.112553",
+  "title": "A novel grid-based canopy cover index for estimating FAPAR of maize canopy from UAV multispectral images",
+  "year": 2027,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.112513",
+  "title": "Wake-mediated spray transport and canopy delivery in agricultural UAV spraying: A mechanistic review",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.3390/agriculture16212405",
+  "title": "Physical Prior Knowledge-Guided Reconstruction of Continuous Rice Canopy Spectra from UAV Multispectral Observations",
+  "year": 2026,
+  "venue": "Agriculture",
+  "cites": 0,
+  "abstract": " Unmanned aerial vehicle (UAV) multispectral imaging supports efficient crop monitoring but provides limited information on continuous spectral features. This study reconstructed rice canopy reflectance from 400 to 1000 nm using four UAV bands and evaluated whether the recovered spectra remained consistent across scales. Multispectral reflectance data acquired at three flight altitudes were used to analyze their consistency with canopy hyperspectral reflectance, and two data simulation methods coupled with PROSAIL-D were employed to compare the constraining effects of prior knowledge data. Cubic spline, piecewise linear–logistic (PLL), partial least squares regression (PLSR), multilayer perceptron (MLP), and SE-ResNet-Att models were compared across different validation sets. The results showed that a flight altitude of 50 m provided the closest agreement with ground canopy spectra (RMSE, 5.085%). Machine learning models showed higher accuracy based on the C-Vine method than the Monte Carlo sampling method, owing to the narrower spectral datasets generated by the joint parameters. With full-prior training, PLSR performed best with ground-resampled inputs (RMSE, 1.352%), whereas SE-ResNet-Att achieved the lowest UAV-field RMSE of 4.298%. However, the proposed model showed limited advantages over simpler models in the leave-one-growth-stage-out validation and model ablation experiment, indicating that the benefits of increasing network complexity were limited. Although reconstr",
+  "oa": true,
+  "oa_url": "https://doi.org/10.3390/agriculture16212405",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1016/j.compag.2026.112403",
+  "title": "Adaptive feature learning and wavelet preservation for forest canopy mapping from UAV imagery",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1108/ria-06-2025-0155",
+  "title": "Optimizing the feasible object-constrained cooperative task space for enhanced dual-arm manipulation",
+  "year": 2025,
+  "venue": "Robotic Intelligence and Automation",
+  "cites": 0,
+  "abstract": " \n                     Purpose \n                     The cooperative task space of a dual-arm robotic system represents the set of object poses that the two manipulators can achieve together under kinematic and environmental constraints. The authors define the Feasible Object-Constrained Cooperative Task Space (CTSFOC) as the subset of this space satisfying object-specific constraints such as possible grasps, collision avoidance and geometric limitations of the robotic system. \n                   \n                   \n                     Design/methodology/approach \n                     The suggested framework aims to optimize the volume of the CTSFOC by repositioning the manipulators within their Cartesian workspace. Various robotic layouts are analyzed to enhance both the CTSFOC volume and dexterity. A voxel-based occupancy grid is constructed to eliminate the CTSFOC configurations with obstacles’ collision. The geometric boundaries of the space are defined using Alpha Shapes, while a reachability grid provides a weighted volume measure to account for dexterity. \n                   \n                   \n                     Findings \n                     The spatial positioning of the manipulators significantly affects their feasible cooperative manipulation space. The discussed optimization framework expands the cooperative task space and enhances dexterity in dual-arm robotic systems, ultimately improving their capability to perform coordinated tasks. \n                   \n",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ },
+ {
+  "doi": "10.1109/lra.2026.3688085",
+  "title": "TREND: Task-Oriented World Models for Visual Robotic Manipulation",
+  "year": 2026,
+  "venue": "IEEE Robotics and Automation Letters",
+  "cites": 0,
+  "abstract": "",
+  "oa": false,
+  "oa_url": "",
+  "pdfs": []
+ }
+]

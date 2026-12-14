@@ -1,0 +1,441 @@
+[
+ {
+  "query": "An UAV Direct Seeding Device for Rice Based on EDEM Agriculture 2026",
+  "doi": "10.3390/agriculture16050584",
+  "title": "An UAV Direct Seeding Device for Rice Based on EDEM",
+  "year": 2026,
+  "venue": "Agriculture",
+  "volume": "16",
+  "issue": "5",
+  "page": "584",
+  "authors": [
+   "Zhijun Wu",
+   "Runan Xu",
+   "Shengcai Shi",
+   "Yu Chen",
+   "Dandan Han",
+   "Lin Chen",
+   "Lijia Xu"
+  ],
+  "cites": 3,
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/16/5/584/pdf"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Design and Experimental Analysis of Drone Rice Direct Seeding Device",
+  "doi": "10.25103/jestr.165.16",
+  "title": "Design and Experimental Analysis of Drone Rice Direct Seeding Device",
+  "year": 2023,
+  "venue": "Journal of Engineering Science and Technology Review",
+  "volume": "16",
+  "issue": "5",
+  "page": "132-139",
+  "authors": [
+   "Wu Zhijun",
+   "Chen Yu",
+   "Shi Shengcai",
+   "Deng Hao",
+   "Liao Xiaobing",
+   "Xu Lijia"
+  ],
+  "cites": 3,
+  "pdfs": [
+   "https://doi.org/10.25103/jestr.165.16"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Feasibility of Improving Unmanned Aerial Vehicle-Based Seeding Efficiency Rice Science 2022",
+  "doi": "10.1016/j.rsci.2022.05.001",
+  "title": "Feasibility of Improving Unmanned Aerial Vehicle-Based Seeding Efficiency by Using Rice Varieties with Low Seed Weight",
+  "year": 2022,
+  "venue": "Rice Science",
+  "volume": "29",
+  "issue": "4",
+  "page": "299-303",
+  "authors": [
+   "Wang Xinyu",
+   "Yang Guodong",
+   "Pan Xiangcheng",
+   "Xiang Hongshun",
+   "Peng Shaobing",
+   "Xu Le"
+  ],
+  "cites": 13,
+  "pdfs": [
+   "https://www.sciencedirect.com/science/article/pii/S1672630822000361/pdf"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Unmanned Aerial Vehicle Direct Seeding Versus Ground Seeding Mechanization Status Rice",
+  "doi": "10.9734/ijecc/2023/v13i92444",
+  "title": "Unmanned Aerial Vehicle Direct Seeding Versus Ground Seeding Mechanization Services in Smallholder Farming Systems of North West IGP on Energy Use Efficiency and Quality of Rice Culture: A Review",
+  "year": 2023,
+  "venue": "International Journal of Environment and Climate Change",
+  "volume": "13",
+  "issue": "9",
+  "page": "2105-2121",
+  "authors": [
+   "P. K. Singh",
+   "Arun Kumar",
+   "R. K. Naresh",
+   "Raghvendra Shah Sisodi",
+   "Rojalin Hota",
+   "Nibedan Halder",
+   "Dhritiman Das",
+   "P. Viviana",
+   "Himanshu Tiwari",
+   "Suneel Kumar"
+  ],
+  "cites": 3,
+  "pdfs": [
+   "https://journalijecc.com/index.php/IJECC/article/view/2444/4825"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Variable-rate control system for UAV-based granular fertilizer spreader",
+  "doi": "10.1016/j.compag.2020.105832",
+  "title": "Variable-rate control system for UAV-based granular fertilizer spreader",
+  "year": 2021,
+  "venue": "Computers and Electronics in Agriculture",
+  "volume": "180",
+  "issue": "",
+  "page": "105832",
+  "authors": [
+   "Cancan Song",
+   "Zhiyan Zhou",
+   "Ying Zang",
+   "Lingli Zhao",
+   "Wenwu Yang",
+   "Xiwen Luo",
+   "Rui Jiang",
+   "Rui Ming",
+   "Yu Zang",
+   "Le Zi",
+   "Qiuyang Zhu"
+  ],
+  "cites": 65,
+  "pdfs": [],
+  "abstract": ""
+ },
+ {
+  "query": "Single-Neuron PID UAV Variable Fertilizer Application Control System Based on a Weighed Sensor",
+  "doi": "10.3390/agriculture12071019",
+  "title": "Single-Neuron PID UAV Variable Fertilizer Application Control System Based on a Weighted Coefficient Learning Correction",
+  "year": 2022,
+  "venue": "Agriculture",
+  "volume": "12",
+  "issue": "7",
+  "page": "1019",
+  "authors": [
+   "Dongxu Su",
+   "Weixiang Yao",
+   "Fenghua Yu",
+   "Yihan Liu",
+   "Ziyue Zheng",
+   "Yulong Wang",
+   "Tongyu Xu",
+   "Chunling Chen"
+  ],
+  "cites": 27,
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/12/7/1019/pdf?version=1657793902"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Distribution uniformity improvement methods of a large discharge rate disc spreader for UAV fertilizer application",
+  "doi": "10.1016/j.compag.2024.108928",
+  "title": "Distribution uniformity improvement methods of a large discharge rate disc spreader for UAV fertilizer application",
+  "year": 2024,
+  "venue": "Computers and Electronics in Agriculture",
+  "volume": "220",
+  "issue": "",
+  "page": "108928",
+  "authors": [
+   "Wang Xunwei",
+   "Zhou Zhiyan",
+   "Chen Boqian",
+   "Zhong Jinfeng",
+   "Fan Xiaolong",
+   "Andrew Hewitt"
+  ],
+  "cites": 22,
+  "pdfs": [],
+  "abstract": ""
+ },
+ {
+  "query": "Simulation of Granular Organic Fertilizer Application by Centrifugal Spreader Agronomy",
+  "doi": "10.3390/agronomy11020247",
+  "title": "Simulation of Granular Organic Fertilizer Application by Centrifugal Spreader",
+  "year": 2021,
+  "venue": "Agronomy",
+  "volume": "11",
+  "issue": "2",
+  "page": "247",
+  "authors": [
+   "Raimonda Zinkevičienė",
+   "Eglė Jotautienė",
+   "Antanas Juostas",
+   "Antonio Comparetti",
+   "Edvardas Vaiciukevičius"
+  ],
+  "cites": 30,
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/11/2/247/pdf?version=1612232519",
+   "https://iris.unipa.it/bitstream/10447/476557/2/agronomy-11-00247.pdf"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Theoretical and Experimental Verification of Organic Granular Fertilizer Spreading Agriculture",
+  "doi": "10.3390/agriculture13061135",
+  "title": "Theoretical and Experimental Verification of Organic Granular Fertilizer Spreading",
+  "year": 2023,
+  "venue": "Agriculture",
+  "volume": "13",
+  "issue": "6",
+  "page": "1135",
+  "authors": [
+   "Vaidas Bivainis",
+   "Eglė Jotautienė",
+   "Kristina Lekavičienė",
+   "Ramūnas Mieldažys",
+   "Gražvydas Juodišius"
+  ],
+  "cites": 12,
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/13/6/1135/pdf?version=1685264775"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Independent Control Spraying System for UAV-Based Precise Variable Sprayer Drones",
+  "doi": "10.3390/drones6120383",
+  "title": "Independent Control Spraying System for UAV-Based Precise Variable Sprayer: A Review",
+  "year": 2022,
+  "venue": "Drones",
+  "volume": "6",
+  "issue": "12",
+  "page": "383",
+  "authors": [
+   "Adhitya Saiful Hanif",
+   "Xiongzhe Han",
+   "Seung-Hwa Yu"
+  ],
+  "cites": 84,
+  "pdfs": [
+   "https://www.mdpi.com/2504-446X/6/12/383/pdf?version=1669627827"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Unmanned aerial system plant protection products spraying performance evaluation Precision Agriculture",
+  "doi": "10.1007/s11119-024-10155-8",
+  "title": "Unmanned aerial system plant protection products spraying performance evaluation on a vineyard",
+  "year": 2024,
+  "venue": "Precision Agriculture",
+  "volume": "25",
+  "issue": "4",
+  "page": "2082-2112",
+  "authors": [
+   "Alberto Sassu",
+   "Vasilis Psiroukis",
+   "Francesco Bettucci",
+   "Luca Ghiani",
+   "Spyros Fountas",
+   "Filippo Gambella"
+  ],
+  "cites": 40,
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s11119-024-10155-8.pdf",
+   "https://www.research.unipd.it/bitstream/11577/3518517/2/unpaywall-bitstream--448437213.pdf"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Aerial Grasping with a Lightweight Manipulator Based on Multi-Objective Optimization Sensors 2019",
+  "doi": "10.3390/s19194253",
+  "title": "Aerial Grasping with a Lightweight Manipulator Based on Multi-Objective Optimization and Visual Compensation",
+  "year": 2019,
+  "venue": "Sensors",
+  "volume": "19",
+  "issue": "19",
+  "page": "4253",
+  "authors": [
+   "Haoyao Chen",
+   "Fengyu Quan",
+   "Linxu Fang",
+   "Shiwu Zhang"
+  ],
+  "cites": 41,
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6806222/pdf/"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Natural Feature-based Visual Servoing for Grasping Target with an Aerial Manipulator Journal of Bionic Engineering",
+  "doi": "10.1007/s42235-020-0017-4",
+  "title": "Natural Feature-based Visual Servoing for Grasping Target with an Aerial Manipulator",
+  "year": 2020,
+  "venue": "Journal of Bionic Engineering",
+  "volume": "17",
+  "issue": "2",
+  "page": "215-228",
+  "authors": [
+   "Bin Luo",
+   "Haoyao Chen",
+   "Fengyu Quan",
+   "Shiwu Zhang",
+   "Yunhui Liu"
+  ],
+  "cites": 30,
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s42235-020-0017-4.pdf"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Aerial pruning mechanism initial real environment test Robotics and Biomimetics",
+  "doi": "10.1186/s40638-017-0073-3",
+  "title": "Aerial pruning mechanism, initial real environment test",
+  "year": 2017,
+  "venue": "Robotics and Biomimetics",
+  "volume": "4",
+  "issue": "1",
+  "page": "",
+  "authors": [
+   "Javier Molina",
+   "Shinichi Hirai"
+  ],
+  "cites": 15,
+  "pdfs": [
+   "https://jrobio.springeropen.com/track/pdf/10.1186/s40638-017-0073-3"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Design and Performance Test of a Jujube Pruning Manipulator Agriculture 2022",
+  "doi": "10.3390/agriculture12040552",
+  "title": "Design and Performance Test of a Jujube Pruning Manipulator",
+  "year": 2022,
+  "venue": "Agriculture",
+  "volume": "12",
+  "issue": "4",
+  "page": "552",
+  "authors": [
+   "Bin Zhang",
+   "Xuegeng Chen",
+   "Huiming Zhang",
+   "Congju Shen",
+   "Wei Fu"
+  ],
+  "cites": 19,
+  "pdfs": [
+   "https://www.mdpi.com/2077-0472/12/4/552/pdf?version=1649833760"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Autonomous Visual Navigation for a Flower Pollination Drone Machines 2022",
+  "doi": "10.3390/machines10050364",
+  "title": "Autonomous Visual Navigation for a Flower Pollination Drone",
+  "year": 2022,
+  "venue": "Machines",
+  "volume": "10",
+  "issue": "5",
+  "page": "364",
+  "authors": [
+   "Dries Hulens",
+   "Wiebe Van Ranst",
+   "Ying Cao",
+   "Toon Goedemé"
+  ],
+  "cites": 30,
+  "pdfs": [
+   "https://www.mdpi.com/2075-1702/10/5/364/pdf?version=1652350897"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Artificial Pollination Technologies A Review Agronomy 2023",
+  "doi": "10.3390/agronomy13051351",
+  "title": "Artificial Pollination Technologies: A Review",
+  "year": 2023,
+  "venue": "Agronomy",
+  "volume": "13",
+  "issue": "5",
+  "page": "1351",
+  "authors": [
+   "Melissa A Broussard",
+   "Michael Coates",
+   "Paul Martinsen"
+  ],
+  "cites": 114,
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/13/5/1351/pdf?version=1683874046"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Optimization of Application Parameters for UAV-Based Liquid Pollination of Kiwifruit",
+  "doi": "10.3390/agronomy14092033",
+  "title": "Optimization of Application Parameters for UAV-Based Liquid Pollination in Pear Orchards: A Yield and Cost Perspective",
+  "year": 2024,
+  "venue": "Agronomy",
+  "volume": "14",
+  "issue": "9",
+  "page": "2033",
+  "authors": [
+   "Pei Wang",
+   "Moxin He",
+   "Mingqi Li",
+   "Yuheng Yang",
+   "Hui Li",
+   "Wanpeng Xi",
+   "Tong Zhang"
+  ],
+  "cites": 8,
+  "pdfs": [
+   "https://www.mdpi.com/2073-4395/14/9/2033/pdf?version=1725603851"
+  ],
+  "abstract": ""
+ },
+ {
+  "query": "Design and control of an aerial manipulator for contact-based canopy sampling",
+  "doi": "10.1109/lra.2024.3382963/mm1",
+  "title": "Image-Based Time-Varying Contact Force Control of Aerial Manipulator using Robust Impedance Filter_supp1-3382963.mp4",
+  "year": null,
+  "venue": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "authors": [
+   "H. Jin Kim"
+  ],
+  "cites": 0,
+  "pdfs": [],
+  "abstract": ""
+ },
+ {
+  "query": "Aerial manipulation for agriculture a review of unmanned aerial vehicle based crop protection payloads",
+  "doi": "10.1201/9780429425264-2",
+  "title": "Fixed-Winged Unmanned Aerial Vehicle Systems Utilized in Agriculture",
+  "year": 2019,
+  "venue": "Unmanned Aerial Vehicle Systems in Crop Production",
+  "volume": "",
+  "issue": "",
+  "page": "51-288",
+  "authors": [
+   "K. R. Krishna"
+  ],
+  "cites": 0,
+  "pdfs": [],
+  "abstract": ""
+ }
+]
