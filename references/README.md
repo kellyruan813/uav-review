@@ -17,8 +17,8 @@ references/
     └── check_consistency.py    一致性校验，提交前必跑
 ```
 
-> 生成文件（`master.csv`、`master.xlsx`、`references_master.bib`）不要手改：
-> 改源数据后重跑 `python references/scripts/build_master.py`。
+> 三者关系：`master.csv` 是**唯一真源，手改安全**；`master.xlsx`、`references_master.bib`
+> 由它生成，别手改；`master.rebuilt.csv` 是从源 bib/清单重建的对照文件，用来发现"源数据落后于主表"。
 
 ## 字段
 
@@ -47,23 +47,46 @@ references/
 - 硬错误 1 项：`bingham2026` 为 ESCI（不算 SCI/EI）但正文第 3、4 章仍在引用
 - 待补：6 条缺 DOI、20 条缺收录状态、22 条章节独有未入统一 bib、原文数据待摘录
 
-## 工作流
+## 怎么改（三条路，任选）
 
-**新增一篇文献**
-1. 先在 `master.csv` 末尾加一行（或改源 bib 后重跑脚本）
-2. 填 `doi` → `index_status` + `index_evidence`（去 WoS Master Journal List / LetPub / 期刊官网核实，写清日期）
-3. 填 `chapters`、`claim_supported`、`evidence_location`、`data_points`
-4. 跑 `python references/scripts/build_master.py` 重新生成 xlsx 与 bib
-5. 跑 `python references/scripts/check_consistency.py`，硬错误必须为 0
+**① 网页直接改单行（最快，适合改错别字/补 DOI）**
+`github.com/kellyruan813/uav-review/blob/main/references/master.csv` → 铅笔图标 → 改 → Commit。
+改完 xlsx/bib 不会自动更新，谁方便谁跑一次脚本。
 
-**改稿引用文献时**
-- 只引用 `citation_ok` 为 `合规` 的条目；`暂缓`/`不合规` 的出现在章节里会被脚本报错
-- 同一篇文献在 3 个章节里出现的数值必须来自 `data_points` 同一处，不要各章各抄一遍
-
-**提交前**
+**② 本地改（推荐，改多行）**
+用 Excel 或 VSCode 打开 `references/master.csv` 直接编辑（注意保持 UTF-8、逗号分隔、
+每行字段数与表头一致），然后：
 ```bash
-python references/scripts/build_master.py && python references/scripts/check_consistency.py
+cd D:/study/无人机
+python references/scripts/build_master.py     # 刷新 xlsx + bib
+python references/scripts/check_consistency.py
+git add -A && git commit -m "refs: 更新 xxx" && git push
 ```
+批量改字段可以用脚本：
+```python
+import csv
+rows = list(csv.DictReader(open('references/master.csv', encoding='utf-8')))
+for r in rows:
+    if r['citekey'] == 'bingham2026':
+        r['citation_ok'] = '合规（ESCI 已确认计入）'
+with open('references/master.csv', 'w', encoding='utf-8', newline='') as fp:
+    w = csv.DictWriter(fp, fieldnames=rows[0].keys())
+    w.writeheader(); w.writerows(rows)
+```
+
+**③ 腾讯文档协作填（多人并行）**
+导出 CSV → 覆盖 `references/master.csv` → 跑同样两条脚本 → push。
+注意：导出后**列名不能改**，`citekey` 只能新增不能改名。
+
+### 脚本的三种用法
+
+| 命令 | 作用 |
+|---|---|
+| `build_master.py` | 从源 bib/清单重建到 `master.rebuilt.csv`（对照用），并刷新 xlsx + bib。**不动 master.csv** |
+| `build_master.py --diff` | 只打印"主表 vs 重建"差哪些 citekey |
+| `build_master.py --force` | 用重建结果**覆盖** master.csv。改了 `references_1.1-1.4.bib` / 清单 / 章节清单后才用，会丢掉手改内容 |
+
+`candidates.csv` 是一次性导入的候选池（汇总表 148 条），脚本不再重建，手改即可。
 
 ## 收录判定口径
 
