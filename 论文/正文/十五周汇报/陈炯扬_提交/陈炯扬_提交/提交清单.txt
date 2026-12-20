@@ -1,25 +1,26 @@
-陈炯扬 第三章冻结提交包（2026-12-12，AM-023R2）
+陈炯扬 第三章冻结提交包（2026-12-20，AM-023R3）
 
 主稿：
-- Chapter3_EN_Review.docx
-- Chapter3_ZH_Review.docx
+- Chapter3_EN_Review.docx / .pdf（英文 10 页）
+- Chapter3_ZH_Review.docx / .pdf（中文 7 页）
 
 图件：
 - figures/Figure3-1_Final.drawio（可编辑源文件，117 图形 / 18 连线 / 0 嵌入图片）
 - figures/Figure3-1_Final.png（3600 × 2640，3 倍导出）
 
 审阅与追溯：
-- Teacher_Comments_Response.md（15 条批注逐条响应）
-- Chapter3_References_and_Claims.md（20 条文献 + 21 条 claim 溯源）
-- Cross_Chapter_Pending_Issues.md（21 条跨章待办）
+- Teacher_Comments_Response.md（第四周 15 条批注 + 第十五周合稿评审 6 项）
+- Chapter3_References_and_Claims.md（20 条文献 + 24 条 claim 溯源）
+- Cross_Chapter_Pending_Issues.md（24 条跨章待办）
 - Chapter5_Configuration_Research_Gaps.md（第 5 章构型/机构空白 G1—G6）
 
-本轮（R2）改动：
-1. 表 3-1 与表 3-2 合并为一张七列表（任务/模式/机构/关键设计变量/已报道性能/成熟度/文献），
-   移到 3.2 末尾；第 3 章表数由 4 张减为 3 张，原 3-3、3-4 顺次改为 3-2、3-3。
-2. 补 6 篇一手机构文献（Chen 2020 雾滴、Liu 2025a 激光雷达变量喷洒、Huang 2020 排种、
-   Su 2022 排肥、Liu 2025b 双臂牛油果、Chen 2025 龙眼视觉引导），均取自组内合稿文献表。
-3. 表 3-2 新增 3 行空中样机（双臂牛油果、视觉引导龙眼、六旋翼机构），空中侧不再只有梨采摘。
-4. 参考文献 14 条增至 20 条；英文 9 页，中文 7 页。
+R3 改动（第十五周合稿评审意见 02，涉及第 3 章部分）：
+1. 甜椒成功率统一为 18%—61%：正文、表 3-2、图 3-1c 一致，不再出现 18%—80%。
+2. 图 3-1c 图注补充“每个点的成功率与作业时间取自同一研究”，并注明竖线为 24 s 处的范围。
+3. 表 3-2 环境列改为“证据层级/场景”（地面基准 / 空中样机 / 跨域参考），避免把地面 94.2% 与空中 75% 读成同条件性能差异。
+4. 表 3-3 表头“代表性模型”改为“候选模型结构”，表注声明模型不是所列农业研究已验证的实现。
+5. Bingham and Deemyad (2026) 降为补充技术背景（ESCI 收录，文章级 EI 未确认），不再作为 3.4 节耦合建模的核心证据。
+6. Liu Z. 年份改为 2026，并区分两组实验：双臂实验室对比 4/5 对 0/5；完整系统演示 10/10 固定、8/10 回收。Liu X. 喷洒文献回到 2025。
+7. Yu et al. (2026) 补全实验边界：果园模拟采摘、系留平台、夹爪开环、平台稳定为仿真验证。
 
-说明：组内交付冻结版，非投稿版；PDF 与 SVG 已删除，需要时可由 docx 和 drawio 一键导出。
+说明：组内交付版，非投稿版；图件为矢量源 drawio + 3 倍 PNG，需要 SVG/PDF 可由 drawio 导出。
