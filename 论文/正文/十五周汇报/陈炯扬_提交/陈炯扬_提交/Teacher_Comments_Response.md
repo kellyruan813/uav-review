@@ -1,4 +1,4 @@
-# Teacher comments response — Chapter 3 (R2)
+# Teacher comments response — Chapter 3 (R3)
 
 Source: `D:\飞行器-专利\第四周\反馈\Comments-程碧懿1207.docx`
 Scope: Chapter 3 only. Chapter 4 is handled by AM-022R1F; Chapter 2 is handled by 阮子真.
@@ -21,7 +21,7 @@ R2 changes relative to R1: Table 3-1 and Table 3-2 merged into one seven-column 
 | 12 | Focus on the operation mechanism, not the whole UAV; include the platform only where innovation involves it. | The chapter is mechanism-centered; the platform appears only in 3.4 through payload, center of gravity, downwash, and reaction force. There is no platform survey. | 3.4; 3.5 |
 | 13 | Every chapter needs one literature-supported composite figure; current figures are rough wireframes. | Figure 3-1 is a three-panel composite (task map, mechanism archetypes, performance evidence). The old taxonomy tree and load-path wireframe are removed. | Figure 3-1; 3.5 |
 | 14 | "Aerial contact" was listed as a task, but it is a mechanism category. | Removed from the six-task list and from the task map; aerial contact appears in 3.3/3.4 as a platform–mechanism category. | 3.3; 3.4; Figure 3-1a |
-| 15 | P2 in the roadmap: Chapter 3 relies too heavily on second-hand reviews; add primary design studies for spraying, seeding, fertilization, pruning, pollination, and harvesting mechanisms. | Six primary studies were added, all already present in the shared group reference list: Chen et al. (2020) droplet size and drift; Liu et al. (2025a) LiDAR-assisted variable-rate spraying; Huang et al. (2020) air-assisted rapeseed metering (537.17 g/min, CV 2.37%, inter-port CV 4.89%); Su et al. (2022) disc-speed loop on a centrifugal spreader (7.02% application-rate error, 11.98% distribution CV); Liu et al. (2025b) bimanual avocado harvesting (4/5 vs 0/5); Chen et al. (2025) vision-guided longan picking (20/26). Three aerial systems were also added as rows to the ground-versus-aerial table. | 3.1; 3.3; Table 3-1; Table 3-2; References |
+| 15 | P2 in the roadmap: Chapter 3 relies too heavily on second-hand reviews; add primary design studies for spraying, seeding, fertilization, pruning, pollination, and harvesting mechanisms. | Six primary studies were added, all already present in the shared group reference list: Chen et al. (2020) droplet size and drift; Liu et al. (2025) LiDAR-assisted variable-rate spraying; Huang et al. (2020) air-assisted rapeseed metering (537.17 g/min, CV 2.37%, inter-port CV 4.89%); Su et al. (2022) disc-speed loop on a centrifugal spreader (7.02% application-rate error, 11.98% distribution CV); Liu et al. (2026) bimanual avocado harvesting (4/5 vs 0/5); Chen et al. (2025) vision-guided longan picking (20/26). Three aerial systems were also added as rows to the ground-versus-aerial table. | 3.1; 3.3; Table 3-1; Table 3-2; References |
 
 ## Notes / open items
 
@@ -31,3 +31,20 @@ R2 changes relative to R1: Table 3-1 and Table 3-2 merged into one seven-column 
 4. The chapter uses Author–Year citations. If the target journal requires numbered citations, convert at submission; the claim register keeps the mapping.
 5. Pruning still rests on one review (Zahid et al. 2021) because no primary UAV pruning-mechanism study exists in the shared reference list. This is reported as a gap rather than filled with a non-existent citation.
 6. The primary values added in R2 are quoted from the studies already cited in the merged manuscript, so the chapter does not introduce references that the group has not read.
+
+## R3 — week-15 merged-draft review (Chapter 3 items)
+
+Source: `十五周综述合稿评审意见02`. Six items concern Chapter 3.
+
+| # | Review item | Action taken | Where |
+|---|---|---|---|
+| R3-1 | Fig. 4 sweet pepper range (18–61%) conflicts with Table 5 and the text (18–80%) | Chapter 3 now uses 18–61% in the text, Table 3-2, and the Figure 3-1c caption. The 18–80% value is removed. | 3.3; Table 3-2; Figure 3-1 caption |
+| R3-2 | Each point in Fig. 4 must take its success rate and cycle time from the same study | Caption and Table 3-2 note now state this explicitly; the bar is annotated as the 24 s range. | Figure 3-1 caption; Table 3-2 note |
+| R3-3 | Table 5 mixes ground, aerial, and cross-domain evidence | Environment column becomes "evidence class / environment" with Ground-based benchmark, Aerial prototype, and Cross-domain reference prefixes on every row. | Table 3-2 |
+| R3-4 | Bingham and Deemyad (2026) does not meet the core screening set (ESCI; article-level EI unconfirmed) | Demoted to supplementary technical background in 3.3; removed from the 3.4 coupling claim, which now rests on Yu et al. (2026) and Park et al. (2024). | 3.3; 3.4 |
+| R3-5 | Table 6 "Representative model" may imply the models are established and validated by the cited agricultural studies | Column renamed "Candidate model structure"; note states the structures are candidate formulations, not validated implementations. | Table 3-3 |
+| R3-6 | Liu et al. (2026) results differ between Chapter 2 (10/10 fixation, 8/10 retrieval) and Chapter 3 (4/5 vs 0/5) | Chapter 3 now reports both experiments and states that their denominators differ; the 4/5 comparison is the laboratory bimanual test, the 8/10 result is the full-system demonstration on ten artificial avocados under manual hovering. Liu is cited as 2026. | 3.3; Table 3-2 |
+
+Additional consistency fix: Yu et al. (2026) is now described as orchard-based simulated picking trials on a tethered platform, with platform stabilization evaluated in simulation and the gripper open-loop under manual control.
+
+Chapter 3 therefore uses 18–61% for sweet pepper, 2026 for Liu, Z. et al., and a three-class evidence column in Table 3-2. Items still open across chapters are listed in `Cross_Chapter_Pending_Issues.md` (22–24).
