@@ -39,7 +39,15 @@ OVERRIDES = {
         index_evidence='Scopus、EI 均无该刊记录；仅 PubMed/PMC (PMID 29170729) 与 DOAJ；Robotics and Biomimetics 2018-12-31 停刊',
         citation_ok='不合规（已剔除）',
         status='已剔除',
-        notes='场景为电力线树枝修剪，非农业；已核对 Full_Manuscript_合稿.docx，正文不再出现 Molina'),
+        chapters='',
+        claim_supported='',
+        notes=('场景为电力线树枝修剪，非农业；2026-12-21 全稿清理：第 2 章（图 2(e) 图源、§2.2 等 11 处）、'
+               '第 3 章（§3.1–3.3、表 2/3/5/6/7 及表注）、第 4 章（图 5 题注、§4.3 等）、第 5 章（§5.3 等）'
+               '及参考文献条目均已删除，chapters 置空；图 2(e) 改用 Li, L. et al. (2026) IJABE Fig. 1，'
+               '复合交互案例改用 Omar and Mukras (2024)；清理后全稿复核 0 处 Molina。'
+               'AM-023R3：同团队会议版 AIM 2017 (10.1109/AIM.2017.8014169)、RCAR 2017 (10.1109/RCAR.2017.8311847)、'
+               'ICMRE 2017 (10.1145/3068796.3068802) 为同一研究的不同发表版本，不重复计为独立实验；团队确认前不恢复引用资格'),
+    ),
     'bingham2026': dict(
         index_status='ESCI（非 SCIE）',
         index_evidence='AgriEngineering 2624-7402；JCR IF 3.1 / Q2；2026-11 才进 Ei Compendex，本文 2026-06 出版',
